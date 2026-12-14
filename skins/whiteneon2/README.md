@@ -1,0 +1,22 @@
+# WhiteNeon2
+
+By siesiesie7e · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+
+Current weather conditions provided by Weather.com
+
+
+## In RainWidget
+
+When imported, it runs, with some features partly supported.
+
+It opens programs or links.
+
+## Changes from the original
+
+- Windows programs left out, as they cannot run on Linux: `@Resources/Addons/RainRGB4.exe`.
+
+## Licence
+
+CC-BY-NC-SA-3.0, as its author published it. See [LICENSE](LICENSE).
+
+Original package: `whiteneon2__by_shorbete_dfmb9w6.rmskin`, from https://vsthemes.org/.

@@ -1,0 +1,26 @@
+# VisBubble
+
+By undefinist · licence: CC-BY-NC-SA-3.0 · version 3.0a
+
+The default   Double-click for settings.
+
+
+## In RainWidget
+
+When imported, it uses features RainWidget does not support yet.
+
+It opens programs or links.
+
+Not supported yet:
+
+- plugin Slider.dll
+
+## Changes from the original
+
+- The package's Windows plugins are not included (RainWidget never installs them): `Slider.dll`.
+
+## Licence
+
+CC-BY-NC-SA-3.0, as its author published it. See [LICENSE](LICENSE).
+
+Original package: `visbubble-3.rmskin`.
