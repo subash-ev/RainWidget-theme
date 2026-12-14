@@ -23,6 +23,7 @@ Known gaps:
 ## Changes from the original
 
 - GPU and CPU temperature, GPU usage and memory come from the MSIAfterburner stand-in in place of HWiNFO's registry values.
+- The author's OpenWeather API key is removed: put your own (free, from openweathermap.org) in `openweathermapApiKey` in `@Resources/Variables.inc` for the weather.
 
 ## Licence
 

@@ -19,6 +19,7 @@ It opens programs or links.
 ## Changes from the original
 
 - Windows programs left out, as they cannot run on Linux: `@Resources/Addons/RainRGB4.exe`.
+- The weather.com API key the skin shipped with is removed: put your own in `APIKey` in `@Resources/Variables.inc` for the weather.
 
 ## Licence
 
