@@ -1,0 +1,3275 @@
+{
+  "name": "WhiteNeon2",
+  "version": "1.0.0",
+  "author": "siesiesie7e",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "WhiteNeon 2\\Date\\Date.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureDay",
+            "MeasureMonth",
+            "MeasureHours",
+            "MeasureMinutes"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Month"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Meter24hClock",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureDay",
+            "MeasureMonth",
+            "MeasureHours",
+            "MeasureMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Meter24hClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Meter24hClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterNeon01b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Meter24hClock",
+            "MeterDate",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Meter24hClock",
+            "MeterDate",
+            "Month",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNeon01a",
+            "MeterNeon01b",
+            "MeterNeon02a",
+            "MeterNeon02b",
+            "Meter24hClock",
+            "MeterDate",
+            "Month",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterNeon01b",
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterNeon01b",
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterNeon01b",
+            "MeterNeon02b"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterNeon02b",
+          "option": "LeftMouseUpAction",
+          "what": "%UserProfile%\\Desktop"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "WhiteNeon 2\\Dock\\Dock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureSize1",
+            "MeasureSize2",
+            "MeasureSize3",
+            "MeasureSize4",
+            "MeasureSize5",
+            "MeasureSize6",
+            "MeasureSize7",
+            "MeasureSize8",
+            "MeasureSize9",
+            "MeasureSize10",
+            "MeasureSize11",
+            "MeasureSize12",
+            "MeasureSize13",
+            "MeasureSize14",
+            "MeasureSize15",
+            "MeasureSize16",
+            "MeasureSize17",
+            "MeasureSize18",
+            "MeasureSize19",
+            "MeasureSize20"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureSize2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureSize1",
+            "MeasureSize2",
+            "MeasureSize3",
+            "MeasureSize4",
+            "MeasureSize5",
+            "MeasureSize6",
+            "MeasureSize7",
+            "MeasureSize8",
+            "MeasureSize9",
+            "MeasureSize10",
+            "MeasureSize11",
+            "MeasureSize12",
+            "MeasureSize13",
+            "MeasureSize14",
+            "MeasureSize15",
+            "MeasureSize16",
+            "MeasureSize17",
+            "MeasureSize18",
+            "MeasureSize19",
+            "MeasureSize20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureSize1",
+            "MeasureSize2",
+            "MeasureSize3",
+            "MeasureSize4",
+            "MeasureSize5",
+            "MeasureSize6",
+            "MeasureSize7",
+            "MeasureSize8",
+            "MeasureSize9",
+            "MeasureSize10",
+            "MeasureSize11",
+            "MeasureSize12",
+            "MeasureSize13",
+            "MeasureSize14",
+            "MeasureSize15",
+            "MeasureSize16",
+            "MeasureSize17",
+            "MeasureSize18",
+            "MeasureSize19",
+            "MeasureSize20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10",
+            "MeterIcon11",
+            "MeterIcon12",
+            "MeterIcon13",
+            "MeterIcon14",
+            "MeterIcon15",
+            "MeterIcon16",
+            "MeterIcon17",
+            "MeterIcon18",
+            "MeterIcon19",
+            "MeterIcon20"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureSize1",
+            "MeasureSize2",
+            "MeasureSize3",
+            "MeasureSize4",
+            "MeasureSize5",
+            "MeasureSize6",
+            "MeasureSize7",
+            "MeasureSize8",
+            "MeasureSize9",
+            "MeasureSize10",
+            "MeasureSize11",
+            "MeasureSize12",
+            "MeasureSize13",
+            "MeasureSize14",
+            "MeasureSize15",
+            "MeasureSize16",
+            "MeasureSize17",
+            "MeasureSize18",
+            "MeasureSize19",
+            "MeasureSize20"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/WhiteNeon 2/@Resources\\Variables.inc\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "WhiteNeon 2\\Settings\\Settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInputLat",
+            "MeterInputLong",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLocation",
+            "MeterLanguage"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLat",
+            "MeterLong",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterLocation",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterLanguage",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLocation",
+            "MeterLanguage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterLat",
+            "MeterLong",
+            "MeterSize",
+            "MeterLocation",
+            "MeterLanguage",
+            "TranslTxt",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "TranslTxt",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "TranslTxt",
+            "CloseButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInputLat",
+            "MeterInputLong",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLat",
+            "MeterLong",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "LatTxt",
+            "LongTxt",
+            "LanginUse",
+            "SizeTxt",
+            "TranslTxt",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterLatValue",
+            "MeterLongValue",
+            "MeterSizeValue",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLat",
+            "MeterLong",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterLocation",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterLanguage",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLat",
+            "MeterLong",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterLocation",
+            "LatTxt",
+            "MeterLatValue",
+            "LongTxt",
+            "MeterLongValue",
+            "LanginUse",
+            "LanginUseTxt",
+            "LangTxt",
+            "MeterLanguage",
+            "MeterSizeValue",
+            "SizeTxt",
+            "Instruction2",
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterLat",
+            "MeterLong",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "TranslTxt",
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterInputLat",
+            "MeterInputLong",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "TranslTxt"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "CloseButton",
+            "CloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterLanguage"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "TranslTxt"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterInputLat",
+            "MeterInputLong",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeterInputLat",
+            "MeterInputLong",
+            "MeterInput"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterLocation",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.mapcoordinates.net\""
+        },
+        {
+          "kind": "launch",
+          "section": "TranslTxt",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/WhiteNeon 2/@Resources\\Translation.inc\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "WhiteNeon 2\\Weather.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureFeelsLikeLabels",
+            "MeasureWindLabels",
+            "MeasureHumidityLabels",
+            "MeasurePressureLabels",
+            "MeasureVisibilityLabels",
+            "MeasureMph",
+            "MeasureKmh",
+            "MeasureIn",
+            "MeasureMb",
+            "MeasureMile",
+            "MeasureKm"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureLocation",
+            "MeasureAdminDistrictCode",
+            "MeasureCity",
+            "MeasureCurrentObservations",
+            "MeasureIcon",
+            "MeasurePressure",
+            "MeasureHumidity",
+            "MeasureTemperature",
+            "MeasureFeelsLike",
+            "MeasureUpdate",
+            "MeasureVisibility",
+            "MeasureWindDirection",
+            "MeasureWindSpeed",
+            "MeasureCondition",
+            "MeasureUpdateTimeZoneAbbrev",
+            "MeasureSun",
+            "MeasureSunrise",
+            "MeasureSunriseNext",
+            "MeasureSunset",
+            "MeasureSunsetNext",
+            "MeasureDailyForecastTempMax",
+            "MeasureTempMax1",
+            "MeasureTempMax2",
+            "MeasureTempMax3",
+            "MeasureTempMax4",
+            "MeasureDailyForecastTempMin",
+            "MeasureTempMin1",
+            "MeasureTempMin2",
+            "MeasureTempMin3",
+            "MeasureTempMin4",
+            "MeasureDailyForecastDate",
+            "MeasureDate1",
+            "MeasureDate2",
+            "MeasureDate3",
+            "MeasureDate4",
+            "MeasureDailyForecastDayPart",
+            "MeasureDayPartDay1",
+            "MeasureDayPartNight1",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyIconDay1",
+            "MeasureDailyIconNight1",
+            "MeasureDailyIconDay2",
+            "MeasureDailyIconDay3",
+            "MeasureDailyIconDay4",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyPrecipDay1",
+            "MeasureDailyPrecipNight1",
+            "MeasureDailyPrecipDay2",
+            "MeasureDailyPrecipDay3",
+            "MeasureDailyPrecipDay4",
+            "MeasureDailyForecastCond",
+            "MeasureDailyCondDay1",
+            "MeasureDailyCondNight1",
+            "MeasureDailyCondDay2",
+            "MeasureDailyCondDay3",
+            "MeasureDailyCondDay4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DecodeCharacterReference",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureLocation",
+            "MeasureCurrentObservations",
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSun",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDailyForecastTempMax",
+            "MeasureDailyForecastTempMin",
+            "MeasureDailyForecastDate",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4",
+            "MeasureDailyForecastDayPart",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyForecastCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSunrise",
+            "MeasureSunset",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4",
+            "MeasureDayPartDay1",
+            "MeasureDailyIconDay1",
+            "MeasureDailyPrecipDay1",
+            "MeasureDailyCondDay1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FinishAction",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureCurrentObservations"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flags",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureUpdateTimeZoneAbbrev"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureLocation",
+            "MeasureCurrentObservations",
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSun",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDailyForecastTempMax",
+            "MeasureDailyForecastTempMin",
+            "MeasureDailyForecastDate",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4",
+            "MeasureDailyForecastDayPart",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyForecastCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureLocation",
+            "MeasureCurrentObservations",
+            "MeasureSun",
+            "MeasureDailyForecastTempMax",
+            "MeasureDailyForecastTempMin",
+            "MeasureDailyForecastDate",
+            "MeasureDailyForecastDayPart",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyForecastCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureLocation",
+            "MeasureCurrentObservations",
+            "MeasureUpdateTimeZoneAbbrev",
+            "MeasureSun",
+            "MeasureDailyForecastTempMax",
+            "MeasureDailyForecastTempMin",
+            "MeasureDailyForecastDate",
+            "MeasureDailyForecastDayPart",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyForecastCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureUpdate",
+            "MeasureSunrise",
+            "MeasureSunriseNext",
+            "MeasureSunset",
+            "MeasureSunsetNext",
+            "MeasureDate1",
+            "MeasureDate2",
+            "MeasureDate3",
+            "MeasureDate4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureFeelsLikeLabels",
+            "MeasureWindLabels",
+            "MeasureHumidityLabels",
+            "MeasurePressureLabels",
+            "MeasureVisibilityLabels",
+            "MeasureMph",
+            "MeasureKmh",
+            "MeasureIn",
+            "MeasureMb",
+            "MeasureMile",
+            "MeasureKm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureLocation",
+            "MeasureAdminDistrictCode",
+            "MeasureCity",
+            "MeasureCurrentObservations",
+            "MeasureIcon",
+            "MeasurePressure",
+            "MeasureHumidity",
+            "MeasureTemperature",
+            "MeasureFeelsLike",
+            "MeasureUpdate",
+            "MeasureVisibility",
+            "MeasureWindDirection",
+            "MeasureWindSpeed",
+            "MeasureCondition",
+            "MeasureUpdateTimeZoneAbbrev",
+            "MeasureSun",
+            "MeasureSunrise",
+            "MeasureSunriseNext",
+            "MeasureSunset",
+            "MeasureSunsetNext",
+            "MeasureDailyForecastTempMax",
+            "MeasureTempMax1",
+            "MeasureTempMax2",
+            "MeasureTempMax3",
+            "MeasureTempMax4",
+            "MeasureDailyForecastTempMin",
+            "MeasureTempMin1",
+            "MeasureTempMin2",
+            "MeasureTempMin3",
+            "MeasureTempMin4",
+            "MeasureDailyForecastDate",
+            "MeasureDate1",
+            "MeasureDate2",
+            "MeasureDate3",
+            "MeasureDate4",
+            "MeasureDailyForecastDayPart",
+            "MeasureDayPartDay1",
+            "MeasureDayPartNight1",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyIconDay1",
+            "MeasureDailyIconNight1",
+            "MeasureDailyIconDay2",
+            "MeasureDailyIconDay3",
+            "MeasureDailyIconDay4",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyPrecipDay1",
+            "MeasureDailyPrecipNight1",
+            "MeasureDailyPrecipDay2",
+            "MeasureDailyPrecipDay3",
+            "MeasureDailyPrecipDay4",
+            "MeasureDailyForecastCond",
+            "MeasureDailyCondDay1",
+            "MeasureDailyCondNight1",
+            "MeasureDailyCondDay2",
+            "MeasureDailyCondDay3",
+            "MeasureDailyCondDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAdminDistrictCode",
+            "MeasureCity",
+            "MeasureUpdate",
+            "MeasureUpdateTimeFormat12H",
+            "MeasureWindSpeed",
+            "MeasureCondition",
+            "MeasureSunrise",
+            "MeasureSunriseNext",
+            "MeasureSunset",
+            "MeasureSunsetNext",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureTempMax1",
+            "MeasureTempMin1",
+            "MeasureDate1",
+            "MeasureDate2",
+            "MeasureDate3",
+            "MeasureDate4",
+            "MeasureDayPartDay1",
+            "MeasureDailyIconDay1",
+            "MeasureDailyPrecipDay1",
+            "MeasureDailyCondDay1",
+            "MeasureDailyCondNight1",
+            "MeasureDailyCondDay2",
+            "MeasureDailyCondDay3",
+            "MeasureDailyCondDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TimeStamp",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TimeStampFormat",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureUpdateTimeFormat12H",
+            "MeasureSunriseTimeFormat12H",
+            "MeasureSunsetTimeFormat12H",
+            "MeasureDay1",
+            "MeasureDay2",
+            "MeasureDay3",
+            "MeasureDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipWidth",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureUpdateTimeZoneAbbrev"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureLocation",
+            "MeasureAdminDistrictCode",
+            "MeasureCity",
+            "MeasureCurrentObservations",
+            "MeasureIcon",
+            "MeasurePressure",
+            "MeasureHumidity",
+            "MeasureTemperature",
+            "MeasureFeelsLike",
+            "MeasureUpdate",
+            "MeasureVisibility",
+            "MeasureWindDirection",
+            "MeasureWindSpeed",
+            "MeasureCondition",
+            "MeasureUpdateTimeZoneAbbrev",
+            "MeasureSun",
+            "MeasureSunrise",
+            "MeasureSunriseNext",
+            "MeasureSunset",
+            "MeasureSunsetNext",
+            "MeasureDailyForecastTempMax",
+            "MeasureTempMax1",
+            "MeasureTempMax2",
+            "MeasureTempMax3",
+            "MeasureTempMax4",
+            "MeasureDailyForecastTempMin",
+            "MeasureTempMin1",
+            "MeasureTempMin2",
+            "MeasureTempMin3",
+            "MeasureTempMin4",
+            "MeasureDailyForecastDate",
+            "MeasureDate1",
+            "MeasureDate2",
+            "MeasureDate3",
+            "MeasureDate4",
+            "MeasureDailyForecastDayPart",
+            "MeasureDayPartDay1",
+            "MeasureDayPartNight1",
+            "MeasureDailyForecastIcon",
+            "MeasureDailyIconDay1",
+            "MeasureDailyIconNight1",
+            "MeasureDailyIconDay2",
+            "MeasureDailyIconDay3",
+            "MeasureDailyIconDay4",
+            "MeasureDailyForecastPrecip",
+            "MeasureDailyPrecipDay1",
+            "MeasureDailyPrecipNight1",
+            "MeasureDailyPrecipDay2",
+            "MeasureDailyPrecipDay3",
+            "MeasureDailyPrecipDay4",
+            "MeasureDailyForecastCond",
+            "MeasureDailyCondDay1",
+            "MeasureDailyCondNight1",
+            "MeasureDailyCondDay2",
+            "MeasureDailyCondDay3",
+            "MeasureDailyCondDay4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UserAgent",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureUpdateTimeZoneAbbrev"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterIcon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "WEATHER.COMSuperParent",
+            "MeasureCurrentObservations"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "WhiteNeon 2\\WeatherLang\\Language.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBack"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBack",
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterCloseButtonActive",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterCloseButtonActive",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterCloseButton",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBack",
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBack",
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "Title",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive",
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "L1",
+            "L2",
+            "L32",
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L33",
+            "L16",
+            "L17",
+            "L18",
+            "L19",
+            "L20",
+            "L21",
+            "L22",
+            "L23",
+            "L24",
+            "L25",
+            "L26",
+            "L27",
+            "L28",
+            "L30",
+            "L31"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

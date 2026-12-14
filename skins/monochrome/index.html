@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monochrome</title><link rel="stylesheet" href="../../style.css"></head><body><p><a href="../../">All skins</a></p><p class="meta">Version 1.5.0 · CC-BY-SA-4.0 · runs: unsupported · can: launch</p><p>Install: <code>rwctl gallery install monochrome</code> · <a href="https://github.com/subash-ev/RainWidget-theme/releases/download/monochrome-v1.5.0/monochrome-1.5.0.rmskin">download the .rmskin</a> · <a href="report.json">import report</a></p><h1>Monochrome</h1>
+<p>By nikolay-borzov · licence: CC-BY-SA-4.0 · version 1.5.0</p>
+<p>Displays CPU usage/temperature values and values as line meter, processes count and 1-5 top processes. When "CPU" label is hovered the pr…</p>
+<p><img alt="Preview 1" src="previews/1.png" />
+<img alt="Preview 2" src="previews/2.png" />
+<img alt="Preview 3" src="previews/3.png" /></p>
+<p><em>Previews drawn by RainWidget with no measures running, so readings are empty.</em></p>
+<h2>In RainWidget</h2>
+<p>When imported, it runs, except for the parts listed below.</p>
+<p>It opens programs or links.</p>
+<p>Not supported:</p>
+<ul>
+<li><code>HWiNFO.dll</code>: readings with no Linux stand-in yet (see below).</li>
+</ul>
+<p>Known gaps:</p>
+<ul>
+<li>The drive panel's SMART readings (drive name, life, activity, temperature) still need HWiNFO and stay empty.</li>
+</ul>
+<h2>Changes from the original</h2>
+<ul>
+<li>Windows programs left out, as they cannot run on Linux: <code>@Resources/HWiNFOSharedMemoryViewer.exe</code>.</li>
+<li>The package's Windows plugins are not included (RainWidget never installs them): <code>HWiNFO.dll</code>.</li>
+<li>GPU usage, temperature, fan speed and memory and the CPU temperature come from the MSIAfterburner stand-in in place of HWiNFO.</li>
+<li>The processor's and graphics card's names come from <code>/proc/cpuinfo</code> and the MSIAfterburner stand-in; video memory size from amdgpu's sysfs (0 on other cards).</li>
+</ul>
+<h2>Licence</h2>
+<p>CC-BY-SA-4.0, as its author published it. See <a href="LICENSE">LICENSE</a>.</p>
+<p>Original package: <code>Monochrome_1.5.0.rmskin.rmskin</code>.</p></body></html>
