@@ -4,6 +4,12 @@ By infeeeee · licence: CC-BY-NC-SA-3.0 · version 1.2.0
 
 All settings are in the Variables.inc file   More info at github: https://github.com/infeeeee/infinibar
 
+![Preview 1](previews/1.png)
+![Preview 2](previews/2.png)
+![Preview 3](previews/3.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
+
 ## In RainWidget
 
 When imported, it runs, with some features partly supported.

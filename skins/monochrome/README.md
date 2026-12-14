@@ -4,6 +4,11 @@ By nikolay-borzov · licence: CC-BY-SA-4.0 · version 1.5.0
 
 Displays CPU usage/temperature values and values as line meter, processes count and 1-5 top processes. When "CPU" label is hovered the pr…
 
+![Preview 1](previews/1.png)
+![Preview 2](previews/2.png)
+![Preview 3](previews/3.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

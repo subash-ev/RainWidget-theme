@@ -4,6 +4,11 @@ By maze4004 · licence: MIT · version 2.5.3
 
 A Rainmeter skin made to look like it is part of the new Windows 11 OS.
 
+![Preview 1](previews/1.png)
+![Preview 2](previews/2.png)
+![Preview 3](previews/3.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

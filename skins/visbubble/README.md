@@ -4,6 +4,9 @@ By undefinist · licence: CC-BY-NC-SA-3.0 · version 3.0a
 
 The default   Double-click for settings.
 
+![Preview 1](previews/1.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

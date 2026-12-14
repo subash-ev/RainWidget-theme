@@ -4,6 +4,11 @@ By siesiesie7e · licence: CC-BY-NC-SA-3.0 · version 1.0.0
 
 Current weather conditions provided by Weather.com
 
+![Preview 1](previews/1.png)
+![Preview 2](previews/2.png)
+![Preview 3](previews/3.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

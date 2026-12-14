@@ -1,9 +1,14 @@
-# TrapNationVis
+# TrapVis
 
 By SnGmng · licence: CC-BY-SA-4.0 · version 1.1.1
 
 Go to @Ressources\Variables.inc to change the Visualizer settings or run Settings.ini
 
+Published as *TrapNationVis*; renamed here because the gallery's names may not use another company's trademark.
+
+![Preview 1](previews/1.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

@@ -4,6 +4,9 @@ By AzizStark · licence: CC-BY-SA-4.0 · version 1.0
 
 A circlular Visualizer with beat image
 
+![Preview 1](previews/1.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 

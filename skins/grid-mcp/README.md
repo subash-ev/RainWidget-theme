@@ -1,7 +1,14 @@
-# TronMCP
+# Grid MCP
 
 By Mistic · licence: MIT · version 1.1.0
 
+Published as *TronMCP*; renamed here because the gallery's names may not use another company's trademark.
+
+![Preview 1](previews/1.png)
+![Preview 2](previews/2.png)
+![Preview 3](previews/3.png)
+
+*Previews drawn by RainWidget with no measures running, so readings are empty.*
 
 ## In RainWidget
 
