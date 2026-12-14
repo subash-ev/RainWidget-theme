@@ -5,17 +5,19 @@ By adni18 · licence: CC-BY-NC-SA-3.0 · version 1.0.0
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, with some features partly supported.
 
 It opens programs or links.
 
-Not supported yet:
+Known gaps:
 
-- plugin WebNowPlaying
+- *Weather - Resizable* includes `@Resources/Language/Language.inc`, which the package never shipped.
+- Some clicks open Windows programs or places (Task Manager, Control Panel, Explorer folders, shutdown and so on); they do nothing here.
 
 ## Changes from the original
 
 - The package's Windows plugins are not included (RainWidget never installs them): `WebNowPlaying.dll`.
+- Music reads NowPlaying (MPRIS) in place of WebNowPlaying, so whichever player is playing shows, browsers included.
 
 ## Licence
 

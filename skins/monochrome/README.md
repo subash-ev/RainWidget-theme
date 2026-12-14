@@ -7,22 +7,24 @@ Displays CPU usage/temperature values and values as line meter, processes count 
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, except for the parts listed below.
 
 It opens programs or links.
 
-Not supported yet:
+Not supported:
 
-- measure Registry
-- option RegHKey
-- option RegKey
-- option RegValue
-- plugin HWiNFO.dll
+- `HWiNFO.dll`: readings with no Linux stand-in yet (see below).
+
+Known gaps:
+
+- The drive panel's SMART readings (drive name, life, activity, temperature) still need HWiNFO and stay empty.
 
 ## Changes from the original
 
 - Windows programs left out, as they cannot run on Linux: `@Resources/HWiNFOSharedMemoryViewer.exe`.
 - The package's Windows plugins are not included (RainWidget never installs them): `HWiNFO.dll`.
+- GPU usage, temperature, fan speed and memory and the CPU temperature come from the MSIAfterburner stand-in in place of HWiNFO.
+- The processor's and graphics card's names come from `/proc/cpuinfo` and the MSIAfterburner stand-in; video memory size from amdgpu's sysfs (0 on other cards).
 
 ## Licence
 

@@ -7,21 +7,15 @@ A circlular Visualizer with beat image
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, with some features partly supported.
 
-It runs commands.
-
-Not supported yet:
-
-- measure Registry
-- option Program=PowerShell
-- option RegHKey
-- option RegKey
-- option RegValue
+It opens programs or links.
 
 ## Changes from the original
 
 - The package's Windows plugins are not included (RainWidget never installs them): `AudioLevelBeta.dll`.
+- Its colour follows the desktop's accent colour in place of the Windows window colour.
+- Settings opens `@Resources/Variables.inc` in your editor; the original settings window was a PowerShell program.
 
 ## Licence
 

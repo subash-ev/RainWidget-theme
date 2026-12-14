@@ -6,20 +6,17 @@ All settings are in the Variables.inc file   More info at github: https://github
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, with some features partly supported.
 
 It runs commands, opens programs or links.
 
-Not supported yet:
+Known gaps:
 
-- measure Registry
-- option RegHKey
-- option RegKey
-- option RegValue
+- Some clicks open Windows programs or places (Task Manager, Control Panel, Explorer folders, shutdown and so on); they do nothing here.
 
 ## Changes from the original
 
-- None yet.
+- GPU and CPU temperature, GPU usage and memory come from the MSIAfterburner stand-in in place of HWiNFO's registry values.
 
 ## Licence
 

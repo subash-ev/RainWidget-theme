@@ -7,13 +7,17 @@ The default   Double-click for settings.
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, except for the parts listed below.
 
 It opens programs or links.
 
-Not supported yet:
+Not supported:
 
-- plugin Slider.dll
+- `Slider.dll`: the settings window's sliders, which need mouse dragging.
+
+Known gaps:
+
+- The settings window's sliders do not move; change the values in its variables files instead.
 
 ## Changes from the original
 

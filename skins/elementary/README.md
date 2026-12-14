@@ -7,17 +7,14 @@ A simple analog clock in the Elementary style   - You can change the size of the
 
 ## In RainWidget
 
-When imported, it uses features RainWidget does not support yet.
+When imported, it runs, with some features partly supported.
 
 It opens programs or links.
-
-Not supported yet:
-
-- plugin SpotifyPlugin
 
 ## Changes from the original
 
 - The package's Windows plugins are not included (RainWidget never installs them): `SpotifyPlugin.dll`.
+- The Spotify measures read NowPlaying over MPRIS (Spotify's desktop app).
 
 ## Licence
 
