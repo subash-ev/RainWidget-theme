@@ -1,20 +1,38 @@
 # RainWidget-theme
 
-Skins for [RainWidget](https://github.com/subash-ev/RainWidget)'s gallery: each one in
-`skins/<id>/`, laid out as RainWidget's gallery spec describes (`docs/spec/gallery.md` in
-RainWidget):
+Skins for [RainWidget](https://github.com/subash-ev/RainWidget)'s gallery. Browse them at
+<https://subash-ev.github.io/RainWidget-theme/>, in the manager's Gallery page, or with
+`rwctl gallery search`; install one with `rwctl gallery install <id>`.
+
+Each skin is in `skins/<id>/`, laid out as RainWidget's gallery spec describes
+(`docs/spec/gallery.md` in RainWidget):
 
 ```
 skins/<id>/
 ├── skin/         the root config, as it installs
 ├── layouts/      layouts it brings, if any
+├── previews/     images shown in the gallery
 ├── README.md     shown on the gallery website and in the manager
 ├── LICENSE       the skin's own licence
 └── skin.toml     name, author, version, licence and the config it installs as
 ```
 
 Every skin belongs to its author and keeps its author's licence. The changes made so it runs
-on RainWidget are listed in its README and are in this repository's history.
+on RainWidget are listed in its README and are in this repository's history. A skin is listed
+only when its licence lets this repository share changed copies.
 
-**Not published yet.** Skins whose `licence` is `NOASSERTION` have no licence that allows
-sharing changed copies; they stay out of the published gallery until their authors grant one.
+## Publishing
+
+`tools/publish.py` checks every entry, builds each new version into a `.rmskin` attached to a
+release tagged `<id>-v<version>`, and publishes `index.json` and the website to the `gh-pages`
+branch:
+
+```sh
+python3 tools/publish.py --rwctl "$(command -v rwctl)" --check-only   # the checks alone
+python3 tools/publish.py --rwctl "$(command -v rwctl)"                # publish
+```
+
+It needs `gh` with push access and Python-Markdown. A release is never replaced: change a skin
+and raise its `version` in `skin.toml`.
+
+The tools are GPL-3.0-or-later (see `LICENSE`); each skin is under its own `LICENSE`.
