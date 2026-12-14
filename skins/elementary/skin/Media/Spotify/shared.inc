@@ -5,45 +5,50 @@ PlayerName=Spotify
 PlayerType=Artist
 
 [mIsPlaying]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=Playing
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=STATE
+IfCondition=mIsPlaying = 1
+IfTrueAction=[!SetOption "playPause" "Text" " #*pause*#]
+IfFalseAction=[!SetOption "playPause" "Text" " #*play*#"]
 ; switched to playing
-IfAboveValue=0
-IfAboveAction=[!SetOption "playPause" "Text" " #*pause*#]
 ; switched to paused/stopped
-IfBelowValue=1
-IfBelowAction=[!SetOption "playPause" "Text" " #*play*#"]
 
 [mArtist]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=ArtistName
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=ARTIST
 Substitute="":"#stopped_closed#"
 
 [mAlbum]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=AlbumName
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=ALBUM
 Substitute="":"#stopped_closed#"
 
 [mTrack]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=TrackName
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=TITLE
 Substitute="":"#stopped_closed#"
 
 [mTrackLength]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=Length
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=DURATION
 RegExpSubstitute=1
 Substitute="^0":"","^:":"0:"
 
 [mTrackPosition]
-Measure=Plugin
-Plugin=SpotifyPlugin.dll
-Type=Position
+; RainWidget: SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app).
+Measure=NowPlaying
+PlayerName=Spotify
+PlayerType=POSITION
 RegExpSubstitute=1
 Substitute="^0":"","^:":"0:"
 
