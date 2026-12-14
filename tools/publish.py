@@ -144,7 +144,7 @@ def import_report(rwctl, package, out):
     report = json.loads(out.read_text())
     # The report names files under a scratch folder; keep only paths inside the package.
     text = out.read_text().replace(str(package.parent) + "/", "")
-    out.write_text(text)
+    out.write_text(re.sub(r'/[^"]*?/rwctl-import-\d+/', "", text))
     risks = sorted({k["kind"] for s in report["skins"] for k in s.get("risks", [])})
     return report["support"], risks
 
