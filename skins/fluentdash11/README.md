@@ -2,8 +2,6 @@
 
 By maze4004 · licence: MIT · version 2.5.3
 
-Published as *FluentDash*; renamed here because the gallery's names may not use another company's trademark.
-
 A modern desktop widget suite inspired by Microsoft Fluent Design, featuring clean panels, system monitoring, and minimal UI elements. It combines transparency, smooth layouts, and customizable modules to create a sleek and polished workspace.
 
 *Description from the skin's [VisualSkins](https://visualskins.com/skin/fluentdash) page.*
