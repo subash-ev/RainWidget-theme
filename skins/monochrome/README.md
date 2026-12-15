@@ -2,27 +2,38 @@
 
 By nikolay-borzov · licence: CC-BY-SA-4.0 · version 1.5.0
 
-Displays CPU usage/temperature values and values as line meter, processes count and 1-5 top processes. When "CPU" label is hovered the pr…
+Published as *monochrome*; renamed here because the gallery's names may not use another company's trademark.
+
+A minimalist desktop widget set featuring a clean monochrome design with essential elements like time, system stats, and basic information. It focuses on simplicity, clarity, and a distraction-free workspace aesthetic.
+
+*Description from the skin's [VisualSkins](https://visualskins.com/skin/monochrome) page.*
 
 ![Preview 1](previews/1.png)
 ![Preview 2](previews/2.png)
 ![Preview 3](previews/3.png)
 
-*Previews drawn by RainWidget with no measures running, so readings are empty.*
+*Drawn by RainWidget with no measures running, so readings are empty.*
+
+The author's screenshots and the original download are on [VisualSkins](https://visualskins.com/skin/monochrome).
+
+## Details
+
+| | |
+|---|---|
+| Developer | [nikolay-borzov](https://github.com/nikolay-borzov/rainmeter-monochrome/releases/tag/v1.5.0) |
+| Categories | Themes |
+| Tags | [cpu](https://visualskins.com/tag/cpu/), [hdd](https://visualskins.com/tag/hdd/), [music](https://visualskins.com/tag/music/), [ram](https://visualskins.com/tag/ram/), [themes](https://visualskins.com/tag/themes/) |
+| Date added | Oct. 2, 2022 |
 
 ## In RainWidget
 
-When imported, it runs, except for the parts listed below.
+When imported, it runs, but uses some features RainWidget does not support yet.
 
 It opens programs or links.
 
-Not supported:
+Not supported yet:
 
-- `HWiNFO.dll`: readings with no Linux stand-in yet (see below).
-
-Known gaps:
-
-- The drive panel's SMART readings (drive name, life, activity, temperature) still need HWiNFO and stay empty.
+- plugin HWiNFO.dll
 
 ## Changes from the original
 
@@ -35,4 +46,4 @@ Known gaps:
 
 CC-BY-SA-4.0, as its author published it. See [LICENSE](LICENSE).
 
-Original package: `Monochrome_1.5.0.rmskin.rmskin`.
+Original package: `Monochrome_1.5.0.rmskin.rmskin`, from https://visualskins.com/skin/monochrome.
