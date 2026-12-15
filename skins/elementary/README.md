@@ -2,8 +2,6 @@
 
 By FlyingHyrax · licence: CC-BY-NC-SA-4.0 · version 3.1.0
 
-Published as *Elementary 3.0*; renamed here because the gallery's names may not use another company's trademark.
-
 With Elementary 3.0 rainmeter skin, you can get everything and anything on your desktop. The theme consists of several options, and you get a digital clock, weather widget and a widget that shows date. Above that, there is an uptime that will show you the exact time in hours and minutes in both digital and analog format. With that, you get web search and notes on the side and under that, you get cpu usage, ram usage, computer drives, and internet usage.
 
 *Description from the skin's [VisualSkins](https://visualskins.com/skin/elementary-3) page.*
