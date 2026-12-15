@@ -92,8 +92,9 @@ def version_raised(entry, meta, base, paths):
 
 def report_md(rwctl, entries):
     """R6's report for a pull request: how well each entry runs, what it does not support yet, and
-    every risk with its section and option; and whether its package installs (rmskin.md R8)."""
-    lines = []
+    every risk with its section and option; and the ids whose package does not install
+    (rmskin.md R8)."""
+    lines, broken = [], []
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
         for entry, meta in entries:
@@ -106,6 +107,8 @@ def report_md(rwctl, entries):
                            XDG_DATA_HOME=f"{home}/d", XDG_CACHE_HOME=f"{home}/k", XDG_RUNTIME_DIR=home)
                 dry = subprocess.run([rwctl, "install", str(package), "--dry-run"], text=True,
                                      capture_output=True, env=env)
+            if dry.returncode:
+                broken.append(entry.name)
             lines += [f"### {meta['name']} {meta['version']} (`{entry.name}`)", "",
                       f"- Runs: **{support}**; package {'installs' if dry.returncode == 0 else 'does NOT install: ' + dry.stderr.strip()[:300]}",
                       f"- {meta['licence']}, {package.stat().st_size / MiB:.1f} MiB packed"]
@@ -120,7 +123,7 @@ def report_md(rwctl, entries):
                     what = k["what"].replace("|", "\\|").replace("\n", " ")[:120]
                     lines.append(f"| {k['kind']} | `{file}` | {k['section']} | {k['option']} | `{what}` |")
             lines.append("")
-    return "\n".join(lines) if lines else "No skin changed.\n"
+    return ("\n".join(lines) if lines else "No skin changed.\n"), broken
 
 
 def check(entry):
@@ -251,7 +254,7 @@ def page(title, body, css="style.css"):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--rwctl", required=True)
+    ap.add_argument("--rwctl", help="rwctl, for the import report and publishing")
     ap.add_argument("--check-only", action="store_true")
     ap.add_argument("--base", help="with --check-only: the ref a pull request merges into")
     ap.add_argument("--report", type=pathlib.Path, help="with --check-only: write R6's report here")
@@ -273,9 +276,16 @@ def main():
     if args.check_only:
         print(f"{len(entries)} entries pass")
         if args.report:
+            if not args.rwctl:
+                sys.exit("--report needs --rwctl")
             which = [(e, m) for e, m in entries if changed is None or e.name in changed]
-            args.report.write_text(report_md(args.rwctl, which))
+            text, broken = report_md(args.rwctl, which)
+            args.report.write_text(text)
+            if broken:
+                sys.exit(f"rwctl install --dry-run refuses the package of {', '.join(broken)} (R6)")
         return
+    if not args.rwctl:
+        sys.exit("publishing needs --rwctl")
 
     if run("git", "status", "--porcelain").stdout.strip():
         sys.exit("the checkout has uncommitted changes; publish from a clean main")
