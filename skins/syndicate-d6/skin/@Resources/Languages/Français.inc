@@ -1,0 +1,20 @@
+[Variables]
+OD=Accès au disque !
+F=Libre 
+IT=Objet(s)
+LCRB=Clic gauche ouvre la corbeille
+LCERB=Clic droit vide la corbeille
+CPU=CPU utilisé
+TEMPE=Température
+RAU=Ram utilisée 
+SWU=Swap utilisée 
+VOL=Volume
+VOLC=Clic gauche augmente le son. Clic droit baisse le son
+BAPF=Niveau de batterie
+BAPR=Batterie faible
+T24P1=Entrez la lettre de votre lecteur 1
+T26P1=Entrez la lettre de votre lecteur 2
+T28P1=Entrez la lettre de votre lecteur 3
+CDPDM=Couleur actuelle
+OACT=Option actuelle
+CLO=Fermer

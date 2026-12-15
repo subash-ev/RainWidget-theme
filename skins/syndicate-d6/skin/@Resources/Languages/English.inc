@@ -1,0 +1,21 @@
+[Variables]
+OD=Open drive !
+F=Free 
+IT=Item(s)
+LCRB=Left click open Recycle Bin
+LCERB=Right click empty recycle bin
+CPU=CPU used
+TEMPE=Temperature
+RAU=Ram Used 
+SWU=Swap used 
+VOL=Volume
+VOLC=Left click raise sound. Right clic down sound
+BAPF=Battery level
+BAPR=Battery Low
+T24P1=Set your disk 1 letter
+T26P1=Set your disk 2 letter
+T28P1=Set your disk 3 letter
+CDPDM=Current color
+OACT=Current option 
+CLO=Close
+SDLL=Select English language
