@@ -35,7 +35,7 @@
           "kind": "meter",
           "name": "Bar",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "meterBattGraph"
@@ -45,7 +45,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "meterBGIcon7"
@@ -55,7 +55,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "meterBatteryText"
@@ -65,7 +65,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "meterBattGraph",
@@ -86,7 +86,7 @@
           "kind": "option",
           "name": "BarColor",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "meterBattGraph"
@@ -96,7 +96,7 @@
           "kind": "option",
           "name": "BarOrientation",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "meterBattGraph"
@@ -116,7 +116,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "meterBatteryText"
@@ -126,7 +126,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "meterBatteryText"
@@ -136,7 +136,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "meterBatteryText"
@@ -157,7 +157,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "meterBattGraph",
@@ -178,7 +178,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "meterBGIcon7"
@@ -199,7 +199,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "meterBatteryText"
@@ -229,7 +229,7 @@
           "kind": "option",
           "name": "Path",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "meterBGIcon7"
@@ -249,9 +249,19 @@
         },
         {
           "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "mPowerRemain"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "PreserveAspectRatio",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "meterBGIcon7"
@@ -271,7 +281,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "meterBatteryText"
@@ -281,7 +291,7 @@
           "kind": "option",
           "name": "StringEffect",
           "item": "METER-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringEffect and FontEffectColor",
           "sections": [
             "meterBatteryText"
@@ -291,7 +301,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "meterBatteryText"
@@ -312,7 +322,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "meterBatteryText"
@@ -357,7 +367,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "meterBattGraph",
@@ -368,7 +378,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "meterBattGraph",
@@ -380,7 +390,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "meterBattGraph",
@@ -452,7 +462,7 @@
           "kind": "plugin",
           "name": "PowerPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
           "sections": [
             "mPowerPercent",

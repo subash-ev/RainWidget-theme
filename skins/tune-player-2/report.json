@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "author": "lucamennoia",
   "rainmeter": "4.5.28.3936",
-  "support": "unsupported",
+  "support": "supported",
   "skins": [
     {
       "file": "iTunes Player 2\\big.ini",
-      "support": "unsupported",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -25,7 +25,7 @@
           "kind": "measure",
           "name": "NowPlaying",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -55,7 +55,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterArtwork",
@@ -81,7 +81,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterTime",
@@ -93,7 +93,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterArtwork",
@@ -132,7 +132,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -144,7 +144,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -156,7 +156,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -180,7 +180,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeteriTunesArtwork"
@@ -214,7 +214,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterArtwork",
@@ -311,7 +311,7 @@
           "kind": "option",
           "name": "PlayerName",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -326,7 +326,7 @@
           "kind": "option",
           "name": "PlayerType",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -367,7 +367,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterTime",
@@ -379,7 +379,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeteriTunesArtwork"
@@ -389,7 +389,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterArtwork",
@@ -418,7 +418,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterArtwork",
@@ -470,7 +470,7 @@
           "name": "PluginBang",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "MeterArtwork",
             "MeteriTunesArtwork",
@@ -545,10 +545,10 @@
         },
         {
           "kind": "plugin",
-          "name": "iTunesPlugin.dll",
+          "name": "iTunesPlugin",
           "item": null,
-          "support": "unsupported",
-          "why": "RainWidget does not know this plugin",
+          "support": "supported",
+          "why": "The active MPRIS player stands in for iTunes: track fields, position, volume, artwork and the playback bangs. Fields and bangs MPRIS has no counterpart for stay empty and are logged.",
           "sections": [
             "MeasurePrev",
             "MeasurePlay",
@@ -601,7 +601,7 @@
     },
     {
       "file": "iTunes Player 2\\small.ini",
-      "support": "unsupported",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -619,7 +619,7 @@
           "kind": "measure",
           "name": "NowPlaying",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -649,7 +649,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterArtwork",
@@ -675,7 +675,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterTime",
@@ -687,7 +687,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterArtwork",
@@ -726,7 +726,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -738,7 +738,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -750,7 +750,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterTime",
@@ -774,7 +774,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeteriTunesArtwork",
@@ -810,7 +810,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterArtwork",
@@ -907,7 +907,7 @@
           "kind": "option",
           "name": "PlayerName",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -922,7 +922,7 @@
           "kind": "option",
           "name": "PlayerType",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "MeasureArtwork",
@@ -952,7 +952,7 @@
           "kind": "option",
           "name": "PreserveAspectRatio",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterArtwork",
@@ -975,7 +975,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterTime",
@@ -987,7 +987,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterArtwork",
@@ -1000,7 +1000,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterArtwork",
@@ -1029,7 +1029,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterArtwork",
@@ -1081,7 +1081,7 @@
           "name": "PluginBang",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "MeterArtwork",
             "MeteriTunesArtwork",
@@ -1156,10 +1156,10 @@
         },
         {
           "kind": "plugin",
-          "name": "iTunesPlugin.dll",
+          "name": "iTunesPlugin",
           "item": null,
-          "support": "unsupported",
-          "why": "RainWidget does not know this plugin",
+          "support": "supported",
+          "why": "The active MPRIS player stands in for iTunes: track fields, position, volume, artwork and the playback bangs. Fields and bangs MPRIS has no counterpart for stay empty and are logged.",
           "sections": [
             "MeasurePrev",
             "MeasurePlay",

@@ -42,7 +42,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureFreeDiskSpace1",
@@ -65,7 +65,7 @@
           "kind": "measure",
           "name": "NetIn",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetIn",
@@ -76,7 +76,7 @@
           "kind": "measure",
           "name": "NetOut",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetOut",
@@ -183,7 +183,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime"
@@ -203,7 +203,7 @@
           "kind": "meter",
           "name": "Bar",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "MeterBar344",
@@ -272,7 +272,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BackdropDark",
@@ -340,7 +340,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterStringCPU",
@@ -417,6 +417,17 @@
         },
         {
           "kind": "option",
+          "name": "!ResetStats",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: !ResetStats is not supported yet",
+          "sections": [
+            "MeterStringNetInTotal",
+            "MeterStringNetOutTotal"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "AccurateText",
           "item": "SKIN-22",
           "support": "supported",
@@ -429,7 +440,7 @@
           "kind": "option",
           "name": "Angle",
           "item": "METER-14",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Angle",
           "sections": [
             "SColorTitle"
@@ -439,7 +450,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterStringCPU",
@@ -557,7 +568,7 @@
           "kind": "option",
           "name": "BarColor",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "MeterBar344",
@@ -574,7 +585,7 @@
           "kind": "option",
           "name": "BarImage",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "MeterBar344",
@@ -626,7 +637,7 @@
           "kind": "option",
           "name": "BarOrientation",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "MeterBar344",
@@ -705,7 +716,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterGW",
@@ -720,7 +731,7 @@
           "kind": "option",
           "name": "ClipStringH",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterStringTitle",
@@ -733,7 +744,7 @@
           "kind": "option",
           "name": "ClipStringW",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterGW"
@@ -743,8 +754,19 @@
           "kind": "option",
           "name": "Cumulative",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInTotal",
+            "MeasureNetOutTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Cumulative=1",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Cumulative=1 is not supported yet",
           "sections": [
             "MeasureNetInTotal",
             "MeasureNetOutTotal"
@@ -767,7 +789,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureFreeDiskSpace1",
@@ -894,7 +916,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -914,7 +936,7 @@
           "kind": "option",
           "name": "Flip",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "MeterBarNetOut",
@@ -936,7 +958,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterStringCPU",
@@ -1015,7 +1037,7 @@
           "kind": "option",
           "name": "FontEffectColor",
           "item": "METER-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringEffect and FontEffectColor",
           "sections": [
             "MeterStringCPU",
@@ -1094,7 +1116,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterStringCPU",
@@ -1173,7 +1195,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime"
@@ -1202,7 +1224,7 @@
           "kind": "option",
           "name": "Greyscale",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "MeterImageWeather"
@@ -1326,7 +1348,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BackdropDark",
@@ -1626,7 +1648,7 @@
           "kind": "option",
           "name": "IgnoreRemovable",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureFreeDiskSpace1",
@@ -1639,7 +1661,7 @@
           "kind": "option",
           "name": "ImageAlpha",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "MeterRotator",
@@ -1650,7 +1672,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "ConsoleImage"
@@ -1670,7 +1692,7 @@
           "kind": "option",
           "name": "ImageTint",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "ConsoleImage",
@@ -1736,7 +1758,7 @@
           "kind": "option",
           "name": "Interface",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetIn",
@@ -1971,7 +1993,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "MeterStringCPU",
@@ -2166,7 +2188,7 @@
           "kind": "option",
           "name": "Padding",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterIP",
@@ -2191,10 +2213,23 @@
           "kind": "option",
           "name": "Path",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterImageWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PerfMonObject=LogicalDisk&PerfMonCounter!=Disk Read Bytes/sec|Disk Write Bytes/sec|Disk Bytes/sec|Disk Reads/sec|Disk Writes/sec|Disk Transfers/sec|% Disk Time|Current Disk Queue Length",
+          "item": "PLUG-18",
+          "support": "degraded",
+          "why": "PerfMon: PerfMonObject=LogicalDisk&PerfMonCounter!=Disk Read Bytes/sec|Disk Write Bytes/sec|Disk Bytes/sec|Disk Reads/sec|Disk Writes/sec|Disk Transfers/sec|% Disk Time|Current Disk Queue Length is not supported yet",
+          "sections": [
+            "DriveAccess1",
+            "DriveAccess2",
+            "DriveAccess3",
+            "DriveAccess4"
           ]
         },
         {
@@ -2277,7 +2312,7 @@
           "kind": "option",
           "name": "PreserveAspectRatio",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterImageWeather"
@@ -2287,7 +2322,7 @@
           "kind": "option",
           "name": "SkinHeight",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -2297,7 +2332,7 @@
           "kind": "option",
           "name": "SkinWidth",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -2307,7 +2342,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "BackdropDark",
@@ -2433,7 +2468,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterStringCPU",
@@ -2512,7 +2547,7 @@
           "kind": "option",
           "name": "StringCase",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterStringUpTime",
@@ -2523,7 +2558,7 @@
           "kind": "option",
           "name": "StringEffect",
           "item": "METER-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringEffect and FontEffectColor",
           "sections": [
             "MeterStringCPU",
@@ -2602,7 +2637,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterStringCPU",
@@ -2694,7 +2729,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterStringCPU",
@@ -2840,7 +2875,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BackdropDark",
@@ -2974,7 +3009,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBar344",
@@ -3142,7 +3177,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBar344",
@@ -3311,7 +3346,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "MeterPrevious",
             "MeterNext",
@@ -3376,7 +3411,7 @@
           "kind": "bang",
           "name": "ResetStats",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeterStringNetInTotal",
@@ -3501,7 +3536,7 @@
           "kind": "plugin",
           "name": "AudioLevel",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
           "sections": [
             "MeasureAudioRaw_Out",
@@ -3553,8 +3588,8 @@
           "kind": "plugin",
           "name": "InputText",
           "item": null,
-          "support": "degraded",
-          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "support": "supported",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat, input methods (text-input-v3), copy and paste through the desktop clipboard, undo, word moves and clicks that place the caret; no right-click edit menu (D139).",
           "sections": [
             "UserInput"
           ]
@@ -3563,7 +3598,7 @@
           "kind": "plugin",
           "name": "NowPlaying",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
           "sections": [
             "MeasurePlayer",
@@ -3581,8 +3616,8 @@
           "kind": "plugin",
           "name": "PerfMon",
           "item": null,
-          "support": "degraded",
-          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "support": "supported",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk, LogicalDisk (by drive letter) and System counters that Linux has; others read 0 and are logged.",
           "sections": [
             "DriveAccess1",
             "DriveAccess2",
@@ -3594,7 +3629,7 @@
           "kind": "plugin",
           "name": "SysInfo",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
           "sections": [
             "MeasureIP",
@@ -3605,8 +3640,8 @@
           "kind": "plugin",
           "name": "WebParser",
           "item": null,
-          "support": "degraded",
-          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "support": "supported",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent come from rainwidget.ini. HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
           "sections": [
             "MeasureEX",
             "MeasureWeather",
@@ -3618,7 +3653,7 @@
           "kind": "plugin",
           "name": "Win7AudioPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "The default output's volume, mute and name, and its bangs, through WirePlumber's wpctl; read again when PipeWire reports a change.",
           "sections": [
             "MeasureWin7Audio"

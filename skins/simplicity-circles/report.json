@@ -27,7 +27,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -49,7 +49,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -70,7 +70,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -81,7 +81,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -104,7 +104,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -127,7 +127,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -138,7 +138,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -149,7 +149,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -184,7 +184,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -315,7 +315,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -359,6 +359,16 @@
         },
         {
           "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "mBatteryLife"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "RotationAngle",
           "item": "METER-23",
           "support": "supported",
@@ -383,7 +393,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -405,7 +415,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -416,7 +426,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -437,7 +447,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -448,7 +458,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -481,7 +491,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -495,7 +505,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -509,7 +519,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -541,7 +551,7 @@
           "kind": "plugin",
           "name": "PowerPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
           "sections": [
             "mBatteryPercent",
@@ -562,7 +572,7 @@
     },
     {
       "file": "Simply-Circles\\Drives\\HDD1\\HDD1.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -582,7 +592,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1",
@@ -595,7 +605,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -616,7 +626,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -627,7 +637,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -660,7 +670,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -671,7 +681,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mUsedDiskSpace",
@@ -694,7 +704,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -705,7 +715,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -716,7 +726,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -751,7 +761,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -775,7 +785,7 @@
           "kind": "option",
           "name": "Label",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mDiskLabel"
@@ -862,7 +872,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -918,7 +928,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -940,7 +950,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -951,7 +961,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -962,7 +972,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -973,7 +983,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -1006,7 +1016,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1020,7 +1030,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1034,7 +1044,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1055,7 +1065,7 @@
     },
     {
       "file": "Simply-Circles\\Drives\\HDD2\\HDD2.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -1075,7 +1085,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1",
@@ -1088,7 +1098,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -1109,7 +1119,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -1120,7 +1130,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -1153,7 +1163,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -1164,7 +1174,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mUsedDiskSpace",
@@ -1187,7 +1197,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1198,7 +1208,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1209,7 +1219,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1244,7 +1254,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1268,7 +1278,7 @@
           "kind": "option",
           "name": "Label",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mDiskLabel"
@@ -1355,7 +1365,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -1411,7 +1421,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -1433,7 +1443,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -1444,7 +1454,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1455,7 +1465,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -1466,7 +1476,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -1499,7 +1509,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1513,7 +1523,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1527,7 +1537,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1548,7 +1558,7 @@
     },
     {
       "file": "Simply-Circles\\Drives\\HDD3\\HDD3.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -1568,7 +1578,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1",
@@ -1581,7 +1591,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -1602,7 +1612,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -1613,7 +1623,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -1646,7 +1656,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -1657,7 +1667,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mUsedDiskSpace",
@@ -1680,7 +1690,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1691,7 +1701,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1702,7 +1712,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1737,7 +1747,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -1761,7 +1771,7 @@
           "kind": "option",
           "name": "Label",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mDiskLabel"
@@ -1848,7 +1858,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -1904,7 +1914,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -1926,7 +1936,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -1937,7 +1947,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -1948,7 +1958,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -1959,7 +1969,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -1992,7 +2002,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2006,7 +2016,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2020,7 +2030,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2041,7 +2051,7 @@
     },
     {
       "file": "Simply-Circles\\Memory\\RAM\\mem_RAM.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -2061,7 +2071,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -2082,7 +2092,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -2103,7 +2113,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -2114,7 +2124,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -2147,7 +2157,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -2169,7 +2179,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2180,7 +2190,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2191,7 +2201,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2226,7 +2236,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2327,7 +2337,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -2383,7 +2393,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -2405,7 +2415,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -2416,7 +2426,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2427,7 +2437,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -2438,7 +2448,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -2470,7 +2480,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2484,7 +2494,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2498,7 +2508,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2519,7 +2529,7 @@
     },
     {
       "file": "Simply-Circles\\Memory\\SWAP\\mem_SWAP.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -2539,7 +2549,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -2560,7 +2570,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -2581,7 +2591,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -2592,7 +2602,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -2625,7 +2635,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -2647,7 +2657,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2658,7 +2668,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2669,7 +2679,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2704,7 +2714,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2805,7 +2815,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -2861,7 +2871,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -2883,7 +2893,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -2894,7 +2904,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -2905,7 +2915,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -2916,7 +2926,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -2948,7 +2958,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2962,7 +2972,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -2976,7 +2986,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3017,7 +3027,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -3027,7 +3037,7 @@
           "kind": "measure",
           "name": "NetIn",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "mDownload",
@@ -3038,7 +3048,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -3059,7 +3069,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -3068,9 +3078,19 @@
         },
         {
           "kind": "option",
+          "name": "!ResetStats",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: !ResetStats is not supported yet",
+          "sections": [
+            "1String"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -3104,7 +3124,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -3115,8 +3135,18 @@
           "kind": "option",
           "name": "Cumulative",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "mDownloadTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Cumulative=1",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Cumulative=1 is not supported yet",
           "sections": [
             "mDownloadTotal"
           ]
@@ -3136,7 +3166,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3147,7 +3177,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3158,7 +3188,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3193,7 +3223,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3207,7 +3237,7 @@
           "kind": "option",
           "name": "Interface",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "mDownload",
@@ -3295,7 +3325,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -3351,7 +3381,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -3373,7 +3403,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -3384,7 +3414,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3395,7 +3425,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -3406,7 +3436,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -3437,7 +3467,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3451,7 +3481,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3465,7 +3495,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3487,7 +3517,7 @@
           "kind": "bang",
           "name": "ResetStats",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "1String"
@@ -3519,7 +3549,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -3529,7 +3559,7 @@
           "kind": "measure",
           "name": "NetOut",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "mUpload",
@@ -3540,7 +3570,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -3561,7 +3591,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -3570,9 +3600,19 @@
         },
         {
           "kind": "option",
+          "name": "!ResetStats",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: !ResetStats is not supported yet",
+          "sections": [
+            "1String"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -3606,7 +3646,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -3617,8 +3657,18 @@
           "kind": "option",
           "name": "Cumulative",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "mUploadTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Cumulative=1",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Cumulative=1 is not supported yet",
           "sections": [
             "mUploadTotal"
           ]
@@ -3638,7 +3688,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3649,7 +3699,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3660,7 +3710,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3695,7 +3745,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3709,7 +3759,7 @@
           "kind": "option",
           "name": "Interface",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "mUpload",
@@ -3797,7 +3847,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -3853,7 +3903,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -3875,7 +3925,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -3886,7 +3936,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -3897,7 +3947,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -3908,7 +3958,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -3939,7 +3989,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3953,7 +4003,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3967,7 +4017,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -3989,7 +4039,7 @@
           "kind": "bang",
           "name": "ResetStats",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "1String"
@@ -4001,7 +4051,7 @@
     },
     {
       "file": "Simply-Circles\\Network\\Wifi\\Wifi.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -4021,7 +4071,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -4042,7 +4092,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -4063,7 +4113,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -4074,7 +4124,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -4097,7 +4147,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -4119,7 +4169,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4130,7 +4180,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4141,7 +4191,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4176,7 +4226,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4267,7 +4317,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -4334,7 +4384,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -4356,7 +4406,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -4367,7 +4417,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4378,7 +4428,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -4389,7 +4439,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -4421,7 +4471,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4435,7 +4485,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4449,7 +4499,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4461,7 +4511,7 @@
           "kind": "plugin",
           "name": "WiFiStatus",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
           "sections": [
             "mWifiPercent",
@@ -4481,7 +4531,7 @@
     },
     {
       "file": "Simply-Circles\\Player\\Player.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -4501,7 +4551,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -4527,7 +4577,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -4548,7 +4598,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -4559,7 +4609,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -4592,7 +4642,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -4615,7 +4665,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4626,7 +4676,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4637,7 +4687,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4672,7 +4722,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4803,7 +4853,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -4865,7 +4915,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -4887,7 +4937,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -4898,7 +4948,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -4909,7 +4959,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -4930,7 +4980,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -4960,7 +5010,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4974,7 +5024,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -4988,7 +5038,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5001,7 +5051,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "spacer"
           ]
@@ -5030,7 +5080,7 @@
           "kind": "plugin",
           "name": "NowPlaying",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
           "sections": [
             "mPlayer",
@@ -5048,7 +5098,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\CoreTemp\\Core1\\Core1.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -5068,7 +5118,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -5089,7 +5139,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -5110,7 +5160,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -5121,7 +5171,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -5144,7 +5194,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -5166,7 +5216,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5177,7 +5227,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5188,7 +5238,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5223,7 +5273,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5305,7 +5355,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -5373,7 +5423,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -5395,7 +5445,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -5406,7 +5456,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5417,7 +5467,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -5428,7 +5478,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -5459,7 +5509,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5473,7 +5523,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5487,7 +5537,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5499,7 +5549,7 @@
           "kind": "plugin",
           "name": "MSIAfterburner",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
           "sections": [
             "mLoad",
@@ -5512,7 +5562,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\CoreTemp\\Core2\\Core2.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -5532,7 +5582,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -5553,7 +5603,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -5574,7 +5624,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -5585,7 +5635,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -5608,7 +5658,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -5630,7 +5680,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5641,7 +5691,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5652,7 +5702,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5687,7 +5737,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5769,7 +5819,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -5837,7 +5887,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -5859,7 +5909,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -5870,7 +5920,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -5881,7 +5931,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -5892,7 +5942,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -5923,7 +5973,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5937,7 +5987,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5951,7 +6001,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -5963,7 +6013,7 @@
           "kind": "plugin",
           "name": "MSIAfterburner",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
           "sections": [
             "mLoad",
@@ -5976,7 +6026,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\CoreTemp\\Core3\\Core3.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -5996,7 +6046,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -6017,7 +6067,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -6038,7 +6088,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -6049,7 +6099,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -6072,7 +6122,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -6094,7 +6144,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6105,7 +6155,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6116,7 +6166,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6151,7 +6201,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6233,7 +6283,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -6301,7 +6351,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -6323,7 +6373,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -6334,7 +6384,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6345,7 +6395,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -6356,7 +6406,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -6387,7 +6437,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6401,7 +6451,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6415,7 +6465,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6427,7 +6477,7 @@
           "kind": "plugin",
           "name": "MSIAfterburner",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
           "sections": [
             "mLoad",
@@ -6440,7 +6490,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\CoreTemp\\Core4\\Core4.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -6460,7 +6510,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -6481,7 +6531,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -6502,7 +6552,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -6513,7 +6563,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -6536,7 +6586,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -6558,7 +6608,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6569,7 +6619,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6580,7 +6630,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6615,7 +6665,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6697,7 +6747,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -6765,7 +6815,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -6787,7 +6837,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -6798,7 +6848,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -6809,7 +6859,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -6820,7 +6870,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -6851,7 +6901,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6865,7 +6915,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6879,7 +6929,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -6891,7 +6941,7 @@
           "kind": "plugin",
           "name": "MSIAfterburner",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
           "sections": [
             "mLoad",
@@ -6904,7 +6954,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\CoreTemp\\CoreTemp.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -6926,7 +6976,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -6947,7 +6997,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -6968,7 +7018,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -6979,7 +7029,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -7002,7 +7052,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -7024,7 +7074,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7035,7 +7085,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7046,7 +7096,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7083,7 +7133,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7165,7 +7215,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -7223,7 +7273,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -7245,7 +7295,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -7256,7 +7306,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7267,7 +7317,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -7278,7 +7328,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -7312,7 +7362,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7326,7 +7376,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7340,7 +7390,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7352,7 +7402,7 @@
           "kind": "plugin",
           "name": "MSIAfterburner",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
           "sections": [
             "mTemp",
@@ -7365,7 +7415,7 @@
     },
     {
       "file": "Simply-Circles\\Processor\\cpu.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -7395,7 +7445,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -7415,7 +7465,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -7436,7 +7486,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -7447,7 +7497,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -7470,7 +7520,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -7492,7 +7542,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7503,7 +7553,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7514,7 +7564,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7549,7 +7599,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7640,7 +7690,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -7716,7 +7766,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -7738,7 +7788,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -7749,7 +7799,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -7760,7 +7810,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -7771,7 +7821,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -7801,7 +7851,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7815,7 +7865,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7829,7 +7879,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -7841,7 +7891,7 @@
           "kind": "plugin",
           "name": "UsageMonitor",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Process, Processor, Memory, Network Interface, PhysicalDisk and System counters from /proc and /sys, sampled every second. The GPU and VRAM aliases read nothing: Linux has no GPU Engine counters yet.",
           "sections": [
             "mTopProcess"
@@ -7860,7 +7910,7 @@
     },
     {
       "file": "Simply-Circles\\Recycle\\Trash.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -7881,7 +7931,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -7902,7 +7952,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -7923,7 +7973,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -7934,7 +7984,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -7967,7 +8017,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -7989,7 +8039,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8000,7 +8050,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8011,7 +8061,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8047,7 +8097,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8139,7 +8189,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -8197,7 +8247,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -8219,7 +8269,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -8230,7 +8280,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8241,7 +8291,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -8252,7 +8302,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -8285,7 +8335,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8299,7 +8349,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8313,7 +8363,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8326,7 +8376,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "1String"
           ]
@@ -8348,7 +8398,7 @@
     },
     {
       "file": "Simply-Circles\\Recycle\\Trash_auto.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -8369,7 +8419,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -8390,7 +8440,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -8411,7 +8461,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -8422,7 +8472,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -8455,7 +8505,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -8477,7 +8527,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8488,7 +8538,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8499,7 +8549,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8525,7 +8575,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8637,7 +8687,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -8695,7 +8745,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -8717,7 +8767,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -8728,7 +8778,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -8739,7 +8789,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -8750,7 +8800,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -8783,7 +8833,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8797,7 +8847,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8811,7 +8861,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -8824,7 +8874,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "mTrashSize",
             "1String"
@@ -8857,7 +8907,7 @@
     },
     {
       "file": "Simply-Circles\\Settings.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -8874,7 +8924,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "Background",
@@ -8890,7 +8940,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Title1",
@@ -8951,7 +9001,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "Background",
@@ -9025,7 +9075,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title1",
@@ -9086,7 +9136,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title1",
@@ -9147,7 +9197,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title1",
@@ -9208,7 +9258,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "Background",
@@ -9230,7 +9280,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Background",
@@ -9291,7 +9341,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "heightKey",
@@ -9357,7 +9407,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "Background",
@@ -9422,7 +9472,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "Background",
@@ -9434,7 +9484,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "Title1",
@@ -9494,7 +9544,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Inst1",
@@ -9531,7 +9581,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Title1",
@@ -9712,7 +9762,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Background",
@@ -9728,7 +9778,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Background",
@@ -9796,7 +9846,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Background",
@@ -9875,7 +9925,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "heightValue",
             "widthValue",
@@ -9951,8 +10001,8 @@
           "kind": "plugin",
           "name": "InputText",
           "item": null,
-          "support": "degraded",
-          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "support": "supported",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat, input methods (text-input-v3), copy and paste through the desktop clipboard, undo, word moves and clicks that place the caret; no right-click edit menu (D139).",
           "sections": [
             "mInputLeft",
             "mInputRight"
@@ -9971,7 +10021,7 @@
     },
     {
       "file": "Simply-Circles\\Time\\Date.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -9991,7 +10041,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -10001,7 +10051,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mDay#",
@@ -10013,7 +10063,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -10034,7 +10084,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -10045,7 +10095,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -10068,7 +10118,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -10090,7 +10140,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10101,7 +10151,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10112,7 +10162,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10123,7 +10173,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mDay#",
@@ -10159,7 +10209,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10241,7 +10291,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -10288,7 +10338,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -10310,7 +10360,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -10321,7 +10371,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10332,7 +10382,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -10343,7 +10393,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -10373,7 +10423,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10387,7 +10437,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10401,7 +10451,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10415,7 +10465,7 @@
     },
     {
       "file": "Simply-Circles\\Time\\Time.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -10435,7 +10485,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -10445,7 +10495,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mTimeCircle",
@@ -10457,7 +10507,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -10478,7 +10528,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -10489,7 +10539,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -10512,7 +10562,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -10534,7 +10584,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10545,7 +10595,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10556,7 +10606,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10567,7 +10617,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mTime",
@@ -10602,7 +10652,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10683,7 +10733,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -10729,7 +10779,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -10751,7 +10801,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -10762,7 +10812,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10773,7 +10823,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -10784,7 +10834,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -10824,7 +10874,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10838,7 +10888,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10852,7 +10902,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -10866,7 +10916,7 @@
     },
     {
       "file": "Simply-Circles\\Time\\Weekday.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -10886,7 +10936,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -10896,7 +10946,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mWeekday#",
@@ -10908,7 +10958,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -10929,7 +10979,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -10940,7 +10990,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -10963,7 +11013,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -10985,7 +11035,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -10996,7 +11046,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11007,7 +11057,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11018,7 +11068,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "mWeekday#",
@@ -11054,7 +11104,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11136,7 +11186,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -11183,7 +11233,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -11205,7 +11255,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -11216,7 +11266,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11227,7 +11277,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -11238,7 +11288,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -11268,7 +11318,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11282,7 +11332,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11296,7 +11346,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11310,7 +11360,7 @@
     },
     {
       "file": "Simply-Circles\\Weather\\Weather.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -11331,7 +11381,7 @@
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -11360,7 +11410,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "spacer"
@@ -11381,7 +11431,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -11392,7 +11442,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "CircleBG",
@@ -11415,7 +11465,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -11447,7 +11497,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11458,7 +11508,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11469,7 +11519,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11505,7 +11555,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11597,7 +11647,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "spacer",
@@ -11663,7 +11713,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "spacer",
@@ -11685,7 +11735,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "1String",
@@ -11696,7 +11746,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "1String",
@@ -11707,7 +11757,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "1String",
@@ -11738,7 +11788,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "mAlways1"
@@ -11768,7 +11818,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11782,7 +11832,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11796,7 +11846,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "spacer",
@@ -11808,8 +11858,8 @@
           "kind": "plugin",
           "name": "WebParser",
           "item": null,
-          "support": "degraded",
-          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "support": "supported",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent come from rainwidget.ini. HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
           "sections": [
             "mWeatherLink",
             "mTempUnit",
@@ -11836,13 +11886,13 @@
     },
     {
       "file": "Simply-Circles\\_Bars\\BarH2.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "bgImage"
@@ -11862,7 +11912,7 @@
           "kind": "option",
           "name": "Blur",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -11872,7 +11922,7 @@
           "kind": "option",
           "name": "BlurRegion",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -11882,7 +11932,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -11902,7 +11952,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -11912,7 +11962,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -11922,7 +11972,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -11942,7 +11992,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -11952,7 +12002,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -11962,7 +12012,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -11974,13 +12024,13 @@
     },
     {
       "file": "Simply-Circles\\_Bars\\BarV2.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "bgImage"
@@ -12000,7 +12050,7 @@
           "kind": "option",
           "name": "Blur",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12010,7 +12060,7 @@
           "kind": "option",
           "name": "BlurRegion",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12020,7 +12070,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12040,7 +12090,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12050,7 +12100,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12060,7 +12110,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12080,7 +12130,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12090,7 +12140,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12100,7 +12150,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12112,13 +12162,13 @@
     },
     {
       "file": "Simply-Circles\\_Bars\\Bar_H.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "bgImage"
@@ -12138,7 +12188,7 @@
           "kind": "option",
           "name": "Blur",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12148,7 +12198,7 @@
           "kind": "option",
           "name": "BlurRegion",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12158,7 +12208,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12178,7 +12228,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12188,7 +12238,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12198,7 +12248,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12218,7 +12268,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12228,7 +12278,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12238,7 +12288,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12250,13 +12300,13 @@
     },
     {
       "file": "Simply-Circles\\_Bars\\Bar_V.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "bgImage"
@@ -12276,7 +12326,7 @@
           "kind": "option",
           "name": "Blur",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12286,7 +12336,7 @@
           "kind": "option",
           "name": "BlurRegion",
           "item": "PLAT-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "COSMIC (layer-shell, blur, toplevel info)",
           "sections": [
             "Rainmeter"
@@ -12296,7 +12346,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12316,7 +12366,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12326,7 +12376,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12336,7 +12386,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "bgImage"
@@ -12356,7 +12406,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12366,7 +12416,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12376,7 +12426,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "bgImage"
@@ -12388,7 +12438,7 @@
     },
     {
       "file": "Simply-Circles\\_Shared\\wGet.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -12414,7 +12464,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BG",
@@ -12430,7 +12480,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "CloseButton",
@@ -12454,7 +12504,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "BG",
@@ -12491,7 +12541,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "ResultL1",
@@ -12533,7 +12583,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "CloseButton",
@@ -12557,7 +12607,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "CloseButton",
@@ -12581,7 +12631,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "CloseButton",
@@ -12605,7 +12655,7 @@
           "kind": "option",
           "name": "GradientAngle",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "BG",
@@ -12646,7 +12696,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BG",
@@ -12723,7 +12773,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "BG",
@@ -12741,7 +12791,7 @@
           "kind": "option",
           "name": "SolidColor2",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "BG",
@@ -12753,7 +12803,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "CloseButton",
@@ -12770,7 +12820,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "CloseButton",
@@ -12786,7 +12836,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "CloseButton",
@@ -12845,7 +12895,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BG",
@@ -12867,7 +12917,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BG",
@@ -12898,7 +12948,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BG",
@@ -12930,7 +12980,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "Query"
           ]
@@ -12988,8 +13038,8 @@
           "kind": "plugin",
           "name": "InputText",
           "item": null,
-          "support": "degraded",
-          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "support": "supported",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat, input methods (text-input-v3), copy and paste through the desktop clipboard, undo, word moves and clicks that place the caret; no right-click edit menu (D139).",
           "sections": [
             "mInput"
           ]
@@ -12998,8 +13048,8 @@
           "kind": "plugin",
           "name": "WebParser",
           "item": null,
-          "support": "degraded",
-          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "support": "supported",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent come from rainwidget.ini. HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
           "sections": [
             "mParseC1",
             "mParseL1",
@@ -13019,13 +13069,13 @@
     },
     {
       "file": "Simply-Circles\\info.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "meterenpty"
@@ -13045,7 +13095,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "meterenpty"

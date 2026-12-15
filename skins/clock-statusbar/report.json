@@ -26,7 +26,7 @@
           "kind": "measure",
           "name": "NetIn",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetIn"
@@ -36,7 +36,7 @@
           "kind": "measure",
           "name": "NetOut",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetOut"
@@ -61,7 +61,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -72,7 +72,7 @@
           "kind": "meter",
           "name": "Bar",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -82,7 +82,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BatteryIcon",
@@ -99,7 +99,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "BatteryPercent",
@@ -124,7 +124,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "BatteryPercent",
@@ -161,7 +161,7 @@
           "kind": "option",
           "name": "BarColor",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -171,7 +171,7 @@
           "kind": "option",
           "name": "BarOrientation",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -208,7 +208,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -223,7 +223,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -238,7 +238,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -251,7 +251,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -275,7 +275,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -335,7 +335,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BatteryIcon",
@@ -422,9 +422,19 @@
         },
         {
           "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "MeasureBatteryLife"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "BatteryPercent",
@@ -435,7 +445,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "BatteryPercent",
@@ -459,7 +469,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -473,7 +483,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -496,7 +506,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -520,7 +530,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "Image"
           ]
@@ -569,7 +579,7 @@
           "kind": "plugin",
           "name": "PowerPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
           "sections": [
             "MeasureBatteryPercent",
@@ -581,7 +591,7 @@
           "kind": "plugin",
           "name": "SysInfo",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
           "sections": [
             "MeasureInt"
@@ -591,7 +601,7 @@
           "kind": "plugin",
           "name": "WiFiStatus",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
           "sections": [
             "MeasureWiFi"
@@ -601,7 +611,7 @@
           "kind": "plugin",
           "name": "Win7AudioPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "The default output's volume, mute and name, and its bangs, through WirePlumber's wpctl; read again when PipeWire reports a change.",
           "sections": [
             "MeasureSound"
@@ -632,13 +642,13 @@
     },
     {
       "file": "Clock+StatusBar\\Clock.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -649,7 +659,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "Pointer1",
@@ -663,7 +673,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Time",
@@ -684,7 +694,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "Time",
@@ -695,7 +705,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Time",
@@ -706,7 +716,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Time",
@@ -717,7 +727,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Time",
@@ -728,7 +738,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -739,7 +749,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Pointer1",
@@ -763,7 +773,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "Pointer1",
@@ -802,7 +812,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Time",
@@ -823,7 +833,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Pointer1",
@@ -834,7 +844,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Pointer1",
@@ -850,7 +860,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Pointer1",
@@ -928,7 +938,7 @@
           "kind": "measure",
           "name": "NetIn",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetIn"
@@ -938,7 +948,7 @@
           "kind": "measure",
           "name": "NetOut",
           "item": "MEAS-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
           "sections": [
             "MeasureNetOut"
@@ -963,7 +973,7 @@
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -974,7 +984,7 @@
           "kind": "meter",
           "name": "Bar",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -984,7 +994,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BatteryIcon",
@@ -1001,7 +1011,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "BatteryPercent",
@@ -1024,7 +1034,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "BatteryPercent",
@@ -1059,7 +1069,7 @@
           "kind": "option",
           "name": "BarColor",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -1069,7 +1079,7 @@
           "kind": "option",
           "name": "BarOrientation",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "BatteryBar"
@@ -1106,7 +1116,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -1119,7 +1129,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -1132,7 +1142,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "BatteryPercent",
@@ -1143,7 +1153,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -1167,7 +1177,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -1227,7 +1237,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "BatteryIcon",
@@ -1312,9 +1322,19 @@
         },
         {
           "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "MeasureBatteryLife"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "BatteryPercent"
@@ -1324,7 +1344,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "BatteryPercent",
@@ -1346,7 +1366,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -1361,7 +1381,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryIcon",
@@ -1383,7 +1403,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "BatteryBar",
@@ -1402,7 +1422,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "Image"
           ]
@@ -1451,7 +1471,7 @@
           "kind": "plugin",
           "name": "PowerPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
           "sections": [
             "MeasureBatteryPercent",
@@ -1463,7 +1483,7 @@
           "kind": "plugin",
           "name": "SysInfo",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
           "sections": [
             "MeasureInt"
@@ -1473,7 +1493,7 @@
           "kind": "plugin",
           "name": "WiFiStatus",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
           "sections": [
             "MeasureWiFi"
@@ -1483,7 +1503,7 @@
           "kind": "plugin",
           "name": "Win7AudioPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "The default output's volume, mute and name, and its bangs, through WirePlumber's wpctl; read again when PipeWire reports a change.",
           "sections": [
             "MeasureSound"

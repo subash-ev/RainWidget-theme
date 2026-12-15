@@ -112,7 +112,7 @@
           "kind": "meter",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "BG",
@@ -271,7 +271,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Title",
@@ -503,7 +503,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "Title",
@@ -738,9 +738,19 @@
         },
         {
           "kind": "option",
+          "name": "Border!=0|none|default",
+          "item": "PLUG-25",
+          "support": "degraded",
+          "why": "FrostedGlass: Border!=0|none|default is not supported yet",
+          "sections": [
+            "Blur"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "DispStat",
@@ -884,7 +894,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title",
@@ -1106,7 +1116,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title",
@@ -1328,7 +1338,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "Title",
@@ -2386,7 +2396,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "B",
@@ -2902,7 +2912,7 @@
           "kind": "option",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "BG",
@@ -3061,7 +3071,7 @@
           "kind": "option",
           "name": "SkinHeight",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -3098,7 +3108,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "Title",
@@ -3163,7 +3173,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Title",
@@ -3377,7 +3387,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Title",
@@ -3741,7 +3751,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "Title",
@@ -4106,7 +4116,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "DispBTN1",
             "DispBTN2",
@@ -4792,7 +4802,7 @@
           "kind": "plugin",
           "name": "FrostedGlass",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Ported from the GPL-3.0 fork KazukiGames82/RmPlugin-FrostedGlass 1.2.3.0 (D94): Type/Accent, Disabled, BlurEnabled and the ToggleBlur, EnableBlur and DisableBlur commands ask the compositor to blur the whole window, in its own style. Acrylic and Mica are the desktop's blur. Backdrop colours, shadows, corners, border colours and dark mode are not drawn; the measure logs them once.",
           "sections": [
             "Blur"
@@ -4802,8 +4812,8 @@
           "kind": "plugin",
           "name": "InputText",
           "item": null,
-          "support": "degraded",
-          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "support": "supported",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat, input methods (text-input-v3), copy and paste through the desktop clipboard, undo, word moves and clicks that place the caret; no right-click edit menu (D139).",
           "sections": [
             "DispInput1",
             "DispInput2",
@@ -4924,7 +4934,7 @@
           "kind": "measure",
           "name": "NowPlaying",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "St1",
@@ -5047,7 +5057,7 @@
           "kind": "measure",
           "name": "WebParser",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck",
@@ -5058,7 +5068,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "FBG1",
@@ -5075,7 +5085,7 @@
           "kind": "meter",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "Background",
@@ -5092,7 +5102,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "InfA",
@@ -5115,7 +5125,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "InfA",
@@ -5157,7 +5167,7 @@
           "kind": "option",
           "name": "ClipString",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "InfA",
@@ -5212,7 +5222,7 @@
           "kind": "option",
           "name": "Download",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateDownload"
@@ -5222,7 +5232,7 @@
           "kind": "option",
           "name": "DownloadFile",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateDownload"
@@ -5358,7 +5368,7 @@
           "kind": "option",
           "name": "FinishAction",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck",
@@ -5369,7 +5379,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "InfA",
@@ -5468,7 +5478,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "FBG1",
@@ -5606,7 +5616,7 @@
           "kind": "option",
           "name": "ImageTint",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "AlbumArtF",
@@ -5690,7 +5700,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "InfA",
@@ -5785,7 +5795,7 @@
           "kind": "option",
           "name": "PlayerName",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "St1",
@@ -5796,7 +5806,7 @@
           "kind": "option",
           "name": "PlayerType",
           "item": "PLUG-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "NowPlaying",
           "sections": [
             "St1",
@@ -5858,7 +5868,7 @@
           "kind": "option",
           "name": "PreserveAspectRatio",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "AlbumArtF",
@@ -5869,7 +5879,7 @@
           "kind": "option",
           "name": "RegExp",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck"
@@ -5928,7 +5938,7 @@
           "kind": "option",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "Background",
@@ -5945,7 +5955,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "FBG1",
@@ -6033,7 +6043,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "Pos",
@@ -6044,7 +6054,7 @@
           "kind": "option",
           "name": "StringIndex",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck"
@@ -6103,7 +6113,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "Pos"
@@ -6286,7 +6296,7 @@
           "kind": "option",
           "name": "UpdateRate",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck"
@@ -6296,7 +6306,7 @@
           "kind": "option",
           "name": "Url",
           "item": "MEAS-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
           "sections": [
             "UpdateCheck",
@@ -6307,7 +6317,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "InfA",
@@ -6326,7 +6336,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "InfA",
@@ -6354,7 +6364,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "InfA",
@@ -6393,7 +6403,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "Rainmeter",
             "UpdateVerCheck",
@@ -6556,7 +6566,7 @@
           "kind": "bang",
           "name": "SkinCustomMenu",
           "item": "BANG-18",
-          "support": "degraded",
+          "support": "supported",
           "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
           "sections": [
             "Rainmeter"
@@ -6566,7 +6576,7 @@
           "kind": "bang",
           "name": "SkinMenu",
           "item": "BANG-18",
-          "support": "degraded",
+          "support": "supported",
           "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
           "sections": [
             "Rainmeter"
@@ -6707,7 +6717,7 @@
           "kind": "plugin",
           "name": "FileView",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Lists folders on a worker, with every option, Type and command; icons from the desktop's icon theme, written only in the skins folder; Properties through the file manager. ContextMenu has no Linux counterpart.",
           "sections": [
             "ArtPath"
@@ -6717,7 +6727,7 @@
           "kind": "plugin",
           "name": "FrostedGlass",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Ported from the GPL-3.0 fork KazukiGames82/RmPlugin-FrostedGlass 1.2.3.0 (D94): Type/Accent, Disabled, BlurEnabled and the ToggleBlur, EnableBlur and DisableBlur commands ask the compositor to blur the whole window, in its own style. Acrylic and Mica are the desktop's blur. Backdrop colours, shadows, corners, border colours and dark mode are not drawn; the measure logs them once.",
           "sections": [
             "Blur"
@@ -6737,7 +6747,7 @@
           "kind": "plugin",
           "name": "NowPlaying",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
           "sections": [
             "Title",
@@ -6764,7 +6774,7 @@
           "kind": "plugin",
           "name": "RunCommand",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
           "sections": [
             "Action1",

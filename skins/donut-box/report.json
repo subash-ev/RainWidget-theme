@@ -26,7 +26,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -36,7 +36,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterBatteryPercent"
@@ -46,7 +46,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -57,7 +57,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -67,7 +67,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterBatteryPercent"
@@ -77,7 +77,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterBatteryPercent"
@@ -87,7 +87,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterBatteryPercent"
@@ -97,7 +97,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground"
@@ -147,7 +147,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -198,9 +198,20 @@
         },
         {
           "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "MeasureBatteryLifeTimeH",
+            "MeasureBatteryLifeTimeM"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterBatteryPercent"
@@ -210,7 +221,7 @@
           "kind": "option",
           "name": "StringStyle",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterBatteryPercent"
@@ -220,7 +231,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterBatteryPercent"
@@ -240,7 +251,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground"
@@ -250,7 +261,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -261,7 +272,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -302,7 +313,7 @@
           "kind": "plugin",
           "name": "PowerPlugin",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
           "sections": [
             "MeasureBatteryPercent",
@@ -324,7 +335,7 @@
     },
     {
       "file": "Donut Box\\CPU\\Choco CPU.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -340,7 +351,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -360,7 +371,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterCPUText"
@@ -370,7 +381,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -382,7 +393,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -392,7 +403,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterCPUText"
@@ -402,7 +413,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterCPUText"
@@ -412,7 +423,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterCPUText"
@@ -422,7 +433,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -433,7 +444,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -533,7 +544,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterCPUText"
@@ -543,7 +554,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterCPUText"
@@ -563,7 +574,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -574,7 +585,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -585,7 +596,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -605,13 +616,13 @@
     },
     {
       "file": "Donut Box\\Clock\\Pondering Clock.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
           "name": "Time",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime",
@@ -622,7 +633,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -644,7 +655,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -657,7 +668,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -667,7 +678,7 @@
           "kind": "option",
           "name": "Format",
           "item": "MEAS-6",
-          "support": "degraded",
+          "support": "supported",
           "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
           "sections": [
             "MeasureTime2"
@@ -677,7 +688,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -710,7 +721,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -780,7 +791,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "Hours",
@@ -849,7 +860,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -862,7 +873,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -875,7 +886,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -900,13 +911,13 @@
     },
     {
       "file": "Donut Box\\DISK\\Crispy Disk.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk",
@@ -917,7 +928,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -937,7 +948,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterDiskText"
@@ -947,7 +958,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -959,7 +970,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk",
@@ -970,7 +981,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -980,7 +991,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -990,7 +1001,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -1000,7 +1011,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -1010,7 +1021,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1021,7 +1032,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -1121,7 +1132,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterDiskText"
@@ -1131,7 +1142,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterDiskText"
@@ -1141,7 +1152,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk"
@@ -1172,7 +1183,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1183,7 +1194,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1194,7 +1205,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1214,13 +1225,13 @@
     },
     {
       "file": "Donut Box\\DISK2\\Blueberry Disk.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
           "name": "FreeDiskSpace",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk",
@@ -1231,7 +1242,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -1251,7 +1262,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterDiskText"
@@ -1261,7 +1272,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -1273,7 +1284,7 @@
           "kind": "option",
           "name": "Drive",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk",
@@ -1284,7 +1295,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -1294,7 +1305,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -1304,7 +1315,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -1314,7 +1325,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterDiskText"
@@ -1324,7 +1335,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1335,7 +1346,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -1435,7 +1446,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterDiskText"
@@ -1445,7 +1456,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterDiskText"
@@ -1455,7 +1466,7 @@
           "kind": "option",
           "name": "Total",
           "item": "MEAS-4",
-          "support": "degraded",
+          "support": "supported",
           "why": "FreeDiskSpace",
           "sections": [
             "MeasureTotalDisk"
@@ -1486,7 +1497,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1497,7 +1508,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1508,7 +1519,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1528,7 +1539,7 @@
     },
     {
       "file": "Donut Box\\RAM\\Banana RAM.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -1544,7 +1555,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -1564,7 +1575,7 @@
           "kind": "meter",
           "name": "String",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterRAMText"
@@ -1574,7 +1585,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "MeterBackground",
@@ -1586,7 +1597,7 @@
           "kind": "option",
           "name": "DynamicWindowSize",
           "item": "SKIN-3",
-          "support": "degraded",
+          "support": "supported",
           "why": "DynamicWindowSize, SkinWidth, SkinHeight",
           "sections": [
             "Rainmeter"
@@ -1596,7 +1607,7 @@
           "kind": "option",
           "name": "FontColor",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterRAMText"
@@ -1606,7 +1617,7 @@
           "kind": "option",
           "name": "FontFace",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterRAMText"
@@ -1616,7 +1627,7 @@
           "kind": "option",
           "name": "FontSize",
           "item": "METER-10",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
           "sections": [
             "MeterRAMText"
@@ -1626,7 +1637,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1637,7 +1648,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBackground"
@@ -1727,7 +1738,7 @@
           "kind": "option",
           "name": "StringAlign",
           "item": "METER-11",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
           "sections": [
             "MeterRAMText"
@@ -1737,7 +1748,7 @@
           "kind": "option",
           "name": "Text",
           "item": "METER-9",
-          "support": "degraded",
+          "support": "supported",
           "why": "String: Text with %N, Prefix, Postfix",
           "sections": [
             "MeterRAMText"
@@ -1767,7 +1778,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1778,7 +1789,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",
@@ -1789,7 +1800,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBackground",

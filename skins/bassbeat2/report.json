@@ -174,7 +174,7 @@
           "kind": "meter",
           "name": "Bar",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "0",
@@ -303,7 +303,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterBG",
@@ -314,7 +314,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "0",
@@ -514,7 +514,7 @@
           "kind": "option",
           "name": "BarColor",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "0",
@@ -643,7 +643,7 @@
           "kind": "option",
           "name": "BarOrientation",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "0",
@@ -812,7 +812,7 @@
           "kind": "option",
           "name": "Flip",
           "item": "METER-20",
-          "support": "degraded",
+          "support": "supported",
           "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
           "sections": [
             "0",
@@ -1279,7 +1279,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBG",
@@ -1408,9 +1408,19 @@
         },
         {
           "kind": "option",
+          "name": "ID",
+          "item": "PLUG-20",
+          "support": "degraded",
+          "why": "AudioLevelBeta: ID is not supported yet",
+          "sections": [
+            "Audio"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "Cover1"
@@ -1559,7 +1569,7 @@
           "kind": "option",
           "name": "MeterStyle",
           "item": "INI-12",
-          "support": "degraded",
+          "support": "supported",
           "why": "MeterStyle: several styles, inheritance and override order",
           "sections": [
             "Cover1"
@@ -1681,7 +1691,7 @@
           "kind": "option",
           "name": "SolidColor",
           "item": "METER-2",
-          "support": "degraded",
+          "support": "supported",
           "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
           "sections": [
             "MeterBG"
@@ -1830,7 +1840,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "MeterBG",
@@ -1961,7 +1971,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "0",
@@ -2091,7 +2101,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "0",
@@ -2232,7 +2242,7 @@
           "name": "CommandMeasure",
           "item": "BANG-6",
           "support": "supported",
-          "why": "!CommandMeasure",
+          "why": "!CommandMeasure, !PluginBang",
           "sections": [
             "Rainmeter"
           ]
@@ -2251,7 +2261,7 @@
           "kind": "bang",
           "name": "SkinCustomMenu",
           "item": "BANG-18",
-          "support": "degraded",
+          "support": "supported",
           "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
           "sections": [
             "Cover1"
@@ -2321,7 +2331,7 @@
           "kind": "plugin",
           "name": "AudioLevelBeta",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Levels, zero-padded spectrum, waveform and bands of what a PipeWire device plays or records, worked out per 10 ms packet as the plugin does, and parents that update themselves (UpdatesPerSecond); device IDs are PipeWire node names, and sizes past 2^20 are refused.",
           "sections": [
             "Audio",
@@ -2394,7 +2404,7 @@
     },
     {
       "file": "BassBeat2\\Settings\\Settings.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -2410,7 +2420,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterDummy"

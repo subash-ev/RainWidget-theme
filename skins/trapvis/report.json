@@ -7,7 +7,7 @@
   "skins": [
     {
       "file": "TrapNationVis\\Settings\\Settings.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -23,7 +23,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "MeterDummy"
@@ -1367,7 +1367,7 @@
           "kind": "meter",
           "name": "Image",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "CenterImage"
@@ -1377,7 +1377,7 @@
           "kind": "meter",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "VisShape5",
@@ -1392,7 +1392,7 @@
           "kind": "option",
           "name": "AntiAlias",
           "item": "METER-5",
-          "support": "degraded",
+          "support": "supported",
           "why": "AntiAlias",
           "sections": [
             "VisShape5",
@@ -5146,7 +5146,7 @@
           "kind": "option",
           "name": "H",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "VisShape5",
@@ -5160,9 +5160,19 @@
         },
         {
           "kind": "option",
+          "name": "ID",
+          "item": "PLUG-20",
+          "support": "degraded",
+          "why": "AudioLevelBeta: ID is not supported yet",
+          "sections": [
+            "Audio"
+          ]
+        },
+        {
+          "kind": "option",
           "name": "ImageAlpha",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "CenterImage"
@@ -5172,7 +5182,7 @@
           "kind": "option",
           "name": "ImageName",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "CenterImage"
@@ -5182,7 +5192,7 @@
           "kind": "option",
           "name": "ImagePath",
           "item": "METER-16",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
           "sections": [
             "CenterImage"
@@ -5192,7 +5202,7 @@
           "kind": "option",
           "name": "ImageTint",
           "item": "METER-17",
-          "support": "degraded",
+          "support": "supported",
           "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
           "sections": [
             "CenterImage"
@@ -5282,7 +5292,7 @@
           "kind": "option",
           "name": "Shape",
           "item": "METER-27",
-          "support": "degraded",
+          "support": "supported",
           "why": "Shape: Rectangle, Ellipse, Line",
           "sections": [
             "VisShape5",
@@ -5307,7 +5317,7 @@
           "kind": "option",
           "name": "W",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "VisShape5",
@@ -5323,7 +5333,7 @@
           "kind": "option",
           "name": "X",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "VisShape5",
@@ -5339,7 +5349,7 @@
           "kind": "option",
           "name": "Y",
           "item": "METER-1",
-          "support": "degraded",
+          "support": "supported",
           "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
           "sections": [
             "VisShape5",
@@ -5425,7 +5435,7 @@
           "kind": "plugin",
           "name": "AudioLevelBeta",
           "item": null,
-          "support": "degraded",
+          "support": "supported",
           "why": "Levels, zero-padded spectrum, waveform and bands of what a PipeWire device plays or records, worked out per 10 ms packet as the plugin does, and parents that update themselves (UpdatesPerSecond); device IDs are PipeWire node names, and sizes past 2^20 are refused.",
           "sections": [
             "Audio",
