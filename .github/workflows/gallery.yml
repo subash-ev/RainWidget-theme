@@ -1,0 +1,99 @@
+# The gallery's CI (RainWidget docs/spec/gallery.md R6-R10): checks each pull request and
+# reports what its skins do; publishes releases, index.json and the website from main.
+name: Gallery
+
+on:
+  pull_request:
+    paths: ["skins/**", "tools/**", ".github/workflows/gallery.yml"]
+  push:
+    branches: [main]
+    paths: ["skins/**", "tools/**", ".github/workflows/gallery.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libxkbcommon-dev
+      - name: RainWidget's main commit
+        id: rw
+        run: echo "commit=$(git ls-remote https://github.com/subash-ev/RainWidget refs/heads/main | cut -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/rwctl
+          key: rwctl-${{ steps.rw.outputs.commit }}
+      - name: Build rwctl
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --quiet https://github.com/subash-ev/RainWidget "$RUNNER_TEMP/RainWidget"
+          cd "$RUNNER_TEMP/RainWidget" && git checkout --quiet ${{ steps.rw.outputs.commit }}
+          rustup toolchain install
+          cargo install --locked --path apps/rwctl --root ~/rwctl
+      # R1-R5, a raised version for each changed skin, and the import report (R6).
+      - name: Check
+        run: >
+          python3 tools/publish.py --rwctl ~/rwctl/bin/rwctl --check-only
+          --base origin/${{ github.base_ref }} --report report.md
+      - name: Report
+        if: always() && hashFiles('report.md') != ''
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+      # A fork's pull request gets a read-only token: its report stays in the run's summary.
+      - name: Comment
+        if: always() && hashFiles('report.md') != '' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.number }} --body-file report.md
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: System packages
+        run: >
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends
+          libxkbcommon-dev python3-markdown
+      - name: RainWidget's main commit
+        id: rw
+        run: echo "commit=$(git ls-remote https://github.com/subash-ev/RainWidget refs/heads/main | cut -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/rwctl
+          key: rwctl-${{ steps.rw.outputs.commit }}
+      - name: Build rwctl
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --quiet https://github.com/subash-ev/RainWidget "$RUNNER_TEMP/RainWidget"
+          cd "$RUNNER_TEMP/RainWidget" && git checkout --quiet ${{ steps.rw.outputs.commit }}
+          rustup toolchain install
+          cargo install --locked --path apps/rwctl --root ~/rwctl
+      # R8-R10: releases for new versions, then index.json and the website on gh-pages.
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/publish.py --rwctl ~/rwctl/bin/rwctl

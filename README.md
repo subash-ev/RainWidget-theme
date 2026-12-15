@@ -21,15 +21,20 @@ Every skin belongs to its author and keeps its author's licence. The changes mad
 on RainWidget are listed in its README and are in this repository's history. A skin is listed
 only when its licence lets this repository share changed copies.
 
-## Publishing
+## Pull requests and publishing
+
+CI (`.github/workflows/gallery.yml`) checks every pull request that touches `skins/`: each entry
+against the gallery's rules, a raised `version` for every skin whose files changed, and an import
+report of what each changed skin does (risks with their section and option) in the run's summary
+and as a comment. A maintainer reads it and merges by hand. Each push to `main` publishes.
 
 `tools/publish.py` checks every entry, builds each new version into a `.rmskin` attached to a
 release tagged `<id>-v<version>`, and publishes `index.json` and the website to the `gh-pages`
 branch:
 
 ```sh
-python3 tools/publish.py --rwctl "$(command -v rwctl)" --check-only   # the checks alone
-python3 tools/publish.py --rwctl "$(command -v rwctl)"                # publish
+python3 tools/publish.py --rwctl "$(command -v rwctl)" --check-only --base main --report report.md
+python3 tools/publish.py --rwctl "$(command -v rwctl)"   # publish by hand, as CI does
 ```
 
 It needs `gh` with push access and Python-Markdown. A release is never replaced: change a skin
