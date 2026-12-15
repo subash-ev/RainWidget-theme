@@ -1,0 +1,4155 @@
+{
+  "name": "MiniWeather",
+  "version": "1.2019.2",
+  "author": "Eclectic-Tech",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "MiniWeather\\Country\\Country.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "degraded",
+          "why": "String: Angle",
+          "sections": [
+            "WeatherCurrentDesc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipStringW",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentDesc",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Hugh Mungus\\Hugh Mungus.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTemp",
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTemp",
+            "Divider",
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Just the Forecasts\\Just the Forecasts.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider1",
+            "Divider2",
+            "Divider3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider1",
+            "Divider2",
+            "Divider3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "Divider1",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "Divider2",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "Divider3",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Just the Forecasts\\Just the Forecasts2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Just the Forecasts\\Just the Forecasts3.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1Icon",
+            "WeatherDay2Icon",
+            "WeatherDay3Icon",
+            "WeatherDay4Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherDay1DayAndTemp",
+            "WeatherDay2Icon",
+            "WeatherDay2DayAndTemp",
+            "WeatherDay3Icon",
+            "WeatherDay3DayAndTemp",
+            "WeatherDay4Icon",
+            "WeatherDay4DayAndTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Just the Icon\\Just the Icon.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Just the Text\\Just the Text.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Modern\\Modern.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Simple\\Simple.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\Simple\\Simple2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentIcon",
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTempDescAndLocation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MiniWeather\\The Old Design\\The Old Design.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Divider"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay4Code"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Divider",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherCurrentTemp",
+            "WeatherCurrentDescAndLocation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentCity",
+            "MeasureWeatherCurrentRegion",
+            "MeasureWeatherCurrentCode",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentDesc",
+            "MeasureWeatherDay1Code",
+            "MeasureWeatherDay1Day",
+            "MeasureWeatherDay1TempHi",
+            "MeasureWeatherDay1TempLow",
+            "MeasureWeatherDay2Code",
+            "MeasureWeatherDay2Day",
+            "MeasureWeatherDay2TempHi",
+            "MeasureWeatherDay2TempLow",
+            "MeasureWeatherDay3Code",
+            "MeasureWeatherDay3Day",
+            "MeasureWeatherDay3TempHi",
+            "MeasureWeatherDay3TempLow",
+            "MeasureWeatherDay4Code",
+            "MeasureWeatherDay4Day",
+            "MeasureWeatherDay4TempHi",
+            "MeasureWeatherDay4TempLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/MiniWeather/@Resources/Variables.ini\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,2895 @@
+{
+  "name": "Activ Clock",
+  "version": "1.0.0",
+  "author": "addyf812",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Activ Clock\\01\\Activ Clock - D1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "AlarmText",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/\\Activ Clock\\Config\\config.exe\" Activ Clock\\01"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterDate",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterMonth",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterYear",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Activ Clock\\01\\Activ Clock - D2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear",
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear",
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "AlarmText",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/\\Activ Clock\\Config\\config.exe\" Activ Clock\\01"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterDate",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterMonth",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterYear",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Activ Clock\\02\\Activ Clock - N1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "AlarmText",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/\\Activ Clock\\Config\\config.exe\" Activ Clock\\02"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterDate",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterMonth",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterYear",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Activ Clock\\02\\Activ Clock - N2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear",
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "Second2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureSec",
+            "MeasureHour",
+            "MeasureMinute",
+            "MeasureDate",
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureYear",
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureGetAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureExecuteMinute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAMPM",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSeconds",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterDate",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "am-pm",
+            "Hour",
+            "Minute",
+            "MeterSeconds",
+            "Second2",
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth",
+            "MeterYear",
+            "AlarmButton",
+            "AlarmText",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "AlarmButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "AlarmButton",
+            "AlarmText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "AlarmText",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/\\Activ Clock\\Config\\config.exe\" Activ Clock\\02"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterDate",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterMonth",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterYear",
+          "option": "LeftMouseUpAction",
+          "what": "control.exe timedate.cpl"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Activ Clock\\Activ Clock Launcher.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "background",
+            "type01",
+            "type02",
+            "Hover"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Hover",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "background",
+            "type01",
+            "type02",
+            "Hover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "type01",
+            "type02",
+            "text01H",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "type01",
+            "type02"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01H",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01",
+            "text02"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Path",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Hover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "type01",
+            "type02"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "type01",
+            "type02"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "background",
+            "type01",
+            "type02",
+            "text01",
+            "text01H",
+            "text02",
+            "text02H",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "background",
+            "type01",
+            "type02",
+            "text01",
+            "text01H",
+            "text02",
+            "text02H",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "type01",
+            "type02",
+            "text01H",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01H",
+            "text02H",
+            "MeterClose"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "MoveMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "type01",
+            "type02"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter",
+            "type01",
+            "type02",
+            "text01",
+            "text01H",
+            "text02",
+            "text02H"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

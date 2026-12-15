@@ -1,0 +1,5399 @@
+{
+  "name": "Network Meter",
+  "version": "3.0.1",
+  "author": "hmn",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "HMNmeter2\\NetworkMeter\\Config\\Settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureServiceStatus"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState",
+            "MeasureRunServiceStart",
+            "MeasureRunServiceStop",
+            "MeasureRunServicePause",
+            "MeasureRunServiceContinue",
+            "MeasureInputAdapter",
+            "MeasureInputText"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOSBitness"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "Close",
+            "MeterOptionFrame",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "MeterHorizRule1",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "Close",
+            "Header",
+            "MeterOptionFrame",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterHorizRule1",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BevelType",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GradientAngle",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterOptionFrame",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHorizRule1",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureOSVersion",
+            "MeasureServiceStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfConditionMode",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureServiceStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureOSVersion",
+            "MeasureServiceStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterOptionFrame"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Close",
+            "MeterOptionFrame",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "HelpInterfaceBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Close",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundSolidOff",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterServiceStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterHyperlinkVirtual"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterHyperlinkVirtual"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureServiceStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Padding",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState",
+            "MeasureRunServiceStart",
+            "MeasureRunServiceStop",
+            "MeasureRunServicePause",
+            "MeasureRunServiceContinue",
+            "MeasureInputAdapter",
+            "MeasureInputText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScaleMargins",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterOptionFrame"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterHorizRule1",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor2",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOSBitness"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureOSBitness",
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Header",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "Close",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterHyperlinkVirtual",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureOSVersion",
+            "MeasureOSBitness",
+            "MeasureServiceStatus",
+            "MeasureInputAdapter",
+            "MeasureInputText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "Close",
+            "Header",
+            "MeterOptionFrame",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "HelpConfigEthernet",
+            "MeterWirelessPrompt",
+            "HelpConfigWireless",
+            "MeterBroadbandPrompt",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterOptionFrame",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHorizRule1",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "Close",
+            "Header",
+            "MeterOptionFrame",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterHorizRule1",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "Close",
+            "Header",
+            "MeterOptionFrame",
+            "MeterBackgroundPrompt",
+            "MeterBackgroundDefaultOn",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundDefaultPrompt",
+            "MeterBackgroundBlurOn",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundBlurPrompt",
+            "MeterBackgroundSolidOn",
+            "MeterBackgroundSolidOff",
+            "MeterBackgroundSolidPrompt",
+            "MeterEthernetPrompt",
+            "HelpConfigEthernet",
+            "HelpInterfaceEthernet",
+            "InputInterfaceEthernet",
+            "MeterWirelessPrompt",
+            "HelpConfigWireless",
+            "HelpInterfaceWireless",
+            "InputInterfaceWireless",
+            "MeterBroadbandPrompt",
+            "HelpInterfaceBroadband",
+            "InputInterfaceBroadband",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkUninstallDisabled",
+            "MeterServiceStatus",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStartDisabled",
+            "MeterServiceStop",
+            "MeterServiceStopDisabled",
+            "MeterServicePause",
+            "MeterServicePauseDisabled",
+            "MeterHyperlinkVirtual",
+            "MeterHorizRule1",
+            "MeterSizePrompt",
+            "MeterOpacityPrompt",
+            "MeterColorFontTitlePrompt",
+            "MeterColorFontSubtitlePrompt",
+            "MeterInfoText1Prompt",
+            "MeterPaletteColor1Prompt",
+            "MeterPaletteColor2Prompt",
+            "MeterPaletteColor3Prompt",
+            "MeterPaletteColor4Prompt",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeasureServiceStatus",
+            "MeasureRunServiceStart",
+            "MeasureRunServiceStop",
+            "MeasureRunServicePause",
+            "MeasureRunServiceContinue",
+            "HelpConfigEthernet",
+            "InputInterfaceEthernet",
+            "HelpConfigWireless",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStop",
+            "MeterServicePause",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeterServiceStart",
+            "MeterServiceContinue",
+            "MeterServiceStop",
+            "MeterServicePause"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeasureRunServiceStart",
+            "MeasureRunServiceStop",
+            "MeasureRunServicePause",
+            "MeasureRunServiceContinue"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Log",
+          "item": "BANG-8",
+          "support": "supported",
+          "why": "!Log",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureRunGetServiceState",
+            "HelpConfigEthernet",
+            "HelpConfigWireless",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkVirtual"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundSolidOff",
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "MeasureInputAdapter",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "MeasureInputText",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureOSVersion",
+            "HelpConfigEthernet",
+            "HelpConfigWireless",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkVirtual"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureRunGetServiceState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureRunGetServiceState",
+            "HelpConfigEthernet",
+            "HelpConfigWireless",
+            "MeterHyperlinkShow",
+            "MeterHyperlinkInstall",
+            "MeterHyperlinkUninstall",
+            "MeterHyperlinkVirtual"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeterBackgroundDefaultOff",
+            "MeterBackgroundBlurOff",
+            "MeterBackgroundSolidOff",
+            "InputInterfaceEthernet",
+            "InputInterfaceWireless",
+            "InputInterfaceBroadband",
+            "MeasureInputAdapter",
+            "InputSize",
+            "InputBgAlpha",
+            "InputColorFontTitle",
+            "InputColorFontSubtitle",
+            "InputColorInfoText1",
+            "InputPaletteColor1",
+            "InputPaletteColor2",
+            "InputPaletteColor3",
+            "InputPaletteColor4",
+            "MeasureInputText",
+            "PickColorFontTitle",
+            "PickColorFontSubtitle",
+            "PickTextColor1",
+            "PickPaletteColor1",
+            "PickPaletteColor2",
+            "PickPaletteColor3",
+            "PickPaletteColor4"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeasureInputAdapter",
+            "MeasureInputText"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "MeasureRunGetEthernet",
+            "MeasureRunGetWireless",
+            "MeasureRunGetServiceState",
+            "MeasureRunServiceStart",
+            "MeasureRunServiceStop",
+            "MeasureRunServicePause",
+            "MeasureRunServiceContinue"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "MeasureRunGetEthernet",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Get-WmiObject -Class MSFT_NetAdapter -Filter 'InterfaceType = 6 and Virtual = False' -Namespace root\\StandardCimv2 | Sort -Property InterfaceDescription | Select -First 1 | Format-Table -Property InterfaceDescription -AutoSize -HideTableHeaders\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunGetServiceState",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) wmic service where (Name='NetMonitorService') get State"
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunGetWireless",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Get-WmiObject -Class MSFT_NetAdapter -Filter 'InterfaceType = 71 and Virtual = False' -Namespace root\\StandardCimv2 | Sort -Property InterfaceDescription | Select -First 1 | Format-Table -Property InterfaceDescription -AutoSize -HideTableHeaders\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunServiceContinue",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Start-Process 'Skins/HMNmeter2/@Resources/NetworkServiceContinue.cmd' -Verb runAs -WindowStyle Hidden\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunServicePause",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Start-Process 'Skins/HMNmeter2/@Resources/NetworkServicePause.cmd' -Verb runAs -WindowStyle Hidden\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunServiceStart",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Start-Process 'Skins/HMNmeter2/@Resources/NetworkServiceStart.cmd' -Verb runAs -WindowStyle Hidden\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunServiceStop",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) powershell -NonInteractive -Command \"Start-Process 'Skins/HMNmeter2/@Resources/NetworkServiceStop.cmd' -Verb runAs -WindowStyle Hidden\""
+        },
+        {
+          "kind": "launch",
+          "section": "HelpInterfaceBroadband",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://comments.deviantart.com/1/522574269/3808722511\""
+        },
+        {
+          "kind": "launch",
+          "section": "HelpInterfaceEthernet",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://comments.deviantart.com/1/522574269/3808722511\""
+        },
+        {
+          "kind": "launch",
+          "section": "HelpInterfaceWireless",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://comments.deviantart.com/1/522574269/3808722511\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputAdapter",
+          "option": "Command1",
+          "what": "InputInterfaceEthernet:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputAdapter",
+          "option": "Command2",
+          "what": "InputInterfaceWireless:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputAdapter",
+          "option": "Command3",
+          "what": "InputInterfaceBroadband:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command1",
+          "what": "InputPaletteColor1:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command17",
+          "what": "InputColorInfoText1:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command18",
+          "what": "InputBgAlpha:W"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command18",
+          "what": "InputBgAlpha:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command19",
+          "what": "InputColorFontTitle:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command2",
+          "what": "InputPaletteColor2:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command20",
+          "what": "InputColorFontSubtitle:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command21",
+          "what": "InputSize:W"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command21",
+          "what": "InputSize:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command3",
+          "what": "InputPaletteColor3:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureInputText",
+          "option": "Command4",
+          "what": "InputPaletteColor4:Y"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterHyperlinkInstall",
+          "option": "LeftMouseUpAction",
+          "what": "msiexec /i \"Skins/HMNmeter2/@Resources/NetMonitorSetup_[MeasureOSBitness].msi\" /passive"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterHyperlinkShow",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/NetworkAdapterList.cmd\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterHyperlinkUninstall",
+          "option": "LeftMouseUpAction",
+          "what": "msiexec /x \"Skins/HMNmeter2/@Resources/NetMonitorSetup_[MeasureOSBitness].msi\" /passive"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterHyperlinkVirtual",
+          "option": "LeftMouseUpAction",
+          "what": "http://comments.deviantart.com/1/522574269/4427461253"
+        },
+        {
+          "kind": "launch",
+          "section": "PickColorFontSubtitle",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=ColorFontSubtitle\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickColorFontTitle",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=ColorFontTitle\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickPaletteColor1",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=PaletteColor1\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickPaletteColor2",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=PaletteColor2\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickPaletteColor3",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=PaletteColor3\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickPaletteColor4",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=PaletteColor4\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        },
+        {
+          "kind": "launch",
+          "section": "PickTextColor1",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/HMNmeter2/@Resources/RainRGB4.exe\" \"VarName=ColorInfoText1\" \"FileName=Skins/HMNmeter2/@Resources/NetworkVariables.inc\" \"RefreshConfig=#RainRGBCfg#\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "HMNmeter2\\NetworkMeter\\Network Meter.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInGraph",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesBase",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutGraph",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesBase",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureMaxBytesPerSec",
+            "MeasureMaxBitsPerSec",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOutEthernet",
+            "MeasureNetOutEthernetTotal",
+            "MeasureNetOutWireless",
+            "MeasureNetOutWirelessTotal",
+            "MeasureNetOutBroadband",
+            "MeasureNetOutBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterNetworkImageMouseRegion",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterSettingsButton",
+            "MeterSettingsButtonMouseRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButton",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButton",
+            "MeterRefreshTotalButtonMouseRegion",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "GraphBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Line",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterSettingsButton",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "MeterRefreshExtIPButton",
+            "Meterlookup",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterRefreshCurrentButton",
+            "MeterTotalBytesText",
+            "MeterRefreshTotalButton",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetMaxSpeed"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetInGraph",
+            "MeasureNetOutGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipStringH",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipStringW",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Cumulative",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadbandTotal",
+            "MeasureNetOutEthernetTotal",
+            "MeasureNetOutWirelessTotal",
+            "MeasureNetOutBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "CalcActiveInterface",
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal",
+            "MeasureNetOutEthernet",
+            "MeasureNetOutEthernetTotal",
+            "MeasureNetOutWireless",
+            "MeasureNetOutWirelessTotal",
+            "MeasureNetOutBroadband",
+            "MeasureNetOutBroadbandTotal",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureMaxBytesPerSec",
+            "MeasureMaxBitsPerSec",
+            "MeasureIPLan",
+            "MeasureAdapterName",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterNetworkImageMouseRegion",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterShine",
+            "MeterShine1",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "GraphBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInGraph",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesBase",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutGraph",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesBase",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureMaxBytesPerSec",
+            "MeasureMaxBitsPerSec",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GradientAngle",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill",
+            "MeterLineLeft",
+            "MeterLineRight"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal",
+            "MeasureNetOutEthernet",
+            "MeasureNetOutEthernetTotal",
+            "MeasureNetOutWireless",
+            "MeasureNetOutWirelessTotal",
+            "MeasureNetOutBroadband",
+            "MeasureNetOutBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterShine",
+            "MeterShine1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterNetworkImageMouseRegion",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterSettingsButton",
+            "MeterSettingsButtonMouseRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButton",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButton",
+            "MeterRefreshTotalButtonMouseRegion",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureMaxBytesPerSec",
+            "MeasureNetworkIsWAN",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfConditionMode",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureMaxBytesPerSec",
+            "MeasureNetworkIsWAN",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureMaxBytesPerSec",
+            "MeasureNetworkIsWAN",
+            "MeasureNetworkIcon",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterNetworkImage",
+            "MeterSettingsButton",
+            "GraphBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNetworkImage",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterSettingsButton",
+            "MeterRefreshExtIPButton",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshTotalButton",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "GraphBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageRotate",
+          "item": "METER-18",
+          "support": "degraded",
+          "why": "Image: ImageCrop, ImageFlip, ImageRotate, UseExifOrientation",
+          "sections": [
+            "MeterShine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterShine",
+            "MeterShine1",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Interface",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal",
+            "MeasureNetOutEthernet",
+            "MeasureNetOutEthernetTotal",
+            "MeasureNetOutWireless",
+            "MeasureNetOutWirelessTotal",
+            "MeasureNetOutBroadband",
+            "MeasureNetOutBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDoubleClickAction",
+          "item": "MOUSE-2",
+          "support": "supported",
+          "why": "Double-click actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterSettingsButtonMouseRegion",
+            "MeterSpeedTest",
+            "MeterExternalIPValueMouseRegion",
+            "Meterlookup",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineCount",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPValue",
+            "MeterExternalIPValue",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter",
+            "MeterNetworkInfoImageRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter",
+            "MeterNetworkInfoImageRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnUpdateAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScaleMargins",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImageMouseRegion",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterSettingsButtonMouseRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor2",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitleText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "Meterlookup",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterNetworkImageMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterNetworkImageMouseRegion",
+            "MeterSpeedTest",
+            "Meterlookup"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterNetworkImageMouseRegion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TransformationMatrix",
+          "item": "METER-6",
+          "support": "supported",
+          "why": "TransformationMatrix",
+          "sections": [
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterSettingsButton",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "MeterRefreshExtIPButton",
+            "Meterlookup",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterRefreshCurrentButton",
+            "MeterTotalBytesText",
+            "MeterRefreshTotalButton",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "MeasureOSVersion",
+            "CalcAdapterConfigCheck",
+            "MeasureNetInBytesBase",
+            "MeasureNetOutBytesBase"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterTitleText",
+            "MeterInternalIPText",
+            "MeterExternalIPText",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterCurrentBytesText",
+            "MeterTotalBytesText",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterNetworkImageMouseRegion",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterSettingsButton",
+            "MeterSettingsButtonMouseRegion",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButton",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButton",
+            "MeterRefreshTotalButtonMouseRegion",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterNetworkImageMouseRegion",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterSettingsButton",
+            "MeterSettingsButtonMouseRegion",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButton",
+            "Meterlookup",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterTotalBytesText",
+            "MeterRefreshTotalButton",
+            "MeterRefreshTotalButtonMouseRegion",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterNetworkImage",
+            "MeterNetworkImageMouseRegion",
+            "MeterInternetImage",
+            "MeterNoInternetImage",
+            "MeterNetworkInfoImage",
+            "MeterNetworkInfoImageRegion",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterTitleText",
+            "MeterNetMaxSpeed",
+            "MeterNetadaptertext",
+            "MeterSettingsButton",
+            "MeterSettingsButtonMouseRegion",
+            "MeterInternalIPText",
+            "MeterInternalIPValue",
+            "MeterSpeedTest",
+            "MeterExternalIPText",
+            "MeterExternalIPValue",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButton",
+            "Meterlookup",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterUploadArrow1",
+            "MeterUploadArrow2",
+            "MeterUploadText1",
+            "MeterUploadText2",
+            "MeterDownloadArrow1",
+            "MeterDownloadArrow2",
+            "MeterDownloadText1",
+            "MeterDownloadText2",
+            "MeterCurrentBytesText",
+            "MeterRefreshCurrentButton",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterTotalBytesText",
+            "MeterRefreshTotalButton",
+            "MeterRefreshTotalButtonMouseRegion",
+            "MeterUploadArrow3",
+            "MeterUploadArrow4",
+            "MeterCurrentBytesUp",
+            "MeterTotalBytesUp",
+            "MeterDownloadArrow3",
+            "MeterDownloadArrow4",
+            "MeterCurrentBytesDown",
+            "MeterTotalBytesDown",
+            "GraphBackground",
+            "MeterGraph"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetOut",
+            "MeasureNetOutBytesTotal",
+            "MeasureNetOutBytesCurrent",
+            "MeasureNetOutBits",
+            "MeasureNetworkIsWAN",
+            "MeterRefreshExtIPButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CalcAdapterConfigCheck"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Log",
+          "item": "BANG-8",
+          "support": "supported",
+          "why": "!Log",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Move",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "MeterNetworkInfoImageRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "CalcAdapterConfigCheck",
+            "ShineColorSwitchWhite",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ResetStats",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "Rainmeter",
+            "CalcAdapterConfigCheck",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN",
+            "MeasureNetworkIcon",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetOut",
+            "MeasureMaxBytesPerSec",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterNetworkInfoImageRegion",
+            "MeterSettingsButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeterRefreshCurrentButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter",
+            "CalcAdapterConfigCheck",
+            "MeterExternalIPValueMouseRegion",
+            "MeterRefreshExtIPButtonMouseRegion",
+            "MeterRefreshCurrentButtonMouseRegion",
+            "MeterRefreshTotalButtonMouseRegion"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActiveNet",
+          "item": null,
+          "support": "unsupported",
+          "why": "RainWidget does not know this plugin",
+          "sections": [
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureIPWeb"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterExternalIPValueMouseRegion",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://addgadgets.com/ipaddress/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSpeedTest",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://www.speedtest.net/fr/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Meterlookup",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://addgadgets.com/ipaddress/index.php\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "LeftMouseDoubleClickAction",
+          "what": "Shell:::{8E908FC9-BECC-40f6-915B-F4CA0E70D03D}"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "HMNmeter2\\NetworkMeter\\info\\NetworkMeterInfo.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesBase",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureFireAction",
+            "MeasureFireAction1",
+            "Measureip2latdegree",
+            "Measureip2latmin",
+            "Measureip2latsec",
+            "Measureip2latew",
+            "Measureip2Londegree",
+            "Measureip2Lontmin",
+            "Measureip2Lontsec",
+            "Measureip2Lontns",
+            "MeasureLatLineCalc",
+            "MeasureLongLineCalc",
+            "MeasureTargetYCalc",
+            "MeasureTargetXCalc",
+            "MeasureMapHeightCalc",
+            "ShineColorSwitchWhite",
+            "MeasureAnimation",
+            "measurebackgroundFrameCalc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID",
+            "MeasureGateway",
+            "MeasureDNS",
+            "MeasureNetMask",
+            "MeasureDomain",
+            "MeasureWorkGroup",
+            "MeasureHOST",
+            "MeasurePING",
+            "MeasureBandwidth",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN",
+            "MeasureSiteAll",
+            "MeasureIP2Lat",
+            "MeasureIP2Long",
+            "MeasureIP2Country",
+            "MeasureIP2City"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterAnimation"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterShowMap",
+            "meterBackgroundFrame"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterAnimation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterAnimation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterAnimation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Cumulative",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "CalcActiveInterface",
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal",
+            "ShineColorSwitchWhite",
+            "measurebackgroundFrameCalc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal",
+            "MeasureIPLan",
+            "MeasureAdapterName",
+            "MeasureLatLineCalc",
+            "MeasureLongLineCalc",
+            "MeasureTargetYCalc",
+            "MeasureTargetXCalc",
+            "ShineColorSwitchWhite",
+            "MeasureAnimation",
+            "measurebackgroundFrameCalc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterShine",
+            "MeterShine1",
+            "MeterAnimation",
+            "meterBackgroundFrame",
+            "meterLan",
+            "MeterShowMAC"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesBase",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureFireAction",
+            "MeasureFireAction1",
+            "Measureip2latdegree",
+            "Measureip2latmin",
+            "Measureip2latsec",
+            "Measureip2latew",
+            "Measureip2Londegree",
+            "Measureip2Lontmin",
+            "Measureip2Lontsec",
+            "Measureip2Lontns",
+            "MeasureLatLineCalc",
+            "MeasureLongLineCalc",
+            "MeasureTargetYCalc",
+            "MeasureTargetXCalc",
+            "MeasureMapHeightCalc",
+            "ShineColorSwitchWhite",
+            "MeasureAnimation",
+            "measurebackgroundFrameCalc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GradientAngle",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill",
+            "MeterLineLeft",
+            "MeterLineRight"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterShine",
+            "MeterShine1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetworkIsWAN",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfConditionMode",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureNetworkIsWAN",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureFireAction",
+            "MeasureFireAction1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureFireAction",
+            "MeasureFireAction1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetworkIsWAN",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterShowMap",
+            "meterBackgroundFrame"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageRotate",
+          "item": "METER-18",
+          "support": "degraded",
+          "why": "Image: ImageCrop, ImageFlip, ImageRotate, UseExifOrientation",
+          "sections": [
+            "MeterShine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterShine",
+            "MeterShine1",
+            "MeterShowMap",
+            "MeterAnimation",
+            "meterBackgroundFrame"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Interface",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetInEthernet",
+            "MeasureNetInEthernetTotal",
+            "MeasureNetInWireless",
+            "MeasureNetInWirelessTotal",
+            "MeasureNetInBroadband",
+            "MeasureNetInBroadbandTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAnimation",
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnUpdateAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID",
+            "MeasureGateway",
+            "MeasureDNS",
+            "MeasureNetMask",
+            "MeasureDomain",
+            "MeasureWorkGroup",
+            "MeasureHOST",
+            "MeasurePING",
+            "MeasureBandwidth",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN",
+            "MeasureSiteAll",
+            "MeasureIP2Lat",
+            "MeasureIP2Long",
+            "MeasureIP2Country",
+            "MeasureIP2City"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterShowMap"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor2",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "MeasureDomain",
+            "MeasureBandwidth",
+            "MeasureIP2Lat",
+            "Measureip2latew",
+            "MeasureIP2Long",
+            "Measureip2Lontns",
+            "MeasureIP2Country",
+            "MeasureIP2City",
+            "measurebackgroundFrameCalc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TransformationMatrix",
+          "item": "METER-6",
+          "support": "supported",
+          "why": "TransformationMatrix",
+          "sections": [
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "MeasureOSVersion",
+            "CalcAdapterConfigCheck",
+            "MeasureNetInBytesBase",
+            "MeasureGateway",
+            "MeasureDNS",
+            "MeasureNetMask",
+            "MeasureDomain",
+            "MeasureWorkGroup",
+            "MeasureHOST",
+            "MeasureAnimation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterAnimation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterShowMap",
+            "MeterNetadaptertext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterShowMap",
+            "MeterAnimation",
+            "meterBackgroundFrame",
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundBase",
+            "MeterBackgroundFrame1",
+            "MeterBackgroundFrame2",
+            "MeterBackgroundFrame3",
+            "MeterBackgroundFill",
+            "MeterLineTop",
+            "MeterLineLeft",
+            "MeterLineRight",
+            "MeterLineBottom",
+            "MeterReflect",
+            "MeterShine",
+            "MeterShine1",
+            "MeterShowMap",
+            "MeterAnimation",
+            "meterBackgroundFrame",
+            "meterlatitude",
+            "meterlongitude",
+            "meterCountry",
+            "meterCity",
+            "MeterNetadaptertextLabel",
+            "MeterNetadaptertext",
+            "meterNetwork",
+            "meterLan",
+            "MeterShowMAC",
+            "meterNetmask",
+            "meterGateway",
+            "meterDns",
+            "meterDomain",
+            "meterPing"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "MeasureNetIn",
+            "MeasureNetInBytesTotal",
+            "MeasureNetInBytesCurrent",
+            "MeasureNetInBits",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CalcAdapterConfigCheck"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Log",
+          "item": "BANG-8",
+          "support": "supported",
+          "why": "!Log",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "CalcActiveInterface",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "CalcAdapterConfigCheck",
+            "MeasureIPWeb",
+            "MeasureAdapterName",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CalcActiveInterface"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "CheckAdapterConfigEthernet",
+            "CheckAdapterConfigWireless",
+            "CheckAdapterConfigBroadband",
+            "CalcActiveInterface",
+            "MeasureNetIn",
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "ShineColorSwitchWhite"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "CalcAdapterConfigCheck"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "FormatScript"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActiveNet",
+          "item": null,
+          "support": "unsupported",
+          "why": "RainWidget does not know this plugin",
+          "sections": [
+            "MeasureAdapterType",
+            "MeasureAdapterTypeID",
+            "MeasureInterfaceName",
+            "MeasureInterfaceID"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PerfMon",
+          "item": null,
+          "support": "degraded",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "sections": [
+            "MeasureBandwidth"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PingPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "An ICMP echo through an unprivileged ping socket, or where those are not allowed, a TCP connection to port 80. The address is looked up for each ping, and FinishAction runs at the update after the answer.",
+          "sections": [
+            "MeasurePING"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureAdapterName",
+            "MeasureGateway",
+            "MeasureDNS",
+            "MeasureNetMask",
+            "MeasureDomain",
+            "MeasureWorkGroup",
+            "MeasureHOST",
+            "MeasureNetworkIsLAN",
+            "MeasureNetworkIsWAN"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureIPWeb",
+            "MeasureSiteAll",
+            "MeasureIP2Lat",
+            "MeasureIP2Long",
+            "MeasureIP2Country",
+            "MeasureIP2City"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeasureFireAction",
+          "option": "IfEqualAction",
+          "what": "\"Skins/HMNmeter2/@Resources/MAC.exe\" \"HMNmeter2\\NetworkMeter\\info\" \"\" MeasureIPLan \"MACAddress1\" \"mac\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeasureFireAction1",
+          "option": "IfEqualAction",
+          "what": "\"Skins/HMNmeter2/@Resources/MAC.exe\" \"HMNmeter2\\NetworkMeter\\info\" \"\" MeasureIPLan \"Lanspeed\" \"speed\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

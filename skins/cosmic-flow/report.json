@@ -1,0 +1,117 @@
+{
+  "name": "Cosmic Flow",
+  "version": "1.2.0",
+  "author": "AlCaAz",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "CosmicFlow\\CosmicFlow.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mColorSpectrum"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Wall"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Wall"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Wall"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Wall"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mColorSpectrum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetWallpaper",
+          "item": "BANG-19",
+          "support": "supported",
+          "why": "!SetWallpaper",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "mColorSpectrum"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

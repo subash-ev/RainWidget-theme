@@ -1,0 +1,258 @@
+{
+  "name": "Simple Battery",
+  "version": "1.1.0",
+  "author": "Klaw31",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "SimpleBattery\\SimpleBattery.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent",
+            "MeasureBatteryState"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureScript"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTest"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTest"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent",
+            "MeasureBatteryState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureScript"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar",
+            "MeterTest"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterEmptyBattery",
+            "MeterCharging",
+            "MeterNoBattery",
+            "MeterBatteryFirstBar",
+            "MeterBatterySecondBar",
+            "MeterBatteryThirdBar",
+            "MeterBatteryFourthBar",
+            "MeterTest"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "MeasureScript"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "MeasureScript"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureBatteryPercent",
+            "MeasureBatteryState"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

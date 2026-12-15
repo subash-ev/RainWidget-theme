@@ -1,0 +1,3371 @@
+{
+  "name": "Task Manager 10",
+  "version": "1.1.0",
+  "author": "Lave2600",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Task Manager 10\\CPU\\TMCPU 2 Core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureAverageCPU",
+            "MeasureCPU1",
+            "MeasureCPU2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureCPU2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU2x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\CPU\\TMCPU 4 Core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureAverageCPU",
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU4x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore",
+            "MeterCPUHistogram"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\CPU\\TMCPU 6 Core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureAverageCPU",
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4",
+            "MeasureCPU5",
+            "MeasureCPU6"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4",
+            "MeasureCPU5",
+            "MeasureCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU6x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUHistogram"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\CPU\\TMCPU 8 Core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureAverageCPU",
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4",
+            "MeasureCPU5",
+            "MeasureCPU6",
+            "MeasureCPU7",
+            "MeasureCPU8"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureCPU2",
+            "MeasureCPU3",
+            "MeasureCPU4",
+            "MeasureCPU5",
+            "MeasureCPU6",
+            "MeasureCPU7",
+            "MeasureCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04",
+            "MeterCPUHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPU8x",
+            "MeterCPUText",
+            "MeterAverageCPU",
+            "MeterCPUcore01",
+            "MeterCPUcore02",
+            "MeterCPUcore03",
+            "MeterCPUcore04",
+            "MeterCPUHistogram"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\DiskC\\TMDiskC.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PerfMon",
+          "item": null,
+          "support": "degraded",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\DiskD\\TMDiskD.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PerfMon",
+          "item": null,
+          "support": "degraded",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\DiskE\\TMDiskE.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PerfMon",
+          "item": null,
+          "support": "degraded",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\DiskF\\TMDiskF.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterValueDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "measureTotalDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureTotalDisk",
+            "measureUsedDisk"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "MeterValueDisk",
+            "MeterDiskAccess",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PerfMon",
+          "item": null,
+          "support": "degraded",
+          "why": "Raw values of the Process, Processor, Memory, Network Interface, PhysicalDisk and System counters that Linux has; others read 0 and are logged.",
+          "sections": [
+            "MeasureProcessCount",
+            "MeasureDiskAccess"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\NET\\TMNetwork.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInText"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut",
+            "MeasureNetOutText"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "NetDNHistogram",
+            "NetUPHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "NetDNHistogram",
+            "NetUPHistogram",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterCPUText",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "NetDNHistogram",
+            "NetUPHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetInText",
+            "MeasureNetOut",
+            "MeasureNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "NetDNHistogram",
+            "NetUPHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "IntCon",
+            "IntDcon",
+            "NetDNHistogram",
+            "NetUPHistogram",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "IntCon",
+            "IntDcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "NetDNHistogram",
+            "NetUPHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureNetInText",
+            "MeasureNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "NetDNHistogram",
+            "NetUPHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "NetDNHistogram",
+            "NetUPHistogram",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterCPUText",
+            "IntCon",
+            "IntDcon",
+            "NetDNHistogram",
+            "NetUPHistogram",
+            "DNText",
+            "UPText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureIntCon"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Task Manager 10\\RAM\\TMRAM.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasurePhysMemTotal",
+            "MeasurePhysMemUsed"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterRamPercent",
+            "MeterRamTotal/Used",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRamPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasurePhysMemTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasurePhysMemTotal",
+            "MeasurePhysMemUsed"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used",
+            "MeterRAMHistogram"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRamText",
+            "MeterRamPercent",
+            "MeterRamTotal/Used",
+            "MeterRAMHistogram"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

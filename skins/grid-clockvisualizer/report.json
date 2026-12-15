@@ -1,0 +1,507 @@
+{
+  "name": "Grid Clock/Visualizer",
+  "version": "0.1.0",
+  "author": "smithxtt",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "visualizer\\white.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureBar0",
+            "MeasureBar1",
+            "MeasureBar2",
+            "MeasureBar3",
+            "MeasureBar4",
+            "MeasureBar5",
+            "MeasureBar6",
+            "MeasureBar7",
+            "MeasureBar8",
+            "MeasureBar9",
+            "measureToggle"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureAudio2",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "measureData"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapSeparation",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "measureData"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureBar0",
+            "MeasureBar1",
+            "MeasureBar2",
+            "MeasureBar3",
+            "MeasureBar4",
+            "MeasureBar5",
+            "MeasureBar6",
+            "MeasureBar7",
+            "MeasureBar8",
+            "MeasureBar9",
+            "measureToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1",
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9",
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureAudio2",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1",
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1",
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9",
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground0",
+            "MeterBackground1",
+            "MeterBar0",
+            "MeterBar1",
+            "MeterBar2",
+            "MeterBar3",
+            "MeterBar4",
+            "MeterBar5",
+            "MeterBar6",
+            "MeterBar7",
+            "MeterBar8",
+            "MeterBar9",
+            "MeterH1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureAudio2",
+            "MeasureLevel"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "name": "Minimal Circles",
+  "version": "1.6.1",
+  "author": "fuckyeahlucas",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Minimal Circles\\Minimal Circles.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureTemp"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTime2",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BigCircle",
+            "SmallCircle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "BigCircle",
+            "SmallCircle",
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "BigCircle",
+            "SmallCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTime2",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTime",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BigCircle",
+            "SmallCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Divider",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "Divider",
+            "MeterDate",
+            "MeterTime2",
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureTemp"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

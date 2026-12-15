@@ -1,0 +1,535 @@
+{
+  "name": "Pie Style Clock",
+  "version": "3.0.1",
+  "author": "StarLender",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Simple Clock\\Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Simple Clock\\Clock_bigsize.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWeatherCurrentCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Clock",
+            "DateWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Clock",
+            "DateWeather",
+            "WeatherCurrentIcon"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureWeatherCurrentTemp",
+            "MeasureWeatherCurrentCode"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

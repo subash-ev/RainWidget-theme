@@ -1,0 +1,1363 @@
+{
+  "name": "Epsilon",
+  "version": "1.0.0",
+  "author": "ld-jing",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Epsilon\\Epsilon-black.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcCPUTemper",
+            "CalcNetIn",
+            "CalcNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasureMem",
+            "MeasurePhysMemTotal",
+            "MeasureMemfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "degraded",
+          "why": "String: Angle",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Background",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcCPUTemper",
+            "CalcNetIn",
+            "CalcNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureMemfree",
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "HDC",
+            "HDD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasurePhysMemTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SpeedFanPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Temperatures, fans and voltages from the kernel's hwmon sensors, numbered in hwmon's order rather than SpeedFan's.",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Epsilon\\Epsilon-white.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcCPUTemper",
+            "CalcNetIn",
+            "CalcNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasureMem",
+            "MeasurePhysMemTotal",
+            "MeasureMemfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "degraded",
+          "why": "String: Angle",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Background",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcCPUTemper",
+            "CalcNetIn",
+            "CalcNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureMemfree",
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "HDC",
+            "HDD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "CPUTemper0"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogCPU",
+            "MeterAnalogRAM",
+            "MeterAnalogHDC",
+            "MeterAnalogHDD",
+            "MeterAnalogTemper",
+            "MeterAnalogNetIn",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "HDC",
+            "HDD",
+            "CPUTemper",
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterNetIn",
+            "MeterNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasurePhysMemTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterTime",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterRam",
+            "MeterAnalogRAM",
+            "HDC",
+            "MeterAnalogHDC",
+            "HDD",
+            "MeterAnalogHDD",
+            "CPUTemper",
+            "CPUTemper0",
+            "MeterAnalogTemper",
+            "MeterNetIn",
+            "MeterAnalogNetIn",
+            "MeterNetOut",
+            "MeterAnalogNetOut"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SpeedFanPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Temperatures, fans and voltages from the kernel's hwmon sensors, numbered in hwmon's order rather than SpeedFan's.",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

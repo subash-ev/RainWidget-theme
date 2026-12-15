@@ -1,0 +1,1735 @@
+{
+  "name": "New Real Equalizers",
+  "version": "2.0.0",
+  "author": "drakulaboy",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Equalizers\\Bar\\Bar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R",
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Bar Colors\\Bar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Bar Colors - 2\\Bar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Bar Colors - 3\\Bar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Bar2\\Bar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R",
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": [
+        "Skins/Equalizers/@Resources/Styles.inc could not be read: No such file or directory (os error 2)"
+      ]
+    },
+    {
+      "file": "Equalizers\\Liquid Eq Blue\\Liquid.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterBG1",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterBG1",
+            "meterOutRMS_DB_Needle_R",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterBG1",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Liquid Eq Red\\Liquid - Red.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterBG1",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterBG1",
+            "meterOutRMS_DB_Needle_R",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterBG1",
+            "meterBG2",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutRMS_DB_Needle_R",
+            "meterBG3"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Semicircle\\Semicircle.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "meterOutBG_L"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "meterOutBG_L"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Equalizers\\Semicircle 2\\Semicircle2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "meterOutBG_L"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "meterOutCover_BBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "meterOutBG_L"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "measureAudioOut_List"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterOutBG_L",
+            "meterOutRMS_DB_Needle_R"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "measureAudioRaw_Out",
+            "measureAudioRaw_In",
+            "measureAudioOut_Name",
+            "measureAudioOut_List",
+            "measureAudioIn_Name",
+            "measureAudioOut_RMS_L",
+            "measureAudioOut_RMS_R",
+            "measureAudioOut_Peak_L",
+            "measureAudioOut_Peak_R",
+            "measureAudioIn_RMS_L",
+            "measureAudioIn_RMS_R",
+            "measureAudioIn_Peak_L",
+            "measureAudioIn_Peak_R"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

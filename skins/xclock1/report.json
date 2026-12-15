@@ -1,0 +1,3125 @@
+{
+  "name": "xClock",
+  "version": "1.0.1",
+  "author": "TavoBros",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "xClock\\Classic Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG",
+            "Separator"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Min",
+            "Separator",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG",
+            "Separator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox",
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Separator",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Separator",
+            "Date"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "sRefresher"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/xClock/@Resources/variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "xClock\\Compact Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox",
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "sRefresher"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/xClock/@Resources/variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "xClock\\New Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox",
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "sRefresher"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/xClock/@Resources/variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "xClock\\SettingsWindow\\SelectPopup\\SelectPopup.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "b"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnCloseAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnUpdateAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "b"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "MoveMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "write",
+          "section": "0",
+          "option": "LeftMouseDownAction",
+          "what": "C:\\Users\\TB\\Documents\\Rainmeter\\Skins\\xClock\\@Resources\\variables.ini"
+        },
+        {
+          "kind": "write",
+          "section": "1",
+          "option": "LeftMouseDownAction",
+          "what": "C:\\Users\\TB\\Documents\\Rainmeter\\Skins\\xClock\\@Resources\\variables.ini"
+        },
+        {
+          "kind": "write",
+          "section": "2",
+          "option": "LeftMouseDownAction",
+          "what": "C:\\Users\\TB\\Documents\\Rainmeter\\Skins\\xClock\\@Resources\\variables.ini"
+        },
+        {
+          "kind": "write",
+          "section": "3",
+          "option": "LeftMouseDownAction",
+          "what": "C:\\Users\\TB\\Documents\\Rainmeter\\Skins\\xClock\\@Resources\\variables.ini"
+        },
+        {
+          "kind": "write",
+          "section": "4",
+          "option": "LeftMouseDownAction",
+          "what": "C:\\Users\\TB\\Documents\\Rainmeter\\Skins\\xClock\\@Resources\\variables.ini"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "xClock\\SettingsWindow\\SettingsWindow.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mRainUiMouseHandler",
+            "mInput",
+            "MeasureColorRainRGB",
+            "MeasureTextColorRainRGB"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "shadow",
+            "Window",
+            "TitleBar",
+            "Bar1",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "dateformat_Select"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipStringW",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "dateformat_Select"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Close",
+            "Options",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_CheckboxFill",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Select",
+            "upperdate_CheckboxFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_RangeInput",
+            "textshadow_RangeInput",
+            "boxopacity_RangeInput",
+            "dateformat_Select"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "shadow",
+            "Window",
+            "Footer",
+            "TitleBar",
+            "Close",
+            "Title",
+            "Options",
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Bar1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "multiplier_Range",
+            "multiplier_RangeInput",
+            "Bold_Checkbox",
+            "textshadow_Range",
+            "textshadow_RangeInput",
+            "boxopacity_Range",
+            "boxopacity_RangeInput",
+            "dateformat_Select",
+            "upperdate_Checkbox",
+            "MeterColorPicker",
+            "MeterTextColorPicker",
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Options",
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Window"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "multiplier_Label",
+            "Bold_Label",
+            "textshadow_Label",
+            "boxopacity_Label",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "multiplier_Label",
+            "Bold_Label",
+            "textshadow_Label",
+            "boxopacity_Label",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Padding",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "shadow",
+            "Window",
+            "dateformat_Select"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mRainUiMouseHandler",
+            "mInput",
+            "MeasureColorRainRGB",
+            "MeasureTextColorRainRGB"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "shadow",
+            "Window",
+            "TitleBar",
+            "Bar1",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Select",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Footer",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Footer",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "shadow",
+            "Window",
+            "Footer",
+            "TitleBar",
+            "Close",
+            "Title",
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "shadow",
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill",
+            "MeterColorPicker",
+            "MeterTextColorPicker",
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "shadow",
+            "Footer",
+            "Close",
+            "Title",
+            "Options",
+            "Bar1",
+            "multiplier_Label",
+            "multiplier_Range",
+            "multiplier_RangeFill",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "Bold_Checkbox",
+            "Bold_CheckboxFill",
+            "textshadow_Label",
+            "textshadow_Range",
+            "textshadow_RangeFill",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_Range",
+            "boxopacity_RangeFill",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "upperdate_Checkbox",
+            "upperdate_CheckboxFill",
+            "MeterColorPicker",
+            "MeterTextColorPicker",
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "upperdate_Label",
+            "mRainUiMouseHandler",
+            "mInput",
+            "MeterColorPicker",
+            "MeterTextColorPicker",
+            "bColor",
+            "fColor"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "multiplier_Label",
+            "Bold_Label",
+            "textshadow_Label",
+            "boxopacity_Label",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "mInput",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "multiplier_RangeInput",
+            "textshadow_RangeInput",
+            "boxopacity_RangeInput",
+            "mInput",
+            "MeasureColorRainRGB",
+            "MeasureTextColorRainRGB",
+            "MeterColorPicker"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "multiplier_Label",
+            "multiplier_RangeInput",
+            "Bold_Label",
+            "textshadow_Label",
+            "textshadow_RangeInput",
+            "boxopacity_Label",
+            "boxopacity_RangeInput",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "multiplier_RangeInput",
+            "textshadow_RangeInput",
+            "boxopacity_RangeInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "multiplier_Label",
+            "Bold_Label",
+            "textshadow_Label",
+            "boxopacity_Label",
+            "dateformat_Label",
+            "dateformat_Select",
+            "upperdate_Label",
+            "mInput",
+            "MeterColorPicker",
+            "MeterTextColorPicker"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeasureColorRainRGB",
+            "MeasureTextColorRainRGB"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeter",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:MakePathAbsolute",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:ParseFormula",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "sUi"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "MeasureColorRainRGB",
+            "MeasureTextColorRainRGB"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Slider.dll",
+          "item": null,
+          "support": "unsupported",
+          "why": "RainWidget does not know this plugin",
+          "sections": [
+            "mRainUiMouseHandler"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "MeasureColorRainRGB",
+          "option": "Parameter",
+          "what": "\"Skins/xClock/@Resources/addons\\RainRGB4.exe\" \"VarName=color\" \"FileName=Skins/xClock/@Resources/variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureTextColorRainRGB",
+          "option": "Parameter",
+          "what": "\"Skins/xClock/@Resources/addons\\RainRGB4.exe\" \"VarName=boxcolor\" \"FileName=Skins/xClock/@Resources/variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/xClock/@Resources/variables.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "xClock\\Tall Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mDate",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FormatLocale",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Hour",
+            "Min"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox",
+            "sRefresher"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Min",
+            "Date"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mDateFormat",
+            "mCaseText",
+            "mshowbox"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "sRefresher"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/xClock/@Resources/variables.ini\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

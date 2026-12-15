@@ -1,0 +1,3550 @@
+{
+  "name": "LIM!T",
+  "version": "1.2.0",
+  "author": "injust29",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "LIM!T\\music\\fill-player.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mTitle",
+            "mArtist",
+            "mAlbum",
+            "mCover",
+            "mProgress",
+            "mState"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CoverFill"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "CoverBorder",
+            "CoverBG",
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CoverFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "PlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Greyscale",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "CoverBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CoverBorder",
+            "CoverBG",
+            "CoverFill",
+            "PlayPause",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "CoverBG",
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "CoverBG",
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "CoverBG",
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "CoverBG",
+            "CoverFill",
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "CoverBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "CoverBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mTitle",
+            "mArtist",
+            "mAlbum",
+            "mCover",
+            "mProgress",
+            "mState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "CoverBorder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CoverBorder",
+            "CoverBG",
+            "CoverFill",
+            "PlayPause",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CoverBorder",
+            "CoverBG",
+            "CoverFill",
+            "PlayPause",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CoverBorder",
+            "CoverBG",
+            "CoverFill",
+            "PlayPause",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist",
+            "Album"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "CoverBG",
+            "PlayPause",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "CoverBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CoverBG"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "mPlayer",
+            "mTitle",
+            "mArtist",
+            "mAlbum",
+            "mCover",
+            "mProgress",
+            "mState"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "LIM!T\\sys\\fill-sys-batt.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cRamH",
+            "cCpuH",
+            "cBattH",
+            "cTempH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp",
+            "mBatt"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill",
+            "BattFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "cRamH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cRamH",
+            "cCpuH",
+            "cBattH",
+            "cTempH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill",
+            "BattFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp",
+            "mBatt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "CPUBG",
+            "RamBG",
+            "TempBG",
+            "DriveBG",
+            "BattBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mRAM",
+            "mCPU",
+            "mTemp",
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill",
+            "BattFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "BattBG",
+            "BattFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel",
+            "BattLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "MSIAfterburner",
+          "item": null,
+          "support": "degraded",
+          "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "mBatt"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "LIM!T\\sys\\fill-sys.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cRamH",
+            "cCpuH",
+            "cBattH",
+            "cTempH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "cRamH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cRamH",
+            "cCpuH",
+            "cBattH",
+            "cTempH",
+            "cDriveH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "CPUBG",
+            "RamBG",
+            "TempBG",
+            "DriveBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mRAM",
+            "mCPU",
+            "mTemp",
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "CPUFill",
+            "RamFill",
+            "TempFill",
+            "DriveFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPUBG",
+            "CPUFill",
+            "RamBG",
+            "RamFill",
+            "TempBG",
+            "TempFill",
+            "DriveBG",
+            "DriveFill",
+            "CPULabel",
+            "RAMLabel",
+            "TempLabel",
+            "DriveLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "MSIAfterburner",
+          "item": null,
+          "support": "degraded",
+          "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
+          "sections": [
+            "mTemp"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "LIM!T\\time\\clock\\fill-clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cHourH",
+            "cMinH",
+            "cAmPmH"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime",
+            "mHour",
+            "mMin",
+            "mSec",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "HourFill",
+            "MinFill",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "HourFill",
+            "MinFill",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMin",
+            "mSec",
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cHourH",
+            "cMinH",
+            "cAmPmH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourFill",
+            "MinFill",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourFill",
+            "MinFill",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourBG",
+            "HourFill",
+            "MinBG",
+            "MinFill",
+            "ampmBG",
+            "ampmFill"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "LIM!T\\time\\date\\fill-date.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cDateH",
+            "cMonthH",
+            "cYearH"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime",
+            "mMonth",
+            "mMonthName",
+            "mDate",
+            "mDayOfYear",
+            "mYear"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MonthFill",
+            "DateFill",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDate",
+            "cMonthH",
+            "cYearH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MonthFill",
+            "DateFill",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mMonth",
+            "mMonthName",
+            "mDate",
+            "mDayOfYear",
+            "mYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cDateH",
+            "cMonthH",
+            "cYearH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MonthFill",
+            "DateFill",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDate",
+            "mDayOfYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDate",
+            "mDayOfYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MonthFill",
+            "DateFill",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MonthBG",
+            "MonthFill",
+            "DateBG",
+            "DateFill",
+            "YearBG",
+            "YearFill"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "LIM!T\\weather\\fill-weather.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cManualWeather",
+            "cHigh",
+            "cLow",
+            "cTempH",
+            "cHighH",
+            "cLowH",
+            "cHigh1H",
+            "cLow1H",
+            "cHigh2H",
+            "cLow2H"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mGeo",
+            "mURL",
+            "mWeather",
+            "mTempUnit",
+            "mSpeedUnit",
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mIcon1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mIcon2",
+            "mDesc2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "CurrentToggle",
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighFill",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "cManualWeather",
+            "mGeo",
+            "mURL",
+            "mWeather",
+            "mTempUnit",
+            "mSpeedUnit",
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mIcon1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mIcon2",
+            "mDesc2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "cHigh",
+            "cLow",
+            "cTempH",
+            "cHighH",
+            "cLowH",
+            "cHigh1H",
+            "cLow1H",
+            "cHigh2H",
+            "cLow2H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighFill",
+            "CurrentLowFill",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day2HighFill",
+            "Day2LowFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "cManualWeather",
+            "cHigh",
+            "cLow",
+            "cTempH",
+            "cHighH",
+            "cLowH",
+            "cHigh1H",
+            "cLow1H",
+            "cHigh2H",
+            "cLow2H"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mTempUnit",
+            "mSpeedUnit",
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mIcon1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mIcon2",
+            "mDesc2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CurrentToggle",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighFill",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "ForecastToggle",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cManualWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cManualWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cManualWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cManualWeather"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "CurrentToggle",
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "CurrentToggle",
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mGeo",
+            "mURL",
+            "mWeather",
+            "mTempUnit",
+            "mSpeedUnit",
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mIcon1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mIcon2",
+            "mDesc2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "CurrentToggle",
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mDesc2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CurrentToggle",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighFill",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "ForecastToggle",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "ForecastToggle",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TempBG",
+            "HighFill",
+            "TempFill",
+            "LowFill",
+            "CurrentHighBG",
+            "CurrentHighFill",
+            "CurrentLowBG",
+            "CurrentLowFill",
+            "Location",
+            "Description",
+            "ForecastToggle",
+            "Day1BG",
+            "Day1HighFill",
+            "Day1LowFill",
+            "Day1Desc",
+            "Day2BG",
+            "Day2HighFill",
+            "Day2LowFill",
+            "Day2Desc"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "cManualWeather",
+            "mURL"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mWeather"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CurrentToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mURL",
+            "mWeather",
+            "CurrentToggle",
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mGeo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "ForecastToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "CurrentToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mGeo",
+            "mURL"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mGeo",
+            "mURL",
+            "mWeather",
+            "mTempUnit",
+            "mSpeedUnit",
+            "mLocation",
+            "mSunrise",
+            "mSunset",
+            "mUpdate",
+            "mTemp",
+            "mFeelsLike",
+            "mDesc",
+            "mIcon",
+            "mWindSpeed",
+            "mWindDir",
+            "mWindDesc",
+            "mHigh",
+            "mLow",
+            "mDay1",
+            "mDate1",
+            "mHigh1",
+            "mLow1",
+            "mIcon1",
+            "mDesc1",
+            "mDay2",
+            "mDate2",
+            "mHigh2",
+            "mLow2",
+            "mIcon2",
+            "mDesc2"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

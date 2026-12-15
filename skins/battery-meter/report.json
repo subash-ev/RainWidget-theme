@@ -1,0 +1,1215 @@
+{
+  "name": "Battery Meter",
+  "version": "4.0.0",
+  "author": "talofaman",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Battery\\Battery.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBlock",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSeperatorD",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSeperatorD",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterSeperatorD"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAC",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSeperatorD",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSeperator",
+            "MeterSeperatorD",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ZPos",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Battery\\Battery2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBlock",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCalcCounter5",
+            "MeasureCalcCounterRev5",
+            "MeasureMark5",
+            "MeasureCalcCounter11",
+            "MeasureCalcCounterRev11",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAC",
+            "MeasurePowerStatus"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTitle",
+            "MeterBlock",
+            "MeterPercentMeter",
+            "MeterStartMark",
+            "MeterFlareBase1",
+            "MeterFlareBase2",
+            "MeterFlareTop1",
+            "MeterFlareTop2",
+            "MeterACLine",
+            "MeterPowerStatus",
+            "MeterPercent",
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasureMark5",
+            "MeasureMark11"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterBlock"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterSolidColorWhite",
+            "MeterSolidColorBlack"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ZPos",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasurePowerStatus"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,1506 @@
+{
+  "name": "Math Mad",
+  "version": "1.0.0",
+  "author": "ld-jing",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "math mad\\Computer Stats\\Computer Stats.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCircle",
+            "CalcCPUTemper"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureFreeHDD1",
+            "MeasureSizeHDD1",
+            "MeasureHDD2",
+            "MeasureFreeHDD2",
+            "MeasureSizeHDD2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasureMem",
+            "MeasurePhysMemTotal",
+            "MeasureMemfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp",
+            "MeasureWeatherDesc",
+            "MeasureWeatherIcon",
+            "MeasureWeatherDay1",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherTemplo1",
+            "MeasureWeatherDay2",
+            "MeasureWeatherTemp2",
+            "MeasureWeatherDesc2",
+            "MeasureWeatherTemplo2",
+            "MeasureWeatherDay3",
+            "MeasureWeatherDesc3",
+            "MeasureWeatherTemp3",
+            "MeasureWeatherTemplo3"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureTimeM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Uptime",
+          "item": "MEAS-7",
+          "support": "supported",
+          "why": "Uptime",
+          "sections": [
+            "MeasureUpTime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterRamBar",
+            "Drive C Bar",
+            "Drive D Bar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "CPU1Graph2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground",
+            "MeterRamBackBar",
+            "MeterIconNA"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Line",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "CPUGraph1",
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "degraded",
+          "why": "String: Angle",
+          "sections": [
+            "MeterRam",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterCircle",
+            "MeterRam",
+            "CPUTemper",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterLineNetOut",
+            "MeterNetIn",
+            "MeterLineNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterRamBar",
+            "Drive C Bar",
+            "Drive D Bar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterRamBar",
+            "Drive C Bar",
+            "Drive D Bar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureFreeHDD1",
+            "MeasureSizeHDD1",
+            "MeasureHDD2",
+            "MeasureFreeHDD2",
+            "MeasureSizeHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureTimeM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureCircle",
+            "CalcCPUTemper"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRamBar",
+            "MeterRamBackBar",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C Bar",
+            "Drive D Bar",
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureWeatherRSS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureWeatherRSS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground",
+            "MeterIconNA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureMemfree",
+            "MeasureHDD1",
+            "MeasureHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "CPUGraph1",
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineCount",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "CPUGraph1",
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterCircle",
+            "MeterRam",
+            "MeterRamBar",
+            "CPUTemper",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C",
+            "Drive C Bar",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Drive D Bar",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterLineNetOut",
+            "MeterNetIn",
+            "MeterLineNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterRam",
+            "Drive C",
+            "Drive D"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCPU1",
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp",
+            "MeasureWeatherDesc",
+            "MeasureWeatherIcon",
+            "MeasureWeatherDay1",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherTemplo1",
+            "MeasureWeatherDay2",
+            "MeasureWeatherTemp2",
+            "MeasureWeatherDesc2",
+            "MeasureWeatherTemplo2",
+            "MeasureWeatherDay3",
+            "MeasureWeatherDesc3",
+            "MeasureWeatherTemp3",
+            "MeasureWeatherTemplo3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Drive D",
+            "MeterTemp",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterTemp2",
+            "MeterTemplo2",
+            "MeterTemp3",
+            "MeterTemplo3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCPU",
+            "MeterRam"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryColor",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "CPU1Graph2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterRamBackBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterAnalogCPU",
+            "MeterCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "MeterCPU",
+            "MeterRam",
+            "CPUTemper",
+            "Drive C",
+            "Drive D",
+            "MeterNetOut",
+            "MeterNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Meter Time",
+            "MeterAMPM",
+            "MeterDate",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureUpTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterNetOut",
+            "MeterNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasurePhysMemTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureSizeHDD1",
+            "MeasureSizeHDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterRamBar",
+            "MeterRamBackBar",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C Bar",
+            "Drive D Bar",
+            "MeterLineNetOut",
+            "MeterLineNetIn"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "Meter Time",
+            "MeterAMPM",
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterCircle",
+            "MeterRam",
+            "MeterRamBar",
+            "MeterRamBackBar",
+            "CPUTemper",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C",
+            "Drive C Bar",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Drive D Bar",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterLineNetOut",
+            "MeterNetIn",
+            "MeterLineNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterIconNA",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "Meter Time",
+            "MeterAMPM",
+            "MeterAnalogSeconds",
+            "MeterAnalogMinutes",
+            "MeterDate",
+            "MeterCPU",
+            "MeterAnalogCPU",
+            "MeterCircle",
+            "MeterRam",
+            "MeterRamBar",
+            "MeterRamBackBar",
+            "CPUTemper",
+            "CPUGraph1",
+            "CPU1Graph2",
+            "Drive C",
+            "Drive C Bar",
+            "Measure Total Drive C",
+            "Measure Free Drive C",
+            "Drive D",
+            "Drive D Bar",
+            "Measure Total Drive D",
+            "Measure Free Drive D",
+            "MeterNetOut",
+            "MeterLineNetOut",
+            "MeterNetIn",
+            "MeterLineNetIn",
+            "InfoUpTime",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterDay",
+            "MeterIconNA",
+            "MeterTemp1",
+            "MeterTemplo1",
+            "MeterDay1",
+            "MeterDesc1",
+            "MeterTemp2",
+            "MeterDay2",
+            "MeterTemplo2",
+            "MeterDesc2",
+            "MeterTemp3",
+            "MeterDay3",
+            "MeterTemplo3",
+            "MeterDesc3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureWeatherRSS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureWeatherRSS"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SpeedFanPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Temperatures, fans and voltages from the kernel's hwmon sensors, numbered in hwmon's order rather than SpeedFan's.",
+          "sections": [
+            "MeasureCPU1"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp",
+            "MeasureWeatherDesc",
+            "MeasureWeatherIcon",
+            "MeasureWeatherDay1",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherTemplo1",
+            "MeasureWeatherDay2",
+            "MeasureWeatherTemp2",
+            "MeasureWeatherDesc2",
+            "MeasureWeatherTemplo2",
+            "MeasureWeatherDay3",
+            "MeasureWeatherDesc3",
+            "MeasureWeatherTemp3",
+            "MeasureWeatherTemplo3"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "math mad\\Notes\\Notes.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNotes"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Notes",
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureNotes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Notes",
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterBarFr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNotes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Notes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Notes",
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Notes",
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Notes",
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterBarFr",
+            "MeterBarFrActive"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "QuotePlugin",
+          "item": null,
+          "support": "supported",
+          "why": "A random piece of a text file, or a random file from a folder, read on a worker.",
+          "sections": [
+            "MeasureNotes"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterBarFrActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Rainmeter\\Skins\\math mad\\Notes\\Notes.txt\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

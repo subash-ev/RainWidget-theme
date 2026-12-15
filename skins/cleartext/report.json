@@ -1,0 +1,3332 @@
+{
+  "name": "Cleartext",
+  "version": "5.1.1",
+  "author": "Redsaph",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Cleartext\\Cleartext Pure.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mWidthBottom",
+            "mMoveBottom",
+            "mWidthTop",
+            "mMoveTop"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NowPlaying",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mVersion"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "TopText1",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2",
+            "mMoveBottom",
+            "mMoveTop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mWidthBottom",
+            "mWidthTop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mWidthBottom",
+            "mMoveBottom",
+            "mWidthTop",
+            "mMoveTop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "TopText2",
+            "BottomText2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerName",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerType",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition2",
+            "mLength2",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2",
+            "mVersion",
+            "mVersionEvaluator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "TopText1",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "TopTextSource",
+            "BottomTextSource",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "TopText2",
+            "TopText1",
+            "BottomText2",
+            "BottomText1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideFade",
+          "item": "BANG-10",
+          "support": "supported",
+          "why": "Visibility: !Show, !Hide, !Toggle and the fade variants, !FadeDuration",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowFade",
+          "item": "BANG-10",
+          "support": "supported",
+          "why": "Visibility: !Show, !Hide, !Toggle and the fade variants, !FadeDuration",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mVersion"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Cleartext\\Cleartext.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mTopTextWidth",
+            "mBottomTextWidth"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NowPlaying",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mVersion"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Hairline"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Hairline"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Hairline"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mTopTextWidth",
+            "mBottomTextWidth",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Background",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mProgress0P",
+            "mProgress2P",
+            "mVersionEvaluator",
+            "mTopTextWidth",
+            "mBottomTextWidth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mTopTextWidth",
+            "mBottomTextWidth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Background",
+            "Now",
+            "Playing",
+            "Hairline",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Hairline",
+            "TopText",
+            "BottomText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Now",
+            "Playing",
+            "Hairline",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hairline",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "mTopTextWidth",
+            "mBottomTextWidth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerName",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerType",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background",
+            "Hairline",
+            "Play",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Now",
+            "Playing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mTitle0",
+            "mTitle2",
+            "mArtist0",
+            "mArtist2",
+            "mAlbum0",
+            "mAlbum2",
+            "mPosition2",
+            "mLength2",
+            "mProgress2W",
+            "mStateButton0",
+            "mStateButton2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "Hairline"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mPosition0",
+            "mPosition2",
+            "mLength0",
+            "mLength2",
+            "mProgress0W",
+            "mProgress2W",
+            "mStatus0",
+            "mStatus2",
+            "mAdaptiveHide0",
+            "mAdaptiveHide2",
+            "mVersion",
+            "mVersionEvaluator",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Now",
+            "Playing",
+            "Hairline",
+            "Time",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Hairline"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Now",
+            "Playing",
+            "Hairline",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Now",
+            "Playing",
+            "TopText",
+            "BottomText",
+            "Time",
+            "Progress",
+            "Play",
+            "Previous",
+            "Next",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "mBottomTextWidth",
+            "Play",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideFade",
+          "item": "BANG-10",
+          "support": "supported",
+          "why": "Visibility: !Show, !Hide, !Toggle and the fade variants, !FadeDuration",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowFade",
+          "item": "BANG-10",
+          "support": "supported",
+          "why": "Visibility: !Show, !Hide, !Toggle and the fade variants, !FadeDuration",
+          "sections": [
+            "mAdaptiveHide0",
+            "mAdaptiveHide2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mTopTextWidth",
+            "mBottomTextWidth"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:ParseFormula",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mVersion"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Cleartext\\Settings\\Settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mVersionEvaluator",
+            "mVersionComparator"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput",
+            "mInput2",
+            "mInput3",
+            "mFeed",
+            "mVersion",
+            "BlurBehind"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "artBackground",
+            "Gridguide"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "ShuffleText",
+            "HelpText",
+            "resizeDialogSubtitle",
+            "resizeDialogInputDesc",
+            "changeFontDialogSubtitle",
+            "themeDialogSubtitle",
+            "stowDialogSubtitle",
+            "adaptiveDialogSubtitle",
+            "topTextDialogSubtitle",
+            "bottomTextDialogSubtitle",
+            "alignTextDialogSubtitle",
+            "scrollDialogSubtitle",
+            "trimDialogSubtitle",
+            "playerTextDialogSubtitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mVersionEvaluator",
+            "mVersionComparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "titleUpdateFromFeed",
+            "ShuffleText",
+            "HelpText",
+            "playerTextDialogSubtitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mVersionEvaluator",
+            "mVersionComparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "artBackground",
+            "ShuffleText",
+            "HelpText",
+            "dialogDone",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerTextDialogSubtitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "titleUpdateFromFeed",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogDone",
+            "resizeDialogInputField",
+            "resizeDialogReset",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogOption1",
+            "trimDialogOption2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Padding",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput",
+            "mInput2",
+            "mInput3",
+            "mFeed",
+            "mVersion",
+            "BlurBehind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinHeight",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "artBackground",
+            "titleSettings",
+            "ShuffleText",
+            "HelpText",
+            "dialogDone",
+            "resizeDialogInputField",
+            "resizeDialogReset",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogOption1",
+            "trimDialogOption2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mVersionComparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "ShuffleText",
+            "HelpText",
+            "dialogDone",
+            "resizeDialogReset",
+            "changeFontDialogReset"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "BlurBehind",
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "artBackground",
+            "ShuffleText",
+            "HelpText",
+            "dialogDone",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerTextDialogSubtitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "titleSettings",
+            "titleUpdate",
+            "titleUpdateFromFeed",
+            "titleVersionTitle",
+            "titleVersionNumber",
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonTogglePure",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "ShuffleText",
+            "HelpText",
+            "dialogChevron",
+            "dialogDone",
+            "resizeDialogTitle",
+            "resizeDialogSubtitle",
+            "resizeDialogInputField",
+            "resizeDialogInputDesc",
+            "resizeDialogReset",
+            "changeFontDialogTitle",
+            "changeFontDialogSubtitle",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "changeFontDialogReset",
+            "themeDialogTitle",
+            "themeDialogSubtitle",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogTitle",
+            "stowDialogSubtitle",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogTitle",
+            "adaptiveDialogSubtitle",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogTitle",
+            "topTextDialogSubtitle",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogTitle",
+            "bottomTextDialogSubtitle",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogTitle",
+            "alignTextDialogSubtitle",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "scrollDialogTitle",
+            "scrollDialogSubtitle",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogTitle",
+            "trimDialogSubtitle",
+            "trimDialogOption1",
+            "trimDialogOption2",
+            "playerDialogTitle",
+            "playerTextDialogSubtitle",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "buttonTogglePure"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "mInput",
+            "dialogDone",
+            "resizeDialogInputField",
+            "resizeDialogReset",
+            "changeFontDialogInputField1",
+            "changeFontDialogInputField2",
+            "changeFontDialogInputField3",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "playerMediaMonkey",
+            "playerFoobar2000",
+            "playerMusicBee",
+            "playeriTunes",
+            "playerAIMP",
+            "playerVLC",
+            "playerZune",
+            "playerWMP",
+            "playerMPC",
+            "playerJRMC",
+            "playerSpotify",
+            "playerWebNowPlaying",
+            "playerWinamp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "ShuffleText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonToggleScroll",
+            "buttonTrimText",
+            "dialogDone",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Move",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mInput",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "alignTextDialogOption1",
+            "alignTextDialogOption2",
+            "trimDialogOption1",
+            "trimDialogOption2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "buttonAlignText",
+            "buttonChangeFonts",
+            "buttonPlayer",
+            "buttonResize",
+            "buttonStowAway",
+            "buttonThemeMode",
+            "buttonBottomText",
+            "buttonTopText",
+            "buttonAdaptiveHide",
+            "buttonToggleScroll",
+            "buttonTrimText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mInput",
+            "mInput2",
+            "mInput3",
+            "changeFontDialogReset",
+            "themeDialogOption1",
+            "themeDialogOption2",
+            "stowDialogOption1",
+            "stowDialogOption2",
+            "adaptiveDialogOption1",
+            "adaptiveDialogOption2",
+            "topTextDialogOption1",
+            "topTextDialogOption2",
+            "topTextDialogOption3",
+            "bottomTextDialogOption1",
+            "bottomTextDialogOption2",
+            "bottomTextDialogOption3",
+            "scrollDialogOption1",
+            "scrollDialogOption2",
+            "trimDialogOption1",
+            "trimDialogOption2"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "LuaSettings",
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:ParseFormula",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "LuaAlign"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "FrostedGlass",
+          "item": null,
+          "support": "degraded",
+          "why": "Ported from the GPL-3.0 fork KazukiGames82/RmPlugin-FrostedGlass 1.2.3.0 (D94): Type/Accent, Disabled, BlurEnabled and the ToggleBlur, EnableBlur and DisableBlur commands ask the compositor to blur the whole window, in its own style. Acrylic and Mica are the desktop's blur. Backdrop colours, shadows, corners, border colours and dark mode are not drawn; the measure logs them once.",
+          "sections": [
+            "BlurBehind"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput",
+            "mInput2",
+            "mInput3"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mFeed",
+            "mVersion"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "HelpText",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://www.redsaph.ml/support/\""
+        },
+        {
+          "kind": "launch",
+          "section": "titleUpdateFromFeed",
+          "option": "LeftMouseUpAction",
+          "what": "http://fav.me/d8lh1a9"
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

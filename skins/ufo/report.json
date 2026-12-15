@@ -1,0 +1,1741 @@
+{
+  "name": "UFO",
+  "version": "1.2018.4",
+  "author": "Eclectic-Tech",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "UFO\\Settings\\settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunRainRGBDrawColor1",
+            "MeasureRunRainRGBFillColor1",
+            "MeasureRunRainRGBDrawColor2",
+            "MeasureRunRainRGBFillColor2",
+            "MeasureRunRainRGBDrawColor3",
+            "MeasureRunRainRGBFillColor3",
+            "MeasureRunRainRGBDrawColor4",
+            "MeasureRunRainRGBFillColor4",
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mActiveMode"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "DrawColor1Image",
+            "FillColor1Image",
+            "DrawColor2Image",
+            "FillColor2Image",
+            "DrawColor3Image",
+            "FillColor3Image",
+            "DrawColor4Image",
+            "FillColor4Image"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "CloseMe"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "DiscWidthTitle",
+            "DisplayTiltTitle",
+            "DrawColor1Title",
+            "DrawColor2Title",
+            "DrawColor3Title",
+            "DrawColor4Title",
+            "DotAlphaTitle",
+            "StrokeWidthTitle",
+            "DotPatternTitle",
+            "ZoomTitle",
+            "PlayerProcessTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "DrawColor1Image",
+            "FillColor1Image",
+            "DrawColor2Image",
+            "FillColor2Image",
+            "DrawColor3Image",
+            "FillColor3Image",
+            "DrawColor4Image",
+            "FillColor4Image"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DiscWidthTitle",
+            "TransitSpeedTitle",
+            "DisplayTiltTitle",
+            "GridAngleTitle",
+            "DrawColor1Title",
+            "DrawColor1Image",
+            "FillColor1Title",
+            "FillColor1Image",
+            "DrawColor2Title",
+            "DrawColor2Image",
+            "FillColor2Title",
+            "FillColor2Image",
+            "DrawColor3Title",
+            "DrawColor3Image",
+            "FillColor3Title",
+            "FillColor3Image",
+            "DrawColor4Title",
+            "DrawColor4Image",
+            "FillColor4Title",
+            "FillColor4Image",
+            "DotAlphaTitle",
+            "FillAlphaLevelTitle",
+            "StrokeWidthTitle",
+            "VerticalShiftTitle",
+            "DotPatternTitle",
+            "AverageSoundTitle",
+            "ZoomTitle",
+            "SensitivityTitle",
+            "PlayerProcessTitle",
+            "ActiveModeTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "CloseMe",
+            "DiscWidthInput",
+            "TransitSpeedInput",
+            "DisplayTiltInput",
+            "GridAngleInput",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaInput",
+            "FillAlphaLevelInput",
+            "StrokeWidthInput",
+            "VerticalShiftInput",
+            "DotPatternInput",
+            "AverageSoundInput",
+            "ZoomInput",
+            "SensitivityInput",
+            "PlayerProcessInput",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunRainRGBDrawColor1",
+            "MeasureRunRainRGBFillColor1",
+            "MeasureRunRainRGBDrawColor2",
+            "MeasureRunRainRGBFillColor2",
+            "MeasureRunRainRGBDrawColor3",
+            "MeasureRunRainRGBFillColor3",
+            "MeasureRunRainRGBDrawColor4",
+            "MeasureRunRainRGBFillColor4",
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "CloseMe"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "DrawColor1Image",
+            "FillColor1Image",
+            "DrawColor2Image",
+            "FillColor2Image",
+            "DrawColor3Image",
+            "FillColor3Image",
+            "DrawColor4Image",
+            "FillColor4Image"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mActiveMode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthInput",
+            "TransitSpeedInput",
+            "DisplayTiltInput",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Input",
+            "FillColor1Input",
+            "DrawColor2Input",
+            "FillColor2Input",
+            "DrawColor3Input",
+            "FillColor3Input",
+            "DrawColor4Input",
+            "FillColor4Input",
+            "DotAlphaInput",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthInput",
+            "VerticalShiftInput",
+            "DotPatternInput",
+            "AverageSoundInput",
+            "ZoomInput",
+            "SensitivityInput",
+            "PlayerProcessInput",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mActiveMode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "DiscWidthTitle",
+            "TransitSpeedTitle",
+            "DisplayTiltTitle",
+            "GridAngleTitle",
+            "DrawColor1Title",
+            "FillColor1Title",
+            "DrawColor2Title",
+            "FillColor2Title",
+            "DrawColor3Title",
+            "FillColor3Title",
+            "DrawColor4Title",
+            "FillColor4Title",
+            "DotAlphaTitle",
+            "FillAlphaLevelTitle",
+            "StrokeWidthTitle",
+            "VerticalShiftTitle",
+            "DotPatternTitle",
+            "AverageSoundTitle",
+            "ZoomTitle",
+            "PlayerProcessTitle",
+            "ActiveModeTitle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureRunRainRGBDrawColor1",
+            "MeasureRunRainRGBFillColor1",
+            "MeasureRunRainRGBDrawColor2",
+            "MeasureRunRainRGBFillColor2",
+            "MeasureRunRainRGBDrawColor3",
+            "MeasureRunRainRGBFillColor3",
+            "MeasureRunRainRGBDrawColor4",
+            "MeasureRunRainRGBFillColor4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "DrawColor1Title",
+            "DrawColor1Image",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Image",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Image",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Image",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Image",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Image",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Image",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Image",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Image",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Image",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Image",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Image",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Image",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Image",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Image",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Image",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "SettingsTitle",
+            "DiscWidthTitle",
+            "DiscWidthInput",
+            "TransitSpeedTitle",
+            "TransitSpeedInput",
+            "DisplayTiltTitle",
+            "DisplayTiltInput",
+            "GridAngleTitle",
+            "GridAngleInput",
+            "ColorsSectionTitle",
+            "DrawColor1Title",
+            "DrawColor1Image",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Image",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Image",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Image",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Image",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Image",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Image",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Image",
+            "FillColor4Input",
+            "DotAlphaTitle",
+            "DotAlphaInput",
+            "FillAlphaLevelTitle",
+            "FillAlphaLevelInput",
+            "AppTitle",
+            "StrokeWidthTitle",
+            "StrokeWidthInput",
+            "VerticalShiftTitle",
+            "VerticalShiftInput",
+            "DotPatternTitle",
+            "DotPatternInput",
+            "AverageSoundTitle",
+            "AverageSoundInput",
+            "ZoomTitle",
+            "ZoomInput",
+            "SensitivityTitle",
+            "SensitivityInput",
+            "PlayerProcessTitle",
+            "PlayerProcessInput",
+            "ActiveModeTitle",
+            "ActiveModeInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "DiscWidthInput",
+            "TransitSpeedInput",
+            "DisplayTiltInput",
+            "GridAngleInput",
+            "DrawColor1Title",
+            "DrawColor1Input",
+            "FillColor1Title",
+            "FillColor1Input",
+            "DrawColor2Title",
+            "DrawColor2Input",
+            "FillColor2Title",
+            "FillColor2Input",
+            "DrawColor3Title",
+            "DrawColor3Input",
+            "FillColor3Title",
+            "FillColor3Input",
+            "DrawColor4Title",
+            "DrawColor4Input",
+            "FillColor4Title",
+            "FillColor4Input",
+            "DotAlphaInput",
+            "FillAlphaLevelInput",
+            "StrokeWidthInput",
+            "VerticalShiftInput",
+            "DotPatternInput",
+            "AverageSoundInput",
+            "ZoomInput",
+            "SensitivityInput",
+            "PlayerProcessInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "CloseMe"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "EndUserInput1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureRunRainRGBDrawColor1",
+            "MeasureRunRainRGBFillColor1",
+            "MeasureRunRainRGBDrawColor2",
+            "MeasureRunRainRGBFillColor2",
+            "MeasureRunRainRGBDrawColor3",
+            "MeasureRunRainRGBFillColor3",
+            "MeasureRunRainRGBDrawColor4",
+            "MeasureRunRainRGBFillColor4",
+            "ActiveModeInput",
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinCustomMenu",
+          "item": "BANG-18",
+          "support": "degraded",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinMenu",
+          "item": "BANG-18",
+          "support": "degraded",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "ActiveModeInput",
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "EndUserInput1",
+            "EndUserInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "MeasureRunRainRGBDrawColor1",
+            "MeasureRunRainRGBFillColor1",
+            "MeasureRunRainRGBDrawColor2",
+            "MeasureRunRainRGBFillColor2",
+            "MeasureRunRainRGBDrawColor3",
+            "MeasureRunRainRGBFillColor3",
+            "MeasureRunRainRGBDrawColor4",
+            "MeasureRunRainRGBFillColor4"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBDrawColor1",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=DrawColor1\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBDrawColor2",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=DrawColor2\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBDrawColor3",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=DrawColor3\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBDrawColor4",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=DrawColor4\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBFillColor1",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=FillColor1\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBFillColor2",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=FillColor2\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBFillColor3",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=FillColor3\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBFillColor4",
+          "option": "Parameter",
+          "what": "\"Skins/UFO/@Resources/RainRGB4\\RainRGB4.exe\" \"VarName=FillColor4\" \"FileName=Skins/UFO/Settings/Variables.inc\" \"RefreshConfig=-1\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "UFO\\UFO.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureChameleon",
+            "mBeat",
+            "m360",
+            "MeasureYLoop",
+            "CalcMouseDistance",
+            "CalcMouseAngle"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "DesktopTheme",
+          "item": null,
+          "support": "supported",
+          "why": "not a measure type in Rainmeter either",
+          "sections": [
+            "MeasureColorTrigger"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Loop",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mDesktop",
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2",
+            "MeasurePlayerActive",
+            "MeasureAudioLevel",
+            "measureAudioOut_RMS_SUM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "measureAudioOut_RMS_SUM",
+            "mBeat"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDesktop",
+            "MeasurePlayerActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DragGroup",
+          "item": "SKIN-10",
+          "support": "supported",
+          "why": "Draggable, with the new position saved",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureChameleon",
+            "mBeat",
+            "m360",
+            "MeasureYLoop",
+            "CalcMouseDistance",
+            "CalcMouseAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "EndValue",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureChameleon",
+            "mBeat",
+            "m360",
+            "MeasureYLoop",
+            "CalcMouseDistance",
+            "CalcMouseAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureAudioLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureChameleon",
+            "MeasurePlayerActive",
+            "mBeat",
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfConditionMode",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasurePlayerActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasurePlayerActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDesktop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mDesktop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureChameleon",
+            "MeasurePlayerActive",
+            "mBeat",
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Increment",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDoubleClickAction",
+          "item": "MOUSE-2",
+          "support": "supported",
+          "why": "Double-click actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LoopCount",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mDesktop",
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2",
+            "MeasurePlayerActive",
+            "MeasureAudioLevel",
+            "measureAudioOut_RMS_SUM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartValue",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDesktop",
+            "MeasurePlayerActive",
+            "mBeat"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShapeDisc0",
+            "Ball"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasurePlayerActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasurePlayerActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "KeepOnScreen",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "MeasureChameleon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mDesktopBG2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureXLoop"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Rainmeter",
+            "mDesktop",
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2",
+            "MeasureChameleon",
+            "mBeat"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinCustomMenu",
+          "item": "BANG-18",
+          "support": "degraded",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinMenu",
+          "item": "BANG-18",
+          "support": "degraded",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter",
+            "MeasureChameleon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "MeasureAudioLevel",
+            "measureAudioOut_RMS_SUM"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Chameleon",
+          "item": null,
+          "support": "supported",
+          "why": "Ported from socks-the-fox/Chameleon 1.6.5 and libChameleon (BSD-3-Clause). Type=Desktop paints the wallpaper COSMIC's cosmic-bg shows on the skin's output (images, colours, gradients, a slideshow's current image) and samples it as the plugin did before Windows 11 24H2, the colours under the skin included; other desktops get the fallback colours. Type=File reads the image; a file that is not an image gets the fallback colours, not its icon's.",
+          "sections": [
+            "mDesktop",
+            "mDesktopFG1",
+            "mDesktopFG2",
+            "mDesktopBG1",
+            "mDesktopBG2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Process",
+          "item": null,
+          "support": "degraded",
+          "why": "Process names from /proc: each process's comm and the file name of its command, with .exe ignored. Wine programs show by their Windows file name.",
+          "sections": [
+            "MeasurePlayerActive"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "name": "Digitlize Clock",
+  "version": "1.0.0",
+  "author": "gone369",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "digitlize\\digi.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds",
+            "MeasureMinutesPM",
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureSecondsPM",
+            "MeasureBGPM",
+            "MeasureBGAM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterBackgroundAM",
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterBackgroundAM",
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds",
+            "MeasureMinutesPM",
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureSecondsPM",
+            "MeasureBGPM",
+            "MeasureBGAM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterBackgroundAM",
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterMinutePM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureMinutesPM",
+            "MeasureSecondsPM",
+            "MeasureBGAM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureMinutesPM",
+            "MeasureSecondsPM",
+            "MeasureBGAM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureBGPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureBGPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterBackgroundAM",
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Path",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundPM",
+            "MeterBackgroundAM",
+            "MeterHour",
+            "MeterMinutePM",
+            "MeterMinuteAM",
+            "MeterSecondAM",
+            "MeterSecondPM"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureMinutesPM",
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureSecondsPM",
+            "MeasureBGPM",
+            "MeasureBGAM"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureMinutesPM",
+            "MeasureMinutesAM",
+            "MeasureSecondsAM",
+            "MeasureSecondsPM",
+            "MeasureBGPM",
+            "MeasureBGAM"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

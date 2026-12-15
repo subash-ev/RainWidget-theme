@@ -1,0 +1,2166 @@
+{
+  "name": "Flat Calendar",
+  "version": "1.2019.2",
+  "author": "Eclectic-Tech",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Win10Calendar\\LuaCalendar.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePaletteRegistry"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureColorTrigger",
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor",
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "l0",
+            "l1",
+            "l2",
+            "l3",
+            "l4",
+            "l5",
+            "l6",
+            "mDay1",
+            "mDay2",
+            "mDay3",
+            "mDay4",
+            "mDay5",
+            "mDay6",
+            "mDay7",
+            "mDay8",
+            "mDay9",
+            "mDay10",
+            "mDay11",
+            "mDay12",
+            "mDay13",
+            "mDay14",
+            "mDay15",
+            "mDay16",
+            "mDay17",
+            "mDay18",
+            "mDay19",
+            "mDay20",
+            "mDay21",
+            "mDay22",
+            "mDay23",
+            "mDay24",
+            "mDay25",
+            "mDay26",
+            "mDay27",
+            "mDay28",
+            "mDay29",
+            "mDay30",
+            "mDay31",
+            "mDay32",
+            "mDay33",
+            "mDay34",
+            "mDay35",
+            "mDay36",
+            "mDay37",
+            "mDay38",
+            "mDay39",
+            "mDay40",
+            "mDay41",
+            "mDay42"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor",
+            "MeasureAutoBorder",
+            "Lua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "BackgroundBox",
+            "mLabel",
+            "TodayHL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "TodayHL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnChangeAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnUpdateAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureColorTrigger"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePaletteRegistry"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor",
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureColorTrigger",
+            "MeasurePaletteRegistry",
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TopBorder",
+            "BottomBorder",
+            "LeftBorder",
+            "RightBorder",
+            "BackgroundBox",
+            "BackgroundBoxLeft",
+            "BackgroundBoxRight",
+            "BackgroundBoxTopMiddle",
+            "BackgroundBoxTopLeft",
+            "BackgroundBoxTopRight",
+            "BackgroundBoxBottomMiddle",
+            "BackgroundBoxBottomLeft",
+            "BackgroundBoxBottomRight",
+            "mLabel",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome",
+            "TodayHL",
+            "Ghost"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Rainmeter",
+            "MeasureColorTrigger",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureAutoBorder",
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "ControlForward",
+            "ControlBack",
+            "ControlHome"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeasurePaletteRegistry",
+            "MeasureWeek"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureWindowsColorText",
+            "MeasureWindowsColorDark",
+            "MeasureWindowsColor"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeasureAutoBorder"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:MakePathAbsolute",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:ParseFormula",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "MeasurePaletteRegistry"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "MeasurePaletteRegistry",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) C:\\Windows\\System32\\reg.exe query HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Accent /v AccentPalette"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Win10Calendar\\Options\\Options.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "UpdateVersion",
+            "InputText"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Footer"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "Down",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "EventFile",
+            "DayLabels",
+            "LabelText",
+            "NextFormat",
+            "Months"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "Down",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "Down",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "Down",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "Up",
+            "Down"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileBrowse",
+            "DayLabels",
+            "LabelText",
+            "NextFormat",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "BotBar",
+            "Down",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter",
+            "Header",
+            "Background",
+            "Footer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursorName",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "StyleCurrent",
+            "EventFile",
+            "DayLabels",
+            "LabelText",
+            "NextFormat",
+            "Months"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "UpdateVersion",
+            "InputText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileBrowse",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "Down",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeekLabel",
+            "MoonPhasesLabel",
+            "ShowEventsLabel",
+            "LeadingLabel",
+            "StartMondayLabel",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "Up",
+            "Down",
+            "Message",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipWidth",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Header",
+            "Background",
+            "StyleCurrent",
+            "LastWeek",
+            "MoonPhases",
+            "ShowEvents",
+            "Leading",
+            "StartMonday",
+            "DisableScroll",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabels",
+            "LabelText",
+            "NextFormat",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Header",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Header",
+            "Background",
+            "UpdateMeter",
+            "StyleLabel",
+            "StyleCurrent",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "EventFileLabel",
+            "EventFile",
+            "EventFileBrowse",
+            "DayLabelsLabel",
+            "DayLabels",
+            "LabelTextLabel",
+            "LabelText",
+            "NextFormatLabel",
+            "NextFormat",
+            "MonthsLabel",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Message",
+            "Footer",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "UpdateVersion",
+            "InputText",
+            "DayLabels",
+            "LabelText",
+            "NextFormat",
+            "Months",
+            "ScrollLine1",
+            "ScrollLine2",
+            "ScrollLine3",
+            "ScrollLine4",
+            "Up",
+            "TopBar",
+            "MidBar",
+            "BotBar",
+            "Down",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "Header",
+            "Background",
+            "Footer"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "StyleCurrent",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel",
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "StyleCurrent"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "LastWeek",
+            "LastWeekLabel",
+            "MoonPhases",
+            "MoonPhasesLabel",
+            "ShowEvents",
+            "ShowEventsLabel",
+            "Leading",
+            "LeadingLabel",
+            "StartMonday",
+            "StartMondayLabel",
+            "DisableScroll",
+            "DisableScrollLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Close",
+            "Save",
+            "Defaults"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeter",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:ReplaceVariables",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "UpdateVersion"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "EventFileBrowse",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/Win10Calendar/@Resources/Calendar\\RainFile\\RainFile.exe\" \"File\" \"[!CommandMeasure Lua SetEvents([[$FileList$]]) Win10Calendar\\Options]\" \"[Lua]\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "OnRefreshAction",
+          "what": "\"Skins/Win10Calendar/@Resources/Calendar/RainList/RainList.exe\" \"Skins/Win10Calendar/@Resources/Calendar/Styles/\" \"!CommandMeasure Lua &quot;UnpackList([[$FileList$]])&quot; &quot;Win10Calendar\\Options&quot; 2\""
+        },
+        {
+          "kind": "launch",
+          "section": "UpdateMeter",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://smurfier.github.io/LuaCalendar\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

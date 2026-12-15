@@ -1,0 +1,1032 @@
+{
+  "name": "RGB Code",
+  "version": "2.19.0",
+  "author": "HiTBiT-PA",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "RGB Code 2.019\\RGB Code.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mEntrada_RGB"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Piel",
+            "Marca",
+            "Nivel_Paso"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Nivel_Paso"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mEntrada_RGB"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GradientAngle",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "SKIN-21",
+          "support": "supported",
+          "why": "Skin groups for group bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa",
+            "Nivel_Paso",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Texto_3",
+            "Salir",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Salir"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Salir"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mEntrada_RGB"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Piel",
+            "Marca",
+            "Nivel_Paso"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor2",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Piel",
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Texto_1",
+            "Texto_2",
+            "Texto_3",
+            "Texto_4",
+            "Texto_5",
+            "Salir",
+            "SolidoRGB",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "Nivel_Rojo",
+            "Nivel_Verde",
+            "Nivel_Azul",
+            "Nivel_Alfa",
+            "Color_Rojo",
+            "Color_Verde",
+            "Color_Azul",
+            "Color_Alfa",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Texto_3",
+            "Color_RGBA"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter",
+            "Salir"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Salir"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "mEntrada_RGB"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "Salir"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinCustomMenu",
+          "item": "BANG-18",
+          "support": "degraded",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Salir"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mNivel_Rojo",
+            "mNivel_Verde",
+            "mNivel_Azul",
+            "mNivel_Alfa",
+            "Tinta1",
+            "Tinta2",
+            "Tinta3",
+            "Tinta4",
+            "Tinta5",
+            "Tinta6",
+            "Solido_1",
+            "Solido_2",
+            "Solido_3",
+            "Solido_4",
+            "Solido_5",
+            "Solido_6",
+            "Solido_7",
+            "mEntrada_RGB"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mEntrada_RGB"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

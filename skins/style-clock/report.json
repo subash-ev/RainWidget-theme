@@ -1,0 +1,837 @@
+{
+  "name": "Style Clock",
+  "version": "1.0.0",
+  "author": "OsricWuscfrea",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Style Clock\\Style Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcHour1",
+            "CalcHourAngle1",
+            "CalcHour2",
+            "CalcHourAngle2",
+            "CalcHour3",
+            "CalcHourAngle3",
+            "CalcHour4",
+            "CalcHourAngle4",
+            "CalcHour5",
+            "CalcHourAngle5",
+            "CalcHour6",
+            "CalcHourAngle6",
+            "CalcHour7",
+            "CalcHourAngle7",
+            "CalcHour8",
+            "CalcHourAngle8",
+            "CalcHour9",
+            "CalcHourAngle9",
+            "CalcHour10",
+            "CalcHourAngle10",
+            "CalcHour11",
+            "CalcHourAngle11",
+            "CalcHour12",
+            "CalcHourAngle12"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureHours"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes",
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes",
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHours"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "CalcHour1",
+            "CalcHourAngle1",
+            "CalcHour2",
+            "CalcHourAngle2",
+            "CalcHour3",
+            "CalcHourAngle3",
+            "CalcHour4",
+            "CalcHourAngle4",
+            "CalcHour5",
+            "CalcHourAngle5",
+            "CalcHour6",
+            "CalcHourAngle6",
+            "CalcHour7",
+            "CalcHourAngle7",
+            "CalcHour8",
+            "CalcHourAngle8",
+            "CalcHour9",
+            "CalcHourAngle9",
+            "CalcHour10",
+            "CalcHourAngle10",
+            "CalcHour11",
+            "CalcHourAngle11",
+            "CalcHour12",
+            "CalcHourAngle12"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes",
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackground",
+            "MeterInnerRing",
+            "MeterOuterRing",
+            "Meter12Mark",
+            "Meter1Mark",
+            "Meter2Mark",
+            "Meter3Mark",
+            "Meter4Mark",
+            "Meter5Mark",
+            "Meter6Mark",
+            "Meter7Mark",
+            "Meter8Mark",
+            "Meter9Mark",
+            "Meter10Mark",
+            "Meter11Mark",
+            "MeterHours1",
+            "MeterHours2",
+            "MeterHours3",
+            "MeterHours4",
+            "MeterHours5",
+            "MeterHours6",
+            "MeterHours7",
+            "MeterHours8",
+            "MeterHours9",
+            "MeterHours10",
+            "MeterHours11",
+            "MeterHours12",
+            "MeterHoursShadow",
+            "MeterHours",
+            "MeterMinutesShadow",
+            "MeterMinutes",
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBackgroundGloss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "MeterBackground"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+{
+  "name": "Steampunk Orrery and Clock",
+  "version": "2.13.0",
+  "author": "yereverluvinuncleber",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "SteamCalendar\\SteamCalendar-Large.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime",
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtDriveBand",
+            "MtClock",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtDay",
+            "MtGlassEffect",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtDriveBand",
+            "MtClock",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageRotate",
+          "item": "METER-18",
+          "support": "degraded",
+          "why": "Image: ImageCrop, ImageFlip, ImageRotate, UseExifOrientation",
+          "sections": [
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mMonth",
+            "mDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthRing",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtClock",
+            "MtDay",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtWheelShadow",
+            "MtGear",
+            "MtWheel",
+            "MtDriveBand",
+            "MtClock",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtWheelShadow",
+            "MtGear",
+            "MtWheel",
+            "MtDriveBand",
+            "MtClock",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "SteamCalendar\\SteamCalendar-Smaller.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime",
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtDriveBand",
+            "MtClock",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtDay",
+            "MtGlassEffect",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtDriveBand",
+            "MtClock",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageRotate",
+          "item": "METER-18",
+          "support": "degraded",
+          "why": "Image: ImageCrop, ImageFlip, ImageRotate, UseExifOrientation",
+          "sections": [
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtMonthRing",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtDay",
+            "MtMonth",
+            "MtDate",
+            "MtYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mMonth",
+            "mDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDate",
+            "mMonth",
+            "mYear",
+            "mDay",
+            "mDayNumber"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtUnderlay",
+            "MtMonthRing",
+            "MtMonthOverlay",
+            "MtWheelShadow",
+            "MtClock",
+            "MtDay",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtMonthRing",
+            "MtIndexRing",
+            "MtGear",
+            "MtWheel",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtMoon",
+            "MtMoonShade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtWheelShadow",
+            "MtGear",
+            "MtWheel",
+            "MtDriveBand",
+            "MtClock",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtWheelShadow",
+            "MtGear",
+            "MtWheel",
+            "MtDriveBand",
+            "MtClock",
+            "MtShortSecondsHand",
+            "HourHand",
+            "MinutesHand",
+            "MtDay",
+            "MtGlassEffect",
+            "MtTimeKeeper",
+            "MtMonth",
+            "MtDate",
+            "MtYear",
+            "MtMoon",
+            "MtMoonShade",
+            "MtMoonOverShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mChangeDate"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "mMoonPhaseLua"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

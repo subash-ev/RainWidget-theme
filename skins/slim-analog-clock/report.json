@@ -1,0 +1,415 @@
+{
+  "name": "Slim Analog Clock",
+  "version": "1.1.0",
+  "author": "KreDoc",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "MIUI Analog Clock\\MIUI Black Analog.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockShadow",
+            "ClockFace"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "ClockShadow",
+            "ClockFace",
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "ClockShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockShadow",
+            "ClockFace"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MIUI Analog Clock\\MIUI White Analog.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockShadow",
+            "ClockFace"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "ClockShadow",
+            "ClockFace",
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "ClockShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockShadow",
+            "ClockFace"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourHand",
+            "MinuteHand"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

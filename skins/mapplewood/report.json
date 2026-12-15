@@ -1,0 +1,5609 @@
+{
+  "name": "MappleWood+",
+  "version": "1.1.3",
+  "author": "mnhshare",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "MappleWood+\\Arcs Clock\\Arcs.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureAlways1",
+            "MeasureHDD",
+            "MeasureHDC",
+            "MeasureHDE",
+            "MeasureHDCFree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NowPlaying",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "MeasureProgress"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasureRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBattery"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureAlways1",
+            "MeasureHDD",
+            "MeasureHDC",
+            "MeasureHDE",
+            "MeasureHDCFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureHDD",
+            "MeasureHDC",
+            "MeasureHDE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureAlways1",
+            "MeasureBattery",
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureAlways1",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerName",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "MeasureProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PlayerType",
+          "item": "PLUG-2",
+          "support": "degraded",
+          "why": "NowPlaying",
+          "sections": [
+            "MeasureProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBattery"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureAlways1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureAlways1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterHoursBarBG",
+            "MeterHoursBar",
+            "MeterMinutes",
+            "MeterMinutesBarBG",
+            "MeterMinutesBar",
+            "MeterSeconds",
+            "MeterSecondsBarBG",
+            "MeterSecondsBar",
+            "MeterClockCent",
+            "MeterBatteryBarBG",
+            "MeterBatteryBar",
+            "MeterNetInBG",
+            "MeterNetIn",
+            "MeterNetOutBG",
+            "MeterNetOut",
+            "MeterRAMBarBG",
+            "MeterRAMBar",
+            "MeterCPUBarBG",
+            "MeterCPUBar",
+            "MeterHDDBarBG",
+            "MeterHDDBar1",
+            "MeterHDDBar2",
+            "MeterHDCBarBG",
+            "MeterHDCBar1",
+            "MeterHDCBar2",
+            "MeterHDEBarBG",
+            "MeterHDEBar1",
+            "MeterHDEBar2",
+            "MeterMonthBarBG",
+            "MeterMonthBar",
+            "MeasureDayBarBG",
+            "MeasureDayBar",
+            "MeterProgressBarBG",
+            "MeterProgressBar",
+            "MeterHDCAroundFree"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureBattery"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Clock\\Clock_hori1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTime2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "colors"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTime2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "colors"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "colors"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "colors"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LocalFont",
+          "item": "IMP-5",
+          "support": "supported",
+          "why": "Windows font substitution and @Resources/Fonts",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "colors"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "colors",
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "colors",
+            "Times1hadow",
+            "Time2shadow",
+            "Time",
+            "Time2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Date\\Date_hori1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LocalFont",
+          "item": "IMP-5",
+          "support": "supported",
+          "why": "Windows font substitution and @Resources/Fonts",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "MeterYear"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\OG Spin Set\\Documment\\Documment - Left.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Userlogo",
+          "option": "LeftMouseDownAction",
+          "what": "\"D:\\(My Documents)\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\OG Spin Set\\Music\\Music - Left.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Userlogo",
+          "option": "LeftMouseDownAction",
+          "what": "\"D:\\[Audios ! Lyrics]\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\OG Spin Set\\Pictures\\Pictures - Left.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Userlogo",
+          "option": "LeftMouseDownAction",
+          "what": "\"D:\\Images l Photos l Wallpapers\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\OG Spin Set\\Videos\\Videos - Left.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureTime1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Userlogo",
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MeterUnder5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUnder5",
+            "Userlogo",
+            "Background",
+            "MeterLINKS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Userlogo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Userlogo"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Userlogo",
+          "option": "LeftMouseDownAction",
+          "what": "\"D:\\[Video Songs]\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Power Kit\\Power l Black.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Dock",
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownNo",
+            "RestartNo",
+            "SleepNo",
+            "LogOffNo",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownNo",
+            "RestartNo",
+            "SleepNo",
+            "LogOffNo",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "ShutDownYes",
+            "RestartYes",
+            "SleepYes",
+            "LogOffYes",
+            "LockYes"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "LockYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\rundll32.exe User32.dll,LockWorkStation"
+        },
+        {
+          "kind": "launch",
+          "section": "LogOffYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -L"
+        },
+        {
+          "kind": "launch",
+          "section": "RestartYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -r -t 00"
+        },
+        {
+          "kind": "launch",
+          "section": "ShutDownYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -s -t 00"
+        },
+        {
+          "kind": "launch",
+          "section": "SleepYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\rundll32.exe powrprof.dll,SetSuspendState"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Power Kit\\Power l White.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Dock",
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "RestartConfirm",
+            "SleepConfirm",
+            "LogOffConfirm",
+            "LockConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Dock",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartYes",
+            "RestartNo",
+            "SleepYes",
+            "SleepNo",
+            "LogOffYes",
+            "LogOffNo",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "LogOffLabel",
+            "ShutDownConfirm",
+            "ShutDownYes",
+            "ShutDownNo",
+            "RestartConfirm",
+            "RestartYes",
+            "RestartNo",
+            "SleepConfirm",
+            "SleepYes",
+            "SleepNo",
+            "LogOffConfirm",
+            "LogOffYes",
+            "LogOffNo",
+            "LockConfirm",
+            "LockYes",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownNo",
+            "RestartNo",
+            "SleepNo",
+            "LogOffNo",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "ShutDownIcon",
+            "RestartIcon",
+            "SleepIcon",
+            "LogOffIcon",
+            "LockIcon",
+            "ShutDownNo",
+            "RestartNo",
+            "SleepNo",
+            "LogOffNo",
+            "LockNo"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "ShutDownYes",
+            "RestartYes",
+            "SleepYes",
+            "LogOffYes",
+            "LockYes"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "LockYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\rundll32.exe User32.dll,LockWorkStation"
+        },
+        {
+          "kind": "launch",
+          "section": "LogOffYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -L"
+        },
+        {
+          "kind": "launch",
+          "section": "RestartYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -r -t 00"
+        },
+        {
+          "kind": "launch",
+          "section": "ShutDownYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\shutdown.exe -s -t 00"
+        },
+        {
+          "kind": "launch",
+          "section": "SleepYes",
+          "option": "LeftMouseDownAction",
+          "what": "%windir%\\System32\\rundll32.exe powrprof.dll,SetSuspendState"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\RAM Monitor\\RAM - W.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "UsedRAM",
+            "FreeRAM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "RAMBar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "RAMBarBackground",
+            "RAMBarBackground2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "RAMBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "RAMBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "RAMBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RAMBar",
+            "RAMBarBackground",
+            "RAMBarBackground2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "RAMBar",
+            "RAMBarBackground",
+            "RAMBarBackground2",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "FreeRAM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "RAMBar",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "FreeRAMpercent",
+            "UsedRAMpercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "RAMBarBackground",
+            "RAMBarBackground2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "RAMBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RAMBar",
+            "RAMBarBackground",
+            "RAMBarBackground2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "RAMBar",
+            "RAMBarBackground",
+            "RAMBarBackground2",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Title1",
+            "FreeRAMpercent",
+            "FreeRAMgig",
+            "RAMBar",
+            "RAMBarBackground",
+            "RAMBarBackground2",
+            "UsedRAMpercent",
+            "UsedRAMgig"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Recycle Bin\\Trash Bin - White.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBin",
+            "MeasureSize"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Back",
+            "Line",
+            "Line2",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Line",
+            "Line2",
+            "Change1",
+            "Change2",
+            "Main",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Back",
+            "Line",
+            "Line2",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Line",
+            "Line2",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBin",
+            "MeasureSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Back"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Change1",
+            "Change2",
+            "Main",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Back",
+            "Line",
+            "Line2",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Back",
+            "Line",
+            "Line2",
+            "Change1",
+            "Change2",
+            "Main",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Back",
+            "Line",
+            "Line2",
+            "Change1",
+            "Change2",
+            "Main",
+            "ChangeMouseOver1",
+            "ChangeMouseOver2",
+            "MeterCount",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Change1",
+            "Change2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RecycleManager",
+          "item": null,
+          "support": "supported",
+          "why": "The freedesktop Trash, read on a worker; EmptyBin asks the user in a prompt first.",
+          "sections": [
+            "MeasureBin",
+            "MeasureSize"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Slide-Player\\Player - Basic.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mArtist",
+            "mStateButton",
+            "Slide"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "IconFolder"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext",
+            "Pic",
+            "Zoom",
+            "imagecarv1",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "IconFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "NPbutstat"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Pic",
+            "Zoom",
+            "Title",
+            "Artist",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext",
+            "imagecarv1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Zoom",
+            "IconFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Pic",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Pic",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Pic",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mArtist",
+            "mStateButton",
+            "Slide"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Zoom",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mStateButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "Slide"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Pic",
+            "Zoom",
+            "Title",
+            "Artist",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext",
+            "Pic",
+            "Zoom",
+            "imagecarv1",
+            "IconFolder",
+            "Title",
+            "Artist",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext",
+            "Pic",
+            "Zoom",
+            "imagecarv1",
+            "IconFolder",
+            "Title",
+            "Artist",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "NPbutprev",
+            "NPbutstat",
+            "NPbutnext"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Pic",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Pic",
+            "TextArea"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "mPlayer",
+            "mArtist",
+            "mStateButton"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "QuotePlugin",
+          "item": null,
+          "support": "supported",
+          "why": "A random piece of a text file, or a random file from a folder, read on a worker.",
+          "sections": [
+            "Slide"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "IconFolder",
+          "option": "LeftMouseDownAction",
+          "what": "explorer.exe \"%UserProfile%\\Documents\\Rainmeter\\Skins\\MappleWood+\\Slide-Player\\images\\SlideShow\""
+        },
+        {
+          "kind": "launch",
+          "section": "Zoom",
+          "option": "LeftMouseDownAction",
+          "what": "explorer.exe \"[Slide]\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Uptime\\Uptime.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Uptime",
+          "item": "MEAS-7",
+          "support": "supported",
+          "why": "Uptime",
+          "sections": [
+            "MeasureUptime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUptime"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MappleWood+\\Volume Bar\\Volume Horizontal Bottom.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "PercentageCalc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWin7Audio"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBarBackground",
+            "MeterPointer",
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "PercentageCalc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterVolumePercent",
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBarBackground",
+            "MeterPointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWin7Audio"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterVolumePercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBarBackground",
+            "MeterVolumePercent",
+            "MeterPointer",
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBarBackground",
+            "MeterVolumePercent",
+            "MeterPointer",
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterVolume0",
+            "MeterVolume10",
+            "MeterVolume20",
+            "MeterVolume30",
+            "MeterVolume40",
+            "MeterVolume50",
+            "MeterVolume60",
+            "MeterVolume70",
+            "MeterVolume80",
+            "MeterVolume90",
+            "MeterVolume100"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Win7AudioPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "The default output's volume, mute and name, and its bangs, through WirePlumber's wpctl; read again when PipeWire reports a change.",
+          "sections": [
+            "MeasureWin7Audio"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

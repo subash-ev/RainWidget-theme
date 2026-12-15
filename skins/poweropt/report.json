@@ -1,0 +1,1549 @@
+{
+  "name": "Power Opt",
+  "version": "5.0.0",
+  "author": "talofaman",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "PowerOpt\\PowerOpt.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDateTime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDateTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterSleep",
+            "MeterHibernate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterShutdownAbort",
+            "MeterRebootAbort"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "MeterShutdownAbort",
+            "MeterRebootAbort"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterShutdown"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterShutdownMain"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ZPos",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterHibernateConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -h"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRebootAbort",
+          "option": "LeftMouseDownAction",
+          "what": "Shutdown -a"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRebootConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -r -t 5 -f"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterShutdownAbort",
+          "option": "LeftMouseDownAction",
+          "what": "Shutdown -a"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterShutdownConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -s -t 5 -f"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSleepConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "rundll32.exe powrprof.dll,SetSuspendState 0,1,0"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "PowerOpt\\PowerOptLock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDateTime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonCommand",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDateTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterSleep",
+            "MeterHibernate",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterShutdownAbort",
+            "MeterRebootAbort"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterPercentMeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPercentMeter",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterShutdownMain",
+            "MeterPercentMeter",
+            "MeterBatteryPercentage",
+            "MeterDateTime",
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS",
+            "MeterHelpText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "MeterShutdownAbort",
+            "MeterRebootAbort"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterShutdown"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterShutdownMain"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterShutdown",
+            "MeterShutdownConfirm",
+            "MeterShutdownAbort",
+            "MeterReboot",
+            "MeterRebootConfirm",
+            "MeterRebootAbort",
+            "MeterSleep",
+            "MeterSleepConfirm",
+            "MeterHibernate",
+            "MeterHibernateConfirm",
+            "MeterLockWS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ZPos",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "degraded",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureBatteryPercent"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterHibernateConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -h"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterLockWS",
+          "option": "ButtonCommand",
+          "what": "Rundll32.exe User32.dll,LockWorkStation"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRebootAbort",
+          "option": "LeftMouseDownAction",
+          "what": "Shutdown -a"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRebootConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -r -t 5 -f"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterShutdownAbort",
+          "option": "LeftMouseDownAction",
+          "what": "Shutdown -a"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterShutdownConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "Shutdown -s -t 5 -f"
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSleepConfirm",
+          "option": "LeftMouseUpAction",
+          "what": "rundll32.exe powrprof.dll,SetSuspendState 0,1,0"
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

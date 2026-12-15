@@ -1,0 +1,3412 @@
+{
+  "name": "Steampunk CPU RAM SWAP meters",
+  "version": "10815.0.0",
+  "author": "Mordasius",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "CogsTubesGauges\\CPU-RAM-SWAP\\CPU-RAM-SWAP-4mirror.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "cCPUmod7",
+            "cCPUmod8",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mRAMfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "SwapMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalSWAP",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "cCPUmod7",
+            "cCPUmod8",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GraphStart",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mRAMfree",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtSpiner",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryImage",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mTotalSWAP"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4",
+            "mCPUSpeed",
+            "mCPUName",
+            "mTotalRAM",
+            "mRAMfree",
+            "mTotalSWAP",
+            "mSWAPfree",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtCPUpointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "mCountCores0-4",
+            "mMirrorCores0-4"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MtHistogram-2",
+          "option": "LeftMouseUpAction",
+          "what": "\"taskmgr.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "CogsTubesGauges\\CPU-RAM-SWAP\\CPU-RAM-SWAP-6core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mRAMfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "SwapMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalSWAP",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtHistogram-1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GraphStart",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mRAMfree",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtSpiner",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryImage",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mTotalSWAP"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6",
+            "mCPUSpeed",
+            "mCPUName",
+            "mTotalRAM",
+            "mRAMfree",
+            "mTotalSWAP",
+            "mSWAPfree",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtCPUpointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "mCountCores0-3",
+            "mCountCores4-6"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MtHistogram-2",
+          "option": "LeftMouseUpAction",
+          "what": "\"taskmgr.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "CogsTubesGauges\\CPU-RAM-SWAP\\CPU-RAM-SWAP-8core.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "cCPUmod7",
+            "cCPUmod8",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mRAMfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "SwapMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalSWAP",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "cCPUmod5",
+            "cCPUmod6",
+            "cCPUmod7",
+            "cCPUmod8",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GraphStart",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mRAMfree",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtSpiner",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryImage",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4",
+            "mCPU5",
+            "mCPU6",
+            "mCPU7",
+            "mCPU8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mTotalSWAP"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8",
+            "mCPUSpeed",
+            "mCPUName",
+            "mTotalRAM",
+            "mRAMfree",
+            "mTotalSWAP",
+            "mSWAPfree",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtCPUpointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtCPU5",
+            "MtCPU6",
+            "MtCPU7",
+            "MtCPU8",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "mCountCores5-8"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "mCountCores0-4",
+            "mCountCores5-8"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MtHistogram-2",
+          "option": "LeftMouseUpAction",
+          "what": "\"taskmgr.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "CogsTubesGauges\\CPU-RAM-SWAP\\CPU-RAM-SWAP.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mRAMfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "SwapMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalSWAP",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Histogram",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mCPU",
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtHistogram-1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCountCores",
+            "cCPUmod1",
+            "cCPUmod2",
+            "cCPUmod3",
+            "cCPUmod4",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GraphStart",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mCountCores"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtBackground",
+            "MtSpinnerOverlay",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mRAMfree",
+            "mSWAPfree"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtSpiner",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PrimaryImage",
+          "item": "METER-21",
+          "support": "supported",
+          "why": "Histogram",
+          "sections": [
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2",
+            "mCPU3",
+            "mCPU4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtSpiner",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtCPU%"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipIcon",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipTitle",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipType",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtToolTipCPU",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mTotalRAM",
+            "mTotalSWAP"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mCountCores",
+            "mCPUSpeed",
+            "mCPUName",
+            "mTotalRAM",
+            "mRAMfree",
+            "mTotalSWAP",
+            "mSWAPfree",
+            "mSpindial"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtBackground",
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "mCPUSpeed",
+            "mCPUName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "MtCPUpointer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtSpiner",
+            "MtSpinnerOverlay",
+            "MtToolTipCPU",
+            "MtCPU%",
+            "MtCPUpointer",
+            "MtRamPtr",
+            "MtSWAPPtr",
+            "MtToolTipMemory",
+            "MtCPU1",
+            "MtCPU2",
+            "MtCPU3",
+            "MtCPU4",
+            "MtHistogram-1",
+            "MtHistogram-2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "mCountCores"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MtHistogram-2",
+          "option": "LeftMouseUpAction",
+          "what": "\"taskmgr.exe\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "name": "BB'B Music Player",
+  "version": "16102012.0.0",
+  "author": "Mordasius",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "BB&B_MusicPlayer\\MusicPlayer.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mPlayerState",
+            "mArtist",
+            "mAlbum",
+            "mAlbumArt",
+            "mStateButton",
+            "mPosition",
+            "mDuration",
+            "mVolume"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mSmoothProgress"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MtProgressBar",
+            "MtProgressTube"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtDeskTop",
+            "MtBackground",
+            "MtAlbumArt",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MtProgressBar",
+            "MtProgressTube"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MtProgressBar",
+            "MtProgressTube"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mSmoothProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "PauseOrPlay",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mArtist",
+            "mAlbum",
+            "mAlbumArt",
+            "mStateButton",
+            "mPosition",
+            "mDuration",
+            "mSmoothProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtBackground",
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtProgressBar",
+            "MtProgressTube",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MtDeskTop",
+            "MtBackground",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MtDeskTop",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtProgressBar",
+            "MtProgressTube"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mPlayerState",
+            "mArtist",
+            "mAlbum",
+            "mAlbumArt",
+            "mStateButton",
+            "mPosition",
+            "mDuration",
+            "mVolume"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "mSmoothProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MtDeskTop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mStateButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MtDeskTop",
+            "Open",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MtDeskTop",
+            "MtBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtDeskTop",
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtProgressBar",
+            "MtProgressTube",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MtDeskTop",
+            "MtAlbumArt",
+            "MtTrack",
+            "MtArtist",
+            "MtAlbumName",
+            "MtDurationString",
+            "MtPlayedString",
+            "MtProgressBar",
+            "MtProgressTube",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MtDeskTop",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute",
+            "MtStartAgain",
+            "MtSetPosition10",
+            "MtSetPosition20",
+            "MtSetPosition30",
+            "MtSetPosition40",
+            "MtSetPosition50",
+            "MtSetPosition60",
+            "MtSetPosition70",
+            "MtSetPosition80",
+            "MtSetPosition90",
+            "MtSetPosition100"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mPlayerState",
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "mPlayerState"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Open",
+            "Previous",
+            "PauseOrPlay",
+            "Next",
+            "ClosePlayer",
+            "ToggleMute"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetMeasure",
+          "item": "LUA-3",
+          "support": "supported",
+          "why": "SKIN:GetMeasure and SKIN:GetMeter",
+          "sections": [
+            "mSmoothProgress"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "mPlayer",
+            "mPlayerState",
+            "mArtist",
+            "mAlbum",
+            "mAlbumArt",
+            "mStateButton",
+            "mPosition",
+            "mDuration",
+            "mVolume"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

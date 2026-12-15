@@ -1,0 +1,4864 @@
+{
+  "name": "AIR Pollution",
+  "version": "1.0.1",
+  "author": "xxenium",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "AIRPollution\\Lang\\Lang.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterButtonENActive",
+            "MeterButtonFRActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterButtonENActive",
+            "MeterButtonFRActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterButtonENActive",
+            "MeterButtonFRActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterButtonEN",
+            "MeterButtonFR",
+            "MeterCloseButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterButtonENActive",
+            "MeterButtonFRActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterTitle",
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterButtonENActive",
+            "MeterButtonFRActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterButtonEN",
+            "MeterButtonENActive",
+            "MeterButtonFR",
+            "MeterButtonFRActive",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\MiniEN.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\MiniFR.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\ProEN.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI",
+            "MeterPM2.5",
+            "MeterPM10",
+            "MeterNO2",
+            "MeterO3",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterOrizLine",
+            "MeterOrizLine2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterPollutants",
+            "MeterPM2.5label",
+            "MeterPM10label",
+            "MeterNO2label",
+            "MeterO3label"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\ProFR.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI",
+            "MeterPM2.5",
+            "MeterPM10",
+            "MeterNO2",
+            "MeterO3",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterOrizLine",
+            "MeterOrizLine2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterPollutants",
+            "MeterPM2.5label",
+            "MeterPM10label",
+            "MeterNO2label",
+            "MeterO3label"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\ProGlassEN.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Bg"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI",
+            "MeterPM2.5",
+            "MeterPM10",
+            "MeterNO2",
+            "MeterO3",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Bg"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterOrizLine",
+            "MeterOrizLine2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterPollutants",
+            "MeterPM2.5label",
+            "MeterPM10label",
+            "MeterNO2label",
+            "MeterO3label"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\ProGlassFR.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor",
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Bg"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureColor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LogSubstringErrors",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterAQI",
+            "MeterPM2.5",
+            "MeterPM10",
+            "MeterNO2",
+            "MeterO3",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Bg"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterOrizLine",
+            "MeterOrizLine2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureAQI",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterPollutants",
+            "MeterPM2.5label",
+            "MeterPM10label",
+            "MeterNO2label",
+            "MeterO3label"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasurePollutants",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureLocation",
+            "MeasureIndex",
+            "MeasureAQI",
+            "MeasurePollutants",
+            "MeasurePM2.5",
+            "MeasurePM10",
+            "MeasureNO2",
+            "MeasureO3",
+            "MeasureInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Bg",
+            "MeterImage",
+            "MeterAQI",
+            "MeterLevel",
+            "MeterPollutants",
+            "MeterPM2.5",
+            "MeterPM2.5label",
+            "MeterPM10",
+            "MeterPM10label",
+            "MeterNO2",
+            "MeterNO2label",
+            "MeterO3",
+            "MeterO3label",
+            "MeterInfo",
+            "MeterOrizLine",
+            "MeterOrizLine2",
+            "InfoAQIicon",
+            "InfoAQI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "InfoAQIicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterImage"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\Settings\\SettingsEN.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterWebsite"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterWebsite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterLocation",
+            "MeterSize",
+            "MeterWebsite",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterText1",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterWebsite",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://air.plumelabs.com/en/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "AIRPollution\\Settings\\SettingsFR.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterWebsite"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterWebsite"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterLocation",
+            "MeterSize",
+            "MeterWebsite",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterText1",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterBg",
+            "MeterBg2",
+            "MeterLocation",
+            "MeterSize",
+            "MeterTitle",
+            "MeterInstruction",
+            "MeterWebsite",
+            "MeterAddress",
+            "MeterSizeValue",
+            "MeterText1",
+            "MeterInstruction1",
+            "SkinTxt",
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterLocation",
+            "MeterSize"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3",
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterCloseButton",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Skin1",
+            "Skin2",
+            "Skin3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeterInput",
+            "MeterInput2"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterWebsite",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://air.plumelabs.com/fr/\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

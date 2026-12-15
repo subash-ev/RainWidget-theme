@@ -1,0 +1,792 @@
+{
+  "name": "The Minute Clock",
+  "version": "1.1.11",
+  "author": "unistructure",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "TheMinuteClock\\TheMinuteClock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mMinOfDay",
+            "mMinOfWeek",
+            "mMinOfMonth",
+            "mMinOfYear",
+            "mMEM",
+            "mHDD",
+            "mDL",
+            "mUL"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mHDDUsed",
+            "mHDDTotal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "mNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "mNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mMEMUsed",
+            "mMEMTotal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime",
+            "mSec",
+            "mMin",
+            "mHours",
+            "mDayOfWeek",
+            "mDayOfMonth",
+            "mDayOfYear"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "HourHand",
+            "MinText",
+            "SecText",
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mSec",
+            "mMin",
+            "mHours",
+            "mDayOfWeek",
+            "mDayOfMonth",
+            "mDayOfYear"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mMinOfDay",
+            "mMinOfWeek",
+            "mMinOfMonth",
+            "mMinOfYear",
+            "mMEM",
+            "mHDD",
+            "mDL",
+            "mUL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ClockBackground",
+            "HourHand",
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mHDDUsed"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourHand",
+            "MinText",
+            "SecText",
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "HourHand",
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mMEMTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "degraded",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mHDDTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mMEMUsed",
+            "mMEMTotal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "HourHand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueRemainder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SecArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ClockBackground",
+            "HourHand",
+            "SecArc",
+            "SecTick",
+            "MinOfWeekTick",
+            "MinOfMonthTick",
+            "MinOfYearTick",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MinText",
+            "SecText",
+            "CPUCircle",
+            "CPUArc",
+            "MEMCircle",
+            "MEMArc",
+            "HDDCircle",
+            "HDDArc",
+            "DLCircle",
+            "DLArc",
+            "ULCircle",
+            "ULArc",
+            "CPUText",
+            "MEMText",
+            "HDDText",
+            "DLText",
+            "ULText"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

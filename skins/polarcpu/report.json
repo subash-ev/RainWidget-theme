@@ -1,0 +1,3653 @@
+{
+  "name": "PolarCPU",
+  "version": "1.0.0",
+  "author": "killall-q",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "PolarCPU\\PolarProp.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mAngle",
+            "mArc",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mCircle"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "SettingsHide",
+            "SettingsBoundBoxRect"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mAngle",
+            "mArc",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mCircle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcLengthRing",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SettingsHide",
+            "SettingsBoundBoxRect",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mCircle",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Arc1Shadow",
+            "Arc2Shadow",
+            "Arc1",
+            "Arc2",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Rainmeter",
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SnapEdges",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "PolarCPU\\PolarPulse.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mAlpha10",
+            "mAlpha9",
+            "mAlpha8",
+            "mAlpha7",
+            "mAlpha6",
+            "mAlpha5",
+            "mAlpha4",
+            "mAlpha3",
+            "mAlpha2",
+            "mAlpha1",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ShadowOffset",
+            "SettingsHide",
+            "SettingsBoundBoxRect"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "ShadowOffset",
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mAlpha10",
+            "mAlpha9",
+            "mAlpha8",
+            "mAlpha7",
+            "mAlpha6",
+            "mAlpha5",
+            "mAlpha4",
+            "mAlpha3",
+            "mAlpha2",
+            "mAlpha1",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShadowOffset",
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcLengthRing",
+            "SettingsArcOffsetRing",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SettingsHide",
+            "SettingsBoundBoxRect",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ShadowOffset",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShadowOffset",
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShadowOffset",
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ShadowOffset",
+            "Arc1",
+            "Arc2",
+            "Arc3",
+            "Arc4",
+            "Arc5",
+            "Arc6",
+            "Arc7",
+            "Arc8",
+            "Arc9",
+            "Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Rainmeter",
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SnapEdges",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsHandle",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "PolarCPU\\PolarPyro.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCPU1Delay10",
+            "mCPU1Alpha10",
+            "mCPU1Delay9",
+            "mCPU1Alpha9",
+            "mCPU1Delay8",
+            "mCPU1Alpha8",
+            "mCPU1Delay7",
+            "mCPU1Alpha7",
+            "mCPU1Delay6",
+            "mCPU1Alpha6",
+            "mCPU1Delay5",
+            "mCPU1Alpha5",
+            "mCPU1Delay4",
+            "mCPU1Alpha4",
+            "mCPU1Shadow4",
+            "mCPU1Delay3",
+            "mCPU1Alpha3",
+            "mCPU1Shadow3",
+            "mCPU1Delay2",
+            "mCPU1Alpha2",
+            "mCPU1Shadow2",
+            "mCPU1Delay1",
+            "mCPU1Alpha1",
+            "mCPU1Shadow1",
+            "mCPU2Delay10",
+            "mCPU2Alpha10",
+            "mCPU2Delay9",
+            "mCPU2Alpha9",
+            "mCPU2Delay8",
+            "mCPU2Alpha8",
+            "mCPU2Delay7",
+            "mCPU2Alpha7",
+            "mCPU2Delay6",
+            "mCPU2Alpha6",
+            "mCPU2Delay5",
+            "mCPU2Alpha5",
+            "mCPU2Delay4",
+            "mCPU2Alpha4",
+            "mCPU2Shadow4",
+            "mCPU2Delay3",
+            "mCPU2Alpha3",
+            "mCPU2Shadow3",
+            "mCPU2Delay2",
+            "mCPU2Alpha2",
+            "mCPU2Shadow2",
+            "mCPU2Delay1",
+            "mCPU2Alpha1",
+            "mCPU2Shadow1",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "SettingsHide",
+            "SettingsBoundBoxRect"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mCPU1Shadow4",
+            "mCPU1Shadow3",
+            "mCPU1Shadow2",
+            "mCPU1Shadow1",
+            "mCPU2Shadow4",
+            "mCPU2Shadow3",
+            "mCPU2Shadow2",
+            "mCPU2Shadow1",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mCPU1Delay10",
+            "mCPU1Alpha10",
+            "mCPU1Delay9",
+            "mCPU1Alpha9",
+            "mCPU1Delay8",
+            "mCPU1Alpha8",
+            "mCPU1Delay7",
+            "mCPU1Alpha7",
+            "mCPU1Delay6",
+            "mCPU1Alpha6",
+            "mCPU1Delay5",
+            "mCPU1Alpha5",
+            "mCPU1Delay4",
+            "mCPU1Alpha4",
+            "mCPU1Shadow4",
+            "mCPU1Delay3",
+            "mCPU1Alpha3",
+            "mCPU1Shadow3",
+            "mCPU1Delay2",
+            "mCPU1Alpha2",
+            "mCPU1Shadow2",
+            "mCPU1Delay1",
+            "mCPU1Alpha1",
+            "mCPU1Shadow1",
+            "mCPU2Delay10",
+            "mCPU2Alpha10",
+            "mCPU2Delay9",
+            "mCPU2Alpha9",
+            "mCPU2Delay8",
+            "mCPU2Alpha8",
+            "mCPU2Delay7",
+            "mCPU2Alpha7",
+            "mCPU2Delay6",
+            "mCPU2Alpha6",
+            "mCPU2Delay5",
+            "mCPU2Alpha5",
+            "mCPU2Delay4",
+            "mCPU2Alpha4",
+            "mCPU2Shadow4",
+            "mCPU2Delay3",
+            "mCPU2Alpha3",
+            "mCPU2Shadow3",
+            "mCPU2Delay2",
+            "mCPU2Alpha2",
+            "mCPU2Shadow2",
+            "mCPU2Delay1",
+            "mCPU2Alpha1",
+            "mCPU2Shadow1",
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsHandle",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU1",
+            "mCPU2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsArcStartRing",
+            "SettingsArcLengthRing",
+            "SettingsArcOffsetRing",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SettingsHide",
+            "SettingsBoundBoxRect",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsStartAngleSpoke",
+            "SettingsBoundBoxSpoke"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mX",
+            "mY",
+            "mW",
+            "mH",
+            "mQuadrant",
+            "mXPos",
+            "mYPos",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CPU1Arc1Shadow",
+            "CPU1Arc2Shadow",
+            "CPU1Arc3Shadow",
+            "CPU1Arc4Shadow",
+            "CPU2Arc1Shadow",
+            "CPU2Arc2Shadow",
+            "CPU2Arc3Shadow",
+            "CPU2Arc4Shadow",
+            "CPU1Arc1",
+            "CPU1Arc2",
+            "CPU1Arc3",
+            "CPU1Arc4",
+            "CPU1Arc5",
+            "CPU1Arc6",
+            "CPU1Arc7",
+            "CPU1Arc8",
+            "CPU1Arc9",
+            "CPU1Arc10",
+            "CPU2Arc1",
+            "CPU2Arc2",
+            "CPU2Arc3",
+            "CPU2Arc4",
+            "CPU2Arc5",
+            "CPU2Arc6",
+            "CPU2Arc7",
+            "CPU2Arc8",
+            "CPU2Arc9",
+            "CPU2Arc10",
+            "SettingsHandle",
+            "SettingsHide",
+            "SettingsStartAngleSpoke",
+            "SettingsArcStartRing",
+            "SettingsArcStartSpoke",
+            "SettingsArcLengthRing",
+            "SettingsArcLengthSpoke",
+            "SettingsArcOffsetRing",
+            "SettingsArcOffsetSpoke",
+            "SettingsBoundBoxRect",
+            "SettingsBoundBoxSpoke",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadowBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SettingsHandle",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsHandle",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Rainmeter",
+            "mX",
+            "mY",
+            "mW",
+            "mH"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsStartAngleLabel",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SnapEdges",
+          "item": "BANG-9",
+          "support": "supported",
+          "why": "Window bangs: !Move, !ZPos, !SetTransparency, !Draggable, !ClickThrough, !KeepOnScreen, !SnapEdges",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsHandle",
+            "SettingsStartAngleLabel",
+            "SettingsArcStartLabel",
+            "SettingsArcLengthLabel",
+            "SettingsArcOffsetLabel",
+            "SettingsBoundBoxLabel",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "SettingsHide",
+            "SettingsShadow"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

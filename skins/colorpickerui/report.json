@@ -1,0 +1,1329 @@
+{
+  "name": "ColorPickerUI",
+  "version": "2.1.1",
+  "author": "deathcrafter",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "ColorPickerUIExample\\ColorPickerUI\\ColorPickerUI.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "Calc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "Mouse",
+            "Animation",
+            "ColorInput"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Color"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "ContainerInit",
+            "Logo",
+            "Container",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "AlphaBackground",
+            "Alpha",
+            "AlphaSlider",
+            "ColorPreview",
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Container",
+          "item": "METER-7",
+          "support": "supported",
+          "why": "Container (masking by another meter)",
+          "sections": [
+            "Logo",
+            "LogoText",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "AlphaBackground",
+            "Alpha",
+            "AlphaSlider",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorPreview",
+            "ColorTextBox",
+            "ColorText",
+            "Picker",
+            "PickerIcon",
+            "Done",
+            "DoneIcon",
+            "Dismiss",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultAnchorX",
+          "item": "SKIN-8",
+          "support": "supported",
+          "why": "WindowX/WindowY in global coordinates, % and @N forms, AnchorX/AnchorY",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultAnchorY",
+          "item": "SKIN-8",
+          "support": "supported",
+          "why": "WindowX/WindowY in global coordinates, % and @N forms, AnchorX/AnchorY",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultFadeDuration",
+          "item": "SKIN-15",
+          "support": "supported",
+          "why": "FadeDuration and fades",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultSavePosition",
+          "item": "SKIN-17",
+          "support": "supported",
+          "why": "SavePosition, LoadOrder and Active persisted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultWindowX",
+          "item": "SKIN-8",
+          "support": "supported",
+          "why": "WindowX/WindowY in global coordinates, % and @N forms, AnchorX/AnchorY",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultWindowY",
+          "item": "SKIN-8",
+          "support": "supported",
+          "why": "WindowX/WindowY in global coordinates, % and @N forms, AnchorX/AnchorY",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "Animation",
+            "Calc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "ContainerInit",
+            "Logo",
+            "Container",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "Alpha",
+            "AlphaSlider",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorPreview",
+            "ColorText",
+            "Done"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "Calc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "Calc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "ContainerInit",
+            "Logo",
+            "Container",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "Alpha",
+            "AlphaSlider",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorPreview",
+            "ColorText",
+            "Done"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "LogoText",
+            "ToolInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "LogoText",
+            "ToolInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "HueSlider",
+            "SaturationSlider",
+            "ValueSlider",
+            "AlphaSlider"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Saturation",
+            "Value",
+            "Alpha",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "Mouse",
+            "Animation",
+            "ColorInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Color"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "ContainerInit",
+            "Logo",
+            "Container",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "AlphaBackground",
+            "Alpha",
+            "AlphaSlider",
+            "ColorPreview",
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "LogoText",
+            "StringStyle",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LogoText",
+            "ToolInfo",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorText",
+            "PickerIcon",
+            "DoneIcon",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "ToolInfo"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "ContainerInit",
+            "Logo",
+            "LogoText",
+            "Container",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "AlphaBackground",
+            "Alpha",
+            "AlphaSlider",
+            "ToolInfo",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorPreview",
+            "ColorTextBox",
+            "ColorText",
+            "Picker",
+            "PickerIcon",
+            "Done",
+            "DoneIcon",
+            "Dismiss",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Logo",
+            "LogoText",
+            "Hue",
+            "HueSlider",
+            "Saturation",
+            "SaturationSlider",
+            "Value",
+            "ValueSlider",
+            "AlphaBackground",
+            "Alpha",
+            "AlphaSlider",
+            "ToolInfo",
+            "HueText",
+            "SaturationText",
+            "ValueText",
+            "AlphaText",
+            "ColorPreview",
+            "ColorTextBox",
+            "ColorText",
+            "Picker",
+            "PickerIcon",
+            "Done",
+            "DoneIcon",
+            "Dismiss",
+            "DismissIcon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Rainmeter",
+            "Mouse",
+            "HueSlider",
+            "SaturationSlider",
+            "ValueSlider",
+            "AlphaSlider",
+            "ColorTextBox",
+            "ColorInput",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha",
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "ColorTextBox",
+            "Picker",
+            "Done",
+            "Dismiss"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Hue",
+            "Saturation",
+            "Value",
+            "Alpha"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "Animation"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "ColorInput"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Mouse",
+          "item": null,
+          "support": "unsupported",
+          "why": "not possible on Linux; Wayland does not let a program follow the pointer outside its own windows.",
+          "sections": [
+            "Mouse"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "ColorPickerUIExample\\ColorPickerUI\\DesktopPicker\\DesktopPicker.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "Color"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Picker",
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "TextBackground",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "TextBackground",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Picker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Picker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "Color"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "Lua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Picker",
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TextBackground",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "TextBackground",
+            "Text"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Picker"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "TextBackground"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "CursorColor",
+          "item": null,
+          "support": "unsupported",
+          "why": "not possible on Linux; Wayland does not let a program follow the pointer or read the screen under it.",
+          "sections": [
+            "Color"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "ColorPickerUIExample\\ColorPickerUIExample.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Registry",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "WindowTheme"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "ColorPicker"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegHKey",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "WindowTheme"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegKey",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "WindowTheme"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegValue",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "WindowTheme"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "ColorPicker"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "WindowTheme"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterImage",
+            "MeterImage2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Log",
+          "item": "BANG-8",
+          "support": "supported",
+          "why": "!Log",
+          "sections": [
+            "ColorPicker"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

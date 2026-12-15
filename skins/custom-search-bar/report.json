@@ -1,0 +1,5998 @@
+{
+  "name": "Custom Search Bar",
+  "version": "1.0.0",
+  "author": "n00byS",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Custom Search Bar\\CSBW.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Settings\\Config.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Shape1",
+            "SHAPE2",
+            "SHAPE3",
+            "SHAPE4",
+            "SHAPE5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "HIDEmicicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL",
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Shape1",
+            "SHAPE2",
+            "SHAPE3",
+            "SHAPE4",
+            "SHAPE5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Title",
+            "Shape1",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "SHAPE2",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "SHAPE3",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "SHAPE4",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "SHAPE5",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL",
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Title",
+            "Shape1",
+            "Title1",
+            "SearchEngine1",
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "SHAPE2",
+            "Title2",
+            "SearchEngine2",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "SHAPE3",
+            "Title3",
+            "Searchitem3",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "SHAPE4",
+            "Title4",
+            "Searchitem4",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "SHAPE5",
+            "Title5",
+            "Searchitem5",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "ShowmicTiteL",
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Showmicicon",
+            "HIDEmicicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "Showmicicon",
+            "HIDEmicicon",
+            "SAVEicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Showmicicon",
+            "HIDEmicicon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "SearchitemBing1",
+            "SearchitemDuckduckGo1",
+            "SearchitemDeviantart1",
+            "SearchitemYoutube1",
+            "SearchitemFacebook1",
+            "Searchitemimdb1",
+            "Searchitemtwitter1",
+            "SearchitemReddit1",
+            "SearchitemBing2",
+            "SearchitemDuckduckGo2",
+            "SearchitemDeviantart2",
+            "SearchitemYoutube2",
+            "SearchitemFacebook2",
+            "Searchitemimdb2",
+            "Searchitemtwitter2",
+            "SearchitemReddit2",
+            "SearchitemBing3",
+            "SearchitemDuckduckGo3",
+            "SearchitemDeviantart3",
+            "SearchitemYoutube3",
+            "SearchitemFacebook3",
+            "Searchitemimdb3",
+            "Searchitemtwitter3",
+            "SearchitemReddit3",
+            "SearchitemBing4",
+            "SearchitemDuckduckGo4",
+            "SearchitemDeviantart4",
+            "SearchitemYoutube4",
+            "SearchitemFacebook4",
+            "Searchitemimdb4",
+            "Searchitemtwitter4",
+            "SearchitemReddit4",
+            "SearchitemBing5",
+            "SearchitemDuckduckGo5",
+            "SearchitemDeviantart5",
+            "SearchitemYoutube5",
+            "SearchitemFacebook5",
+            "Searchitemimdb5",
+            "Searchitemtwitter5",
+            "SearchitemReddit5",
+            "Showmicicon",
+            "HIDEmicicon"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Default.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Flight 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Light Void 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Light Void 2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Material Things 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Material Things 2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Pip-Tec 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Pip-Tec 2.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\Rad Pack 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Custom Search Bar\\ini\\Themes\\The Grid 1.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Micicon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Lefticon",
+            "Micicon",
+            "LefticonSearchEngine1",
+            "LefticonSearchEngine2",
+            "LefticonSearchEngine3",
+            "LefticonSearchEngine4",
+            "LefticonSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BGMORE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Lefticon",
+            "Micicon",
+            "BackgroundSearchEngine1",
+            "LefticonSearchEngine1",
+            "BackgroundSearchEngine2",
+            "LefticonSearchEngine2",
+            "BackgroundSearchEngine3",
+            "LefticonSearchEngine3",
+            "BackgroundSearchEngine4",
+            "LefticonSearchEngine4",
+            "BackgroundSearchEngine5",
+            "LefticonSearchEngine5",
+            "BGMORE",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Background",
+            "BackgroundSearchEngine1",
+            "BackgroundSearchEngine2",
+            "BackgroundSearchEngine3",
+            "BackgroundSearchEngine4",
+            "BackgroundSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter",
+            "SearchEngine1",
+            "SearchEngine2",
+            "SearchEngine3",
+            "SearchEngine4",
+            "SearchEngine5"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "InputText",
+            "InputSearchEngine1",
+            "InputSearchEngine2",
+            "InputSearchEngine3",
+            "InputSearchEngine4",
+            "InputSearchEngine5"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine1",
+          "option": "Command1",
+          "what": "\"http://imdb.com/find?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine2",
+          "option": "Command1",
+          "what": "\"http://twitter.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine3",
+          "option": "Command1",
+          "what": "\"https://www.reddit.com/search?q=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine4",
+          "option": "Command1",
+          "what": "\"http://youtube.com/results?search_query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputSearchEngine5",
+          "option": "Command1",
+          "what": "\"http://facebook.com/search/?query=$UserInput$\""
+        },
+        {
+          "kind": "launch",
+          "section": "InputText",
+          "option": "Command1",
+          "what": "\"http://www.google.com/search?q=$UserInput$\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

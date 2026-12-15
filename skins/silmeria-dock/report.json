@@ -1,0 +1,2223 @@
+{
+  "name": "Silmeria Dock",
+  "version": "3.0.0",
+  "author": "MixSilmeria",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Silmeria Dock\\BottomDock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchMode",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterActionZone"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureOrientation",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureFade"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterIcon1",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Steam\\Steam.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon10",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Roaming\\Spotify\\Spotify.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon2",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Origin\\Origin.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon3",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Dropbox\\Client\\Dropbox.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon4",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Adobe\\Adobe Photoshop CS6 (64 Bit)\\Photoshop.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Inkscape\\inkscape.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon6",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Audacity\\audacity.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon7",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon8",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\CCleaner\\CCleaner64.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon9",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Local\\WhatsApp\\Update.exe\" --processStart WhatsApp.exe"
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/Silmeria Dock/@Resources/Settings.ini\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/Silmeria Dock/@Resources/Icons.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Silmeria Dock\\LeftDock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchMode",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterActionZone"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureOrientation",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureFade"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterIcon1",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Steam\\Steam.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon10",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Roaming\\Spotify\\Spotify.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon2",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Origin\\Origin.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon3",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Dropbox\\Client\\Dropbox.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon4",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Adobe\\Adobe Photoshop CS6 (64 Bit)\\Photoshop.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Inkscape\\inkscape.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon6",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Audacity\\audacity.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon7",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon8",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\CCleaner\\CCleaner64.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon9",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Local\\WhatsApp\\Update.exe\" --processStart WhatsApp.exe"
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/Silmeria Dock/@Resources/Settings.ini\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/Silmeria Dock/@Resources/Icons.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Silmeria Dock\\RightDock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchMode",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterActionZone"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureOrientation",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureFade"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterIcon1",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Steam\\Steam.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon10",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Roaming\\Spotify\\Spotify.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon2",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Origin\\Origin.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon3",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Dropbox\\Client\\Dropbox.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon4",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Adobe\\Adobe Photoshop CS6 (64 Bit)\\Photoshop.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Inkscape\\inkscape.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon6",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Audacity\\audacity.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon7",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon8",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\CCleaner\\CCleaner64.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon9",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Local\\WhatsApp\\Update.exe\" --processStart WhatsApp.exe"
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/Silmeria Dock/@Resources/Settings.ini\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/Silmeria Dock/@Resources/Icons.ini\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Silmeria Dock\\TopDock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchMode",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterActionZone",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureFade"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterActionZone",
+            "MeterBackground",
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterActionZone"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureOrientation",
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOptionGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureOrientation"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterIcon1",
+            "MeterIcon2",
+            "MeterIcon3",
+            "MeterIcon4",
+            "MeterIcon5",
+            "MeterIcon6",
+            "MeterIcon7",
+            "MeterIcon8",
+            "MeterIcon9",
+            "MeterIcon10"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureFade"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterIcon1",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Steam\\Steam.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon10",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Roaming\\Spotify\\Spotify.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon2",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Origin\\Origin.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon3",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Dropbox\\Client\\Dropbox.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon4",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Adobe\\Adobe Photoshop CS6 (64 Bit)\\Photoshop.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Inkscape\\inkscape.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon6",
+          "option": "LeftMouseUpAction",
+          "what": "\"D:\\Audacity\\audacity.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon7",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon8",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\CCleaner\\CCleaner64.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterIcon9",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\Mix\\AppData\\Local\\WhatsApp\\Update.exe\" --processStart WhatsApp.exe"
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/Silmeria Dock/@Resources/Settings.ini\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction2",
+          "what": "\"Skins/Silmeria Dock/@Resources/Icons.ini\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

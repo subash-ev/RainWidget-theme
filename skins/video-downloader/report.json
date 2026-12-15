@@ -1,0 +1,1018 @@
+{
+  "name": "Video Downloader",
+  "version": "1.0.0",
+  "author": "Corvust",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Youtube-dl\\youtube-dl.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "URLInput",
+            "FormatInput",
+            "ActionTimer_Icon_Initiate",
+            "ActionTimer_Icon_OpenURL",
+            "ActionTimer_Icon_OpenFolder",
+            "Download_RunCommand",
+            "FailSafeVer_CheckCurrent",
+            "Update_RunCommand"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "FailSafeVer_WebParser",
+            "FailSafeVer_CheckAvaliable"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLBox",
+            "Divider_URL",
+            "FormatBox",
+            "Divider_Format",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SkinTitle",
+            "Start_Modules",
+            "Start_URL",
+            "URLDescription",
+            "URLDisplay",
+            "End_URL",
+            "Start_Format",
+            "FormatDescription",
+            "FormatDisplay",
+            "End_Format",
+            "Start_Icon",
+            "Icon_Dummy",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "SkinTitle",
+            "URLDescription",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatDisplay",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "URLDisplay",
+            "FormatDisplay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Container",
+          "item": "METER-7",
+          "support": "supported",
+          "why": "Container (masking by another meter)",
+          "sections": [
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DefaultUpdateDivider",
+          "item": "SKIN-2",
+          "support": "supported",
+          "why": "DefaultUpdateDivider and UpdateDivider",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "DefaultURLSubstitute",
+            "ActionTimer_Icon_Initiate",
+            "ActionTimer_Icon_OpenURL",
+            "ActionTimer_Icon_OpenFolder",
+            "Download_RunCommand",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "URLDescription",
+            "URLDisplay",
+            "Divider_URL",
+            "End_URL",
+            "FormatDescription",
+            "FormatDisplay",
+            "Divider_Format",
+            "End_Format",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FinishAction",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "FailSafeVer_WebParser"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "DefaultURLSubstitute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "URLDisplay",
+            "FormatDisplay",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLDescription",
+            "URLBox",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatBox",
+            "FormatDisplay",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "DefaultURLSubstitute",
+            "FailSafePath"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "URLDisplay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "SkinTitle",
+            "URLDescription",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatDisplay",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLDisplay",
+            "FormatDisplay",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "SkinTitle",
+            "URLDescription",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatDisplay",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HelpButton",
+            "SettingButton",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HelpButton",
+            "SettingButton",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnRefreshAction",
+          "item": "SKIN-5",
+          "support": "supported",
+          "why": "OnRefreshAction, OnUpdateAction, OnCloseAction",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "URLInput",
+            "FormatInput",
+            "ActionTimer_Icon_Initiate",
+            "ActionTimer_Icon_OpenURL",
+            "ActionTimer_Icon_OpenFolder",
+            "Download_RunCommand",
+            "FailSafeVer_CheckCurrent",
+            "Update_RunCommand"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "FailSafeVer_WebParser"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "FailSafeVer_CheckCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background",
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLBox",
+            "Divider_URL",
+            "FormatBox",
+            "Divider_Format",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "URLDisplay",
+            "FormatDisplay",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "SkinTitle",
+            "URLDescription",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatDisplay",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "FailSafeVer_CheckAvaliable"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "FailSafeVer_CheckCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SkinTitle",
+            "URLDescription",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatDisplay",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "FailSafeVer_WebParser",
+            "FailSafeVer_CheckAvaliable"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLBox",
+            "URLDisplay",
+            "FormatBox",
+            "FormatDisplay",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "SkinTitle",
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "URLDescription",
+            "URLBox",
+            "URLDisplay",
+            "FormatDescription",
+            "FormatBox",
+            "FormatDisplay",
+            "Icon_Dummy",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "SkinTitle",
+            "CloseButton",
+            "HelpButton",
+            "SettingButton",
+            "Start_Modules",
+            "Start_URL",
+            "URLDescription",
+            "URLBox",
+            "URLDisplay",
+            "Divider_URL",
+            "End_URL",
+            "Start_Format",
+            "FormatDescription",
+            "FormatBox",
+            "FormatDisplay",
+            "Divider_Format",
+            "End_Format",
+            "Start_Icon",
+            "Icon_Dummy",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "ActualIcon_Initiate",
+            "ActualIcon_OpenURL",
+            "ActualIcon_OpenFolder",
+            "Description_Initiate",
+            "Description_OpenURL",
+            "Description_OpenFolder",
+            "Container_Initiate",
+            "Container_OpenURL",
+            "Container_OpenFolder",
+            "FailSafeMesage1",
+            "FailSafeMesage2",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Rainmeter",
+            "URLDisplay",
+            "FormatDisplay",
+            "Icon_Initiate",
+            "Icon_OpenURL",
+            "Icon_OpenFolder",
+            "FailSafeMesage3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "CloseButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "AnimationRepetition"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "FailSafeVer_CheckCurrent"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "HelpButton",
+            "SettingButton",
+            "URLInput",
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_CheckCurrent",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "AnimationRepetition",
+            "FormatInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "HelpButton",
+            "SettingButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "URLInput",
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_WebParser",
+            "FailSafeVer_CheckCurrent",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "Icon_Initiate",
+            "FailSafeVer_WebParser",
+            "FailSafeVer_CheckCurrent"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "URLInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "HelpButton",
+            "SettingButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "URLInput",
+            "DefaultURLSubstitute",
+            "FailSafePath",
+            "FailSafeVer_CheckCurrent",
+            "FailSafeVer_Evaluate"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "AnimationRepetition",
+            "FormatInput",
+            "Icon_Initiate"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "ActionTimer_Icon_Initiate",
+            "ActionTimer_Icon_OpenURL",
+            "ActionTimer_Icon_OpenFolder"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "URLInput",
+            "FormatInput"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "Download_RunCommand",
+            "FailSafeVer_CheckCurrent",
+            "Update_RunCommand"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "Download_RunCommand",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) Skins/Youtube-dl/@Resources/\\youtube-dl.exe Input your URL here, or select a default url ''default #platform#''. -f mp4+m4a"
+        },
+        {
+          "kind": "command",
+          "section": "FailSafeVer_CheckCurrent",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) Skins/Youtube-dl/@Resources/\\youtube-dl.exe --version"
+        },
+        {
+          "kind": "command",
+          "section": "Update_RunCommand",
+          "option": "Parameter",
+          "what": "the command shell (%COMSPEC%) Skins/Youtube-dl/@Resources/\\youtube-dl.exe -U"
+        },
+        {
+          "kind": "launch",
+          "section": "HelpButton",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://ytdl-org.github.io/youtube-dl/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Icon_OpenURL",
+          "option": "LeftMouseUpAction",
+          "what": "\"Input your URL here, or select a default url ''default #platform#''.\""
+        },
+        {
+          "kind": "launch",
+          "section": "SettingButton",
+          "option": "LeftMouseUpAction",
+          "what": "Skins/Youtube-dl/@Resources/Variables.inc"
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

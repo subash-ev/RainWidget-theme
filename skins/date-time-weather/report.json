@@ -1,0 +1,2017 @@
+{
+  "name": "Date Time Weather",
+  "version": "2.0.1",
+  "author": "adni18",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "DATE-TIME-WEATHER\\DTW (Dark Backgrounds) by adni18 - Copy.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "MeterCurrentIcon",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "CheckNATemp",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureTemp",
+            "MeasureLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp",
+            "MeasureWindDirCurrent",
+            "MeasurePressure2Current",
+            "MeasureUVTextCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterLocation",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "Background",
+            "Background2",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "Background",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "RefreshButton",
+            "SettingsIcon",
+            "meterCode",
+            "meterCode2",
+            "Celsius",
+            "Fahrenheit",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterCurrentIcon",
+            "Background",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureConditionsCurrent",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "RefreshButton",
+            "SettingsIcon",
+            "meterCode",
+            "meterCode2",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "MeterCurrentIcon",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "LocationCode",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "Image",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "Image",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureCurrent",
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "meterCode",
+            "meterCode2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "RefreshButton",
+            "meterInput",
+            "meterInput2",
+            "Celsius",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureCurrent",
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "SettingsIcon",
+            "meterInput",
+            "meterInput2",
+            "Celsius",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "LocationCode",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://weather.codes/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "DATE-TIME-WEATHER\\DTW (Light Backgrounds) by adni18.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "MeterCurrentIcon",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "CheckNATemp",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureTemp",
+            "MeasureLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp",
+            "MeasureWindDirCurrent",
+            "MeasurePressure2Current",
+            "MeasureUVTextCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTime",
+            "MeterDate",
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate",
+            "MeasureTimeampm",
+            "MeasureTimeS",
+            "MeasureMonth",
+            "MeasureDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterLocation",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "Background",
+            "Background2",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "Background",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureCurrent",
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterBackground",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "RefreshButton",
+            "SettingsIcon",
+            "meterCode",
+            "meterCode2",
+            "Celsius",
+            "Fahrenheit",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterTime",
+            "MeterDate",
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow",
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterCurrentIcon",
+            "Background",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Background2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTime",
+            "MeterDate",
+            "MeterLocation",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureMonth",
+            "MeasureDay",
+            "MeasureConditionsCurrent",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "RefreshButton",
+            "SettingsIcon",
+            "meterCode",
+            "meterCode2",
+            "LocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image",
+            "MeterBackground",
+            "MeterCurrentIcon",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "LocationCode",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "Image",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterTime",
+            "MeterTimeAMPM",
+            "MeterTimes",
+            "MeterDate",
+            "MeterMonth",
+            "MeterDay",
+            "Image",
+            "MeterLocation",
+            "MeterStationCurrent",
+            "MeterUpdateCurrent",
+            "MeterCurrentIcon",
+            "MeterTempCurrent",
+            "MeterTempHiLow",
+            "RefreshButton",
+            "SettingsIcon",
+            "Background",
+            "Background2",
+            "BackgroundSettings",
+            "weatherCode",
+            "meterCode",
+            "weatherLang",
+            "meterCode2",
+            "LocationFind",
+            "LocationCode",
+            "Celsius",
+            "Fahrenheit",
+            "Close",
+            "MeterBgLoading"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureCurrent",
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "meterCode",
+            "meterCode2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "RefreshButton",
+            "meterInput",
+            "meterInput2",
+            "Celsius",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureUpdateToggle",
+            "CheckNATemp"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureCurrent",
+            "SettingsIcon",
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "SettingsIcon",
+            "meterInput",
+            "meterInput2",
+            "Celsius",
+            "Fahrenheit"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "meterInput",
+            "meterInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureCurrent",
+            "Today",
+            "MeasureForcastToday+1",
+            "MeasureForcastToday+2",
+            "MeasureForcastToday+3",
+            "MeasureForcastToday+4",
+            "MoonPhase",
+            "MeasureForcastToday+5",
+            "MeasureForcastToday+6",
+            "MeasureIconCurrent",
+            "MeasureWeatherTextCurrent",
+            "MeasureTempCurrent",
+            "MeasureTempUnitCurrent",
+            "MeasureLocationCurrent",
+            "MeasureConditionsCurrent",
+            "MeasureUnitsCurrent",
+            "MeasureUnits2Current",
+            "MeasureWeatherDesc1",
+            "MeasureWeatherDay1",
+            "MeasureWeatherTemp1",
+            "MeasureWeatherIcon1",
+            "MeasureWeatherNightDesc",
+            "MeasureWeatherNightTemp",
+            "MeasureWeatherNightIcon",
+            "MeasureHumidityCurrent",
+            "MeasureWindCurrent",
+            "MeasureWindDirCurrent",
+            "MeasureWindDegCurrent",
+            "MeasureWindGustCurrent",
+            "MeasureFeelsLikeCurrent",
+            "MeasurePressureCurrent",
+            "MeasurePressure2Current",
+            "MeasurePressure3Current",
+            "MeasurePrecipCurrent",
+            "MeasureVisibilityCurrent",
+            "MeasureUVIndexCurrent",
+            "MeasureUVTextCurrent",
+            "MeasureStationCurrent",
+            "MeasureUpdateCurrent",
+            "MeasureTemp",
+            "MeasureLow"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "LocationCode",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://weather.codes/\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

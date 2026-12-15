@@ -1,0 +1,1051 @@
+{
+  "name": "Molecular",
+  "version": "1.0.0",
+  "author": "SolarPhoton",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Molecular\\Molecular.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "msAmount"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mStateButton",
+            "mArtist",
+            "mProgress",
+            "mWeatherRSS",
+            "mWeatherTemp",
+            "mWeatherDesc",
+            "mIcon"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureWeekName",
+            "MeasureAMPM",
+            "MeasureHour",
+            "MeasureMinutes"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Segment 1",
+            "Segment 2",
+            "System Icon",
+            "Segment 3",
+            "MeterIcon",
+            "PlayPause Button",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "AMPM",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Segment 1",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Segment 2",
+            "Circle 7",
+            "Circle 8",
+            "Segment 3",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "AMPM",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "PlayPause Button",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "PlayPause Button"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "AMPM",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "AMPM",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "AMPM",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureWeekName",
+            "MeasureAMPM",
+            "MeasureHour",
+            "MeasureMinutes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "msAmount"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "MeterTemp",
+            "MeterDesc",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Segment 1",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Segment 2",
+            "Circle 7",
+            "Circle 8",
+            "Segment 3",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Previous",
+            "Next",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mWeatherRSS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "mWeatherRSS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "System Icon",
+            "PlayPause Button",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "PlayPause Button",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LocalFont",
+          "item": "IMP-5",
+          "support": "supported",
+          "why": "Windows font substitution and @Resources/Fonts",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "msAmount"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "AMPM",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Weather Hover Overlay",
+            "Music Active Area"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Weather Hover Overlay",
+            "Music Active Area"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mPlayer",
+            "mStateButton",
+            "mArtist",
+            "mProgress",
+            "mWeatherRSS",
+            "mWeatherTemp",
+            "mWeatherDesc",
+            "mIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Segment 1",
+            "Segment 2",
+            "Segment 3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Circle 7",
+            "Circle 8",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Weather Hover Overlay",
+            "Music Active Area",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "AMPM",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "degraded",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "AMPM",
+            "MeterText",
+            "MeterTemp",
+            "MeterDesc",
+            "Title",
+            "Artist"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mStateButton",
+            "mWeatherDesc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TransformationMatrix",
+          "item": "METER-6",
+          "support": "supported",
+          "why": "TransformationMatrix",
+          "sections": [
+            "Segment 1",
+            "Segment 2",
+            "Segment 3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Segment 1",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Segment 2",
+            "Circle 7",
+            "Circle 8",
+            "Segment 3",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "PlayPause Button",
+            "Previous",
+            "Next",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Segment 1",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Segment 2",
+            "Circle 7",
+            "Circle 8",
+            "System Icon",
+            "Segment 3",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "AMPM",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "PlayPause Button",
+            "Previous",
+            "Next",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Define bound",
+            "Song Title BG",
+            "Song Title BG 2",
+            "Artist BG",
+            "Artist BG 2",
+            "SideBoxBG",
+            "SideBox",
+            "Circle 1",
+            "Circle 2",
+            "Circle 3",
+            "Segment 1",
+            "Circle 4",
+            "Circle 5",
+            "Circle 6",
+            "Segment 2",
+            "Circle 7",
+            "Circle 8",
+            "System Icon",
+            "Segment 3",
+            "Circle 10",
+            "Circle 11",
+            "Circle 12",
+            "Circle 13",
+            "Circle 14",
+            "AMPM",
+            "Seconds Dot",
+            "Hours Dot",
+            "Minutes Dot",
+            "MeterTemp",
+            "MeterDesc",
+            "MeterIcon",
+            "Weather Hover Overlay",
+            "PlayPause Button",
+            "Previous",
+            "Next",
+            "Music Active Area",
+            "Title",
+            "Artist",
+            "Progress Circle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "mWeatherRSS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Weather Hover Overlay",
+            "Music Active Area"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "PlayPause Button",
+            "Previous",
+            "Next"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "mWeatherRSS"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Weather Hover Overlay",
+            "Music Active Area"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "mPlayer",
+            "mStateButton",
+            "mArtist",
+            "mProgress"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mWeatherRSS",
+            "mWeatherTemp",
+            "mWeatherDesc",
+            "mIcon"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

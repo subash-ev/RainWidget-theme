@@ -1,0 +1,3577 @@
+{
+  "name": "PolarPrecise",
+  "version": "1.0.0",
+  "author": "killall-q",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "PolarPrecise\\PolarPrecise.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mMinuteArc",
+            "mMinuteAngle",
+            "mTickArc",
+            "mTickAngle",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mTickArc",
+            "mTickAngle",
+            "mSecond",
+            "mSecondAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Hour",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mMinuteArc",
+            "mMinuteAngle",
+            "mTickArc",
+            "mTickAngle",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mHourArc",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Blank1Button",
+            "Blank2Button",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "DayButton",
+            "MonthButton",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "DateButton",
+            "MonthButton",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "Blank1Button",
+            "DayButton",
+            "Blank2Button",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "PolarPrecise\\PolarPrecisePips.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mPip1Angle",
+            "mPip1Arc",
+            "mPip2Angle",
+            "mPip2Arc",
+            "mPip3Angle",
+            "mPip3Arc",
+            "mPip4Angle",
+            "mPip4Arc",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mSecond",
+            "mSecondAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Hour",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mPip1Angle",
+            "mPip1Arc",
+            "mPip2Angle",
+            "mPip2Arc",
+            "mPip3Angle",
+            "mPip3Arc",
+            "mPip4Angle",
+            "mPip4Arc",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mHourArc",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Blank1Button",
+            "Blank2Button",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "DayButton",
+            "MonthButton",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "DateButton",
+            "MonthButton",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "Blank1Button",
+            "DayButton",
+            "Blank2Button",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "PolarPrecise\\PolarPreciseShadow.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mMinuteArc",
+            "mMinuteAngle",
+            "mTickArc",
+            "mTickAngle",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mTickArc",
+            "mTickAngle",
+            "mSecond",
+            "mSecondAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "HourShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mMinuteArc",
+            "mMinuteAngle",
+            "mTickArc",
+            "mTickAngle",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "TickShadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DayShadow",
+            "MonthShadow",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mHourArc",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "MinuteArc",
+            "Tick",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "MinuteArcShadow",
+            "TickShadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Blank1Button",
+            "Blank2Button",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "DayButton",
+            "MonthButton",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "DateButton",
+            "MonthButton",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "Blank1Button",
+            "DayButton",
+            "Blank2Button",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "PolarPrecise\\PolarPreciseShadowPips.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mPip1Angle",
+            "mPip1Arc",
+            "mPip2Angle",
+            "mPip2Arc",
+            "mPip3Angle",
+            "mPip3Arc",
+            "mPip4Angle",
+            "mPip4Arc",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mSecond",
+            "mSecondAngle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "HourShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mMinute",
+            "mSecond",
+            "mDate",
+            "mAMPM",
+            "mDay",
+            "mMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "mHourAngle",
+            "mHourArc",
+            "mMinuteTrunc",
+            "mPip1Angle",
+            "mPip1Arc",
+            "mPip2Angle",
+            "mPip2Arc",
+            "mPip3Angle",
+            "mPip3Arc",
+            "mPip4Angle",
+            "mPip4Arc",
+            "mSecondAngle",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseActionCursor",
+          "item": "MOUSE-8",
+          "support": "supported",
+          "why": "MouseActionCursor and cursor names",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "Date",
+            "Day",
+            "Month",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DayShadow",
+            "MonthShadow",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "DayShadow",
+            "MonthShadow",
+            "Day",
+            "Month"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mAMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mHourArc",
+            "mSecondArc"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "Hour",
+            "Minute",
+            "Pip1",
+            "Pip2",
+            "Pip3",
+            "Pip4",
+            "Second",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HourShadow",
+            "MinuteShadow",
+            "Pip1Shadow",
+            "Pip2Shadow",
+            "Pip3Shadow",
+            "Pip4Shadow",
+            "SecondShadow",
+            "DigitalMinuteShadow",
+            "DigitalHourShadow",
+            "AMPMShadow",
+            "DateShadow",
+            "DayShadow",
+            "MonthShadow",
+            "DigitalMinute",
+            "DigitalHour",
+            "AMPM",
+            "Date",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "Day",
+            "Month",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColor",
+            "SettingsColorAltBG",
+            "SettingsColorAlt",
+            "SettingsShadow2",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "Blank1Button",
+            "Blank2Button",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "DayButton",
+            "MonthButton",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button",
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "DateButton",
+            "MonthButton",
+            "SettingsShadow1"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "DigitalButton",
+            "Blank1Button",
+            "DayButton",
+            "Blank2Button",
+            "SettingsButton"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "SettingsButton",
+            "SettingsColorBG",
+            "SettingsColorAltBG"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "Rainmeter",
+            "mInput",
+            "DigitalButton",
+            "DateButton",
+            "Blank1Button",
+            "DayButton",
+            "MonthButton",
+            "Blank2Button"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

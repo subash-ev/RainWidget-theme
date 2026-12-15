@@ -1,0 +1,4396 @@
+{
+  "name": "NUXHD",
+  "version": "1.1.1",
+  "author": "DD-921",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "NUXHD\\Clock\\Clock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureDate"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Time",
+            "Date"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Dock\\Dock.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Web",
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Web",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Web",
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Web",
+            "Youtube",
+            "Gmail",
+            "Drive",
+            "DeviantArt",
+            "Twitter",
+            "Facebook",
+            "Pinterest",
+            "Instagram",
+            "Reddit",
+            "Settings"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Settings"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "DeviantArt",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://www.deviantart.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Drive",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://drive.google.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Facebook",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://facebook.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Gmail",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://mail.google.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Instagram",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://www.instagram.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Pinterest",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://www.pinterest.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Reddit",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://www.reddit.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Twitter",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://twitter.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Youtube",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://www.youtube.com/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Folder\\Folder.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureUserName",
+            "MeasureOSVersion",
+            "MeasureOSBits"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Icon",
+            "Icon2",
+            "Icon3",
+            "Icon4",
+            "Icon5"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Icon",
+            "Icon2",
+            "Icon3",
+            "Icon4",
+            "Icon5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Icon",
+            "Icon2",
+            "Icon3",
+            "Icon4",
+            "Icon5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureUserName",
+            "MeasureOSVersion",
+            "MeasureOSBits"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Computer",
+            "Document",
+            "Download",
+            "Music",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureUserName",
+            "MeasureOSVersion",
+            "MeasureOSBits"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Icon",
+            "Icon2",
+            "Icon3",
+            "Icon4",
+            "Icon5"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Icon",
+            "Computer",
+            "Icon2",
+            "Document",
+            "Icon3",
+            "Download",
+            "Icon4",
+            "Music",
+            "Icon5",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterUserName",
+            "MeterOSVersion",
+            "Icon",
+            "Computer",
+            "Icon2",
+            "Document",
+            "Icon3",
+            "Download",
+            "Icon4",
+            "Music",
+            "Icon5",
+            "Pictures",
+            "HDD",
+            "HDD2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureUserName",
+            "MeasureOSVersion",
+            "MeasureOSBits"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Computer",
+          "option": "LeftMouseUpAction",
+          "what": "Explorer Shell:::{20D04FE0-3AEA-1069-A2D8-08002B30309D}"
+        },
+        {
+          "kind": "launch",
+          "section": "Document",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\%username%\\Documents\""
+        },
+        {
+          "kind": "launch",
+          "section": "Download",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\%username%\\Downloads\""
+        },
+        {
+          "kind": "launch",
+          "section": "HDD",
+          "option": "LeftMouseDownAction",
+          "what": "\"C:\""
+        },
+        {
+          "kind": "launch",
+          "section": "HDD2",
+          "option": "LeftMouseDownAction",
+          "what": "\"D:\""
+        },
+        {
+          "kind": "launch",
+          "section": "Music",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\%username%\\Music\""
+        },
+        {
+          "kind": "launch",
+          "section": "Pictures",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\%username%\\Pictures\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Note\\Note.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureText"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "Note"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Note"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Note",
+            "Text"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Text"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeasureText"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeasureText"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Player\\Player.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureCover",
+            "MeasureProgress",
+            "MeasureState"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Logo",
+            "Cover",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "PlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Logo",
+            "Cover",
+            "ProgressBar",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Logo",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Cover",
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Cover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Cover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureCover",
+            "MeasureProgress",
+            "MeasureState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PreserveAspectRatio",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Cover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Logo",
+            "Cover",
+            "ProgressBar",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Logo",
+            "Cover",
+            "ProgressBar",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Logo",
+            "Cover",
+            "ProgressBar",
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Cover"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Previous",
+            "PlayPause",
+            "Next"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasurePlayer",
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Cover"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "ProgressBar"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureCover",
+            "MeasureProgress",
+            "MeasureState"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Settings\\Colors.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunRainRGBColor",
+            "MeasureRunRainRGBColor2",
+            "MeasureRunRainRGBColor3",
+            "MeasureRunRainRGBColor4",
+            "MeasureRunRainRGBColor5",
+            "MeasureRunRainRGBColor6",
+            "MeasureRunRainRGBColor7",
+            "MeasureRunRainRGBColor8"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Credits",
+            "Close",
+            "Refresh"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Color",
+            "Color2",
+            "Color3",
+            "Color4",
+            "Color5",
+            "Color6",
+            "Color7",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureRunRainRGBColor",
+            "MeasureRunRainRGBColor2",
+            "MeasureRunRainRGBColor3",
+            "MeasureRunRainRGBColor4",
+            "MeasureRunRainRGBColor5",
+            "MeasureRunRainRGBColor6",
+            "MeasureRunRainRGBColor7",
+            "MeasureRunRainRGBColor8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoColors",
+            "ColorSettings",
+            "Color",
+            "ColorFolder",
+            "Color2",
+            "ColorWeather",
+            "Color3",
+            "ColorPlayer",
+            "Color4",
+            "ColorClock",
+            "Color5",
+            "ColorVisualizer",
+            "Color6",
+            "ColorNote",
+            "Color7",
+            "ColorDock",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Credits"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Color",
+            "Color2",
+            "Color3",
+            "Color4",
+            "Color5",
+            "Color6",
+            "Color7",
+            "Color8"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Refresh",
+            "MeasureRunRainRGBColor",
+            "MeasureRunRainRGBColor2",
+            "MeasureRunRainRGBColor3",
+            "MeasureRunRainRGBColor4",
+            "MeasureRunRainRGBColor5",
+            "MeasureRunRainRGBColor6",
+            "MeasureRunRainRGBColor7",
+            "MeasureRunRainRGBColor8"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "degraded",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "MeasureRunRainRGBColor",
+            "MeasureRunRainRGBColor2",
+            "MeasureRunRainRGBColor3",
+            "MeasureRunRainRGBColor4",
+            "MeasureRunRainRGBColor5",
+            "MeasureRunRainRGBColor6",
+            "MeasureRunRainRGBColor7",
+            "MeasureRunRainRGBColor8"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor2",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color2\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor3",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color3\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor4",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color4\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor5",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color5\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor6",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color6\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor7",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color7\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        },
+        {
+          "kind": "command",
+          "section": "MeasureRunRainRGBColor8",
+          "option": "Parameter",
+          "what": "\"Skins/NUXHD/@Resources/Addons\\RainRGB4.exe\" \"VarName=Color8\" \"FileName=Skins/NUXHD/@Resources/Variables.ini\" \"RefreshConfig=-1\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Settings\\Credits.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Close",
+            "Texte1.2",
+            "Texte2.2",
+            "Texte3.2",
+            "Texte4.2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "Texte1.2",
+            "Texte2.2",
+            "Texte3.2",
+            "Texte4.2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "InfoCredits",
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Texte1.1",
+            "Texte1.2",
+            "Texte1.3",
+            "Texte2.1",
+            "Texte2.2",
+            "Texte2.3",
+            "Texte3.1",
+            "Texte3.2",
+            "Texte3.3",
+            "Texte4.1",
+            "Texte4.2",
+            "Texte4.3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Texte1.2",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://dd-921.deviantart.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Texte2.2",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://hiphopium.deviantart.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Texte3.2",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://munanazzal.deviantart.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Texte4.2",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://unfinishstory.deviantart.com/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Settings\\Settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeatherCodeInput",
+            "MeasureDiskCodeInput",
+            "MeasureDiskCodeInput2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Welcome",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "Template",
+            "Location",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "English",
+            "Français",
+            "Español",
+            "12h",
+            "24h",
+            "WeatherCodeBox",
+            "Celsius",
+            "Fahrenheit",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeatherCodeInput",
+            "MeasureDiskCodeInput",
+            "MeasureDiskCodeInput2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "Template",
+            "12h",
+            "24h",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Refresh",
+            "InfoSettings",
+            "InfoLanguage",
+            "English",
+            "Français",
+            "Español",
+            "Template",
+            "InfoTime",
+            "12h",
+            "24h",
+            "InfoWeather",
+            "InfoWeather2",
+            "WeatherCodeBox",
+            "Location",
+            "Celsius",
+            "Fahrenheit",
+            "InfoPlayer",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "InfoHardDrive",
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Welcome",
+            "Colors",
+            "Credits"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Disk",
+            "Disk2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "PluginBang",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "WeatherCodeBox"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Refresh",
+            "English",
+            "Français",
+            "Español",
+            "12h",
+            "24h",
+            "MeasureWeatherCodeInput",
+            "Celsius",
+            "Fahrenheit",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "MeasureDiskCodeInput",
+            "MeasureDiskCodeInput2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "English",
+            "Français",
+            "Español",
+            "12h",
+            "24h",
+            "MeasureWeatherCodeInput",
+            "Celsius",
+            "Fahrenheit",
+            "AIMP",
+            "iTunes",
+            "Winamp",
+            "Spotify",
+            "Groove",
+            "WMP",
+            "MediaMonkey",
+            "MusicBee",
+            "foobar2000",
+            "MeasureDiskCodeInput",
+            "MeasureDiskCodeInput2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "MeasureWeatherCodeInput",
+            "MeasureDiskCodeInput",
+            "MeasureDiskCodeInput2"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Location",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://weather.codes/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Template",
+          "option": "LeftMouseDownAction",
+          "what": "\"Skins/NUXHD/@Resources/\\Languages\\Template.inc\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Settings\\Welcome.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Welcome",
+            "Settings",
+            "Colors",
+            "Credits",
+            "Close",
+            "Webpage",
+            "TitleSkin",
+            "InfoSkin",
+            "Texte",
+            "Texte2",
+            "Texte3",
+            "Texte4",
+            "Texte5",
+            "Texte6"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Settings",
+            "Colors",
+            "Credits"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Close"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Webpage",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://dd-921.deviantart.com/gallery/58038093/Rainmeter\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Settings\\X,Y Position Help\\Position Help.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "LineY",
+            "LineX"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Visualizer\\Visualizer.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist",
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureBand10",
+            "MeasureBand11",
+            "MeasureBand12",
+            "MeasureBand13",
+            "MeasureBand14",
+            "MeasureBand15",
+            "MeasureBand16",
+            "MeasureBand17",
+            "MeasureBand18"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18",
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist",
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureBand10",
+            "MeasureBand11",
+            "MeasureBand12",
+            "MeasureBand13",
+            "MeasureBand14",
+            "MeasureBand15",
+            "MeasureBand16",
+            "MeasureBand17",
+            "MeasureBand18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18",
+            "Title"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Band0",
+            "Band1",
+            "Band2",
+            "Band3",
+            "Band4",
+            "Band5",
+            "Band6",
+            "Band7",
+            "Band8",
+            "Band9",
+            "Band10",
+            "Band11",
+            "Band12",
+            "Band13",
+            "Band14",
+            "Band15",
+            "Band16",
+            "Band17",
+            "Band18",
+            "Title"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasurePlayer"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "degraded",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "sections": [
+            "MeasureAudio",
+            "MeasureBand0",
+            "MeasureBand1",
+            "MeasureBand2",
+            "MeasureBand3",
+            "MeasureBand4",
+            "MeasureBand5",
+            "MeasureBand6",
+            "MeasureBand7",
+            "MeasureBand8",
+            "MeasureBand9",
+            "MeasureBand10",
+            "MeasureBand11",
+            "MeasureBand12",
+            "MeasureBand13",
+            "MeasureBand14",
+            "MeasureBand15",
+            "MeasureBand16",
+            "MeasureBand17",
+            "MeasureBand18"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "degraded",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "NUXHD\\Weather\\Weather.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureCurrent",
+            "MeasureUnits",
+            "MeasureUnits2",
+            "MeasureIcon",
+            "MeasureTemp",
+            "MeasureConditions",
+            "MeasureWind",
+            "MeasureHumidity",
+            "MeasureVisibility",
+            "MeasureIconS",
+            "MeasureTempS",
+            "MeasureTodayS2",
+            "MeasureDayS2",
+            "MeasureIconS2",
+            "MeasureTempS2",
+            "MeasureTodayS3",
+            "MeasureDayS3",
+            "MeasureIconS3",
+            "MeasureTempS3",
+            "MeasureTodayS4",
+            "MeasureDayS4",
+            "MeasureIconS4",
+            "MeasureTempS4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherIcon",
+            "WeatherIconS",
+            "WeatherIconS2",
+            "WeatherIconS3",
+            "WeatherIconS4"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherIcon",
+            "WeatherIconS",
+            "WeatherIconS2",
+            "WeatherIconS3",
+            "WeatherIconS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "WeatherIcon",
+            "WeatherIconS",
+            "WeatherIconS2",
+            "WeatherIconS3",
+            "WeatherIconS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "WeatherIcon",
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherIconS",
+            "WeatherTempS",
+            "WeatherIconS2",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherIconS3",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherIconS4",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeather",
+            "MeasureCurrent",
+            "MeasureUnits",
+            "MeasureUnits2",
+            "MeasureIcon",
+            "MeasureTemp",
+            "MeasureConditions",
+            "MeasureWind",
+            "MeasureHumidity",
+            "MeasureVisibility",
+            "MeasureIconS",
+            "MeasureTempS",
+            "MeasureTodayS2",
+            "MeasureDayS2",
+            "MeasureIconS2",
+            "MeasureTempS2",
+            "MeasureTodayS3",
+            "MeasureDayS3",
+            "MeasureIconS3",
+            "MeasureTempS3",
+            "MeasureTodayS4",
+            "MeasureDayS4",
+            "MeasureIconS4",
+            "MeasureTempS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherTemp",
+            "WeatherTempS",
+            "WeatherTempS2",
+            "WeatherTempS3",
+            "WeatherTempS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherTempS",
+            "Day1",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Day1",
+            "Day2",
+            "Day3",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureConditions",
+            "MeasureDayS2",
+            "MeasureDayS3",
+            "MeasureDayS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "Day1",
+            "Day2",
+            "Day3",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherIcon",
+            "WeatherIconS",
+            "WeatherIconS2",
+            "WeatherIconS3",
+            "WeatherIconS4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherIcon",
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherIconS",
+            "WeatherTempS",
+            "Day1",
+            "WeatherIconS2",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherIconS3",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherIconS4",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "WeatherIcon",
+            "WeatherTemp",
+            "WeatherConditions",
+            "Wind",
+            "Humidity",
+            "Visibility",
+            "WeatherIconS",
+            "WeatherTempS",
+            "Day1",
+            "WeatherIconS2",
+            "WeatherTempS2",
+            "Day2",
+            "WeatherIconS3",
+            "WeatherTempS3",
+            "Day3",
+            "WeatherIconS4",
+            "WeatherTempS4",
+            "Day4"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeather",
+            "MeasureCurrent",
+            "MeasureUnits",
+            "MeasureUnits2",
+            "MeasureIcon",
+            "MeasureTemp",
+            "MeasureConditions",
+            "MeasureWind",
+            "MeasureHumidity",
+            "MeasureVisibility",
+            "MeasureIconS",
+            "MeasureTempS",
+            "MeasureTodayS2",
+            "MeasureDayS2",
+            "MeasureIconS2",
+            "MeasureTempS2",
+            "MeasureTodayS3",
+            "MeasureDayS3",
+            "MeasureIconS3",
+            "MeasureTempS3",
+            "MeasureTodayS4",
+            "MeasureDayS4",
+            "MeasureIconS4",
+            "MeasureTempS4"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

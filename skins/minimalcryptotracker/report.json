@@ -1,0 +1,1816 @@
+{
+  "name": "MinimalCryptoTracker",
+  "version": "0.3.2",
+  "author": "JacobA2000",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "MinimalCryptoTracker\\MultiTracker\\3 Trackers - Horizontal.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground1",
+            "MeterBackground2",
+            "MeterBackground3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterPrice1",
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterPrice1",
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Greyscale",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterDifferenceLabel1",
+            "MeterDifference1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPrice1",
+            "MeterDifference1",
+            "MeterPrice2",
+            "MeterDifference2",
+            "MeterPrice3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnConnectErrorAction",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "MeasureBinancePriceData2",
+            "MeasureBinancePriceData3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground1",
+            "MeterBackground2",
+            "MeterBackground3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "MeasureBinancePriceData2",
+            "MeasureBinancePriceData3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterPrice3",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterPrice3",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MinimalCryptoTracker\\MultiTracker\\3 Trackers - Vertical.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground1",
+            "MeterBackground2",
+            "MeterBackground3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterPrice1",
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterPrice1",
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Greyscale",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterDifferenceLabel1",
+            "MeterDifference1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference1",
+            "Measure24hrDifference2",
+            "Measure24hrDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow1",
+            "MeterArrow2",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPrice1",
+            "MeterDifference1",
+            "MeterPrice2",
+            "MeterDifference2",
+            "MeterPrice3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterPrice2",
+            "MeterPrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnConnectErrorAction",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "MeasureBinancePriceData2",
+            "MeasureBinancePriceData3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground1",
+            "MeterBackground2",
+            "MeterBackground3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel1",
+            "MeterPrice1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "MeasureBinancePriceData2",
+            "MeasureBinancePriceData3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterPrice3",
+            "MeterArrow3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow1",
+            "MeterDifference1",
+            "MeterArrow2",
+            "MeterDifference2",
+            "MeterArrow3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice1",
+            "MeterArrow1",
+            "MeterDifferenceLabel1",
+            "MeterDifference1",
+            "MeterSymbolLabel2",
+            "MeterPrice2",
+            "MeterArrow2",
+            "MeterDifferenceLabel2",
+            "MeterDifference2",
+            "MeterSymbolLabel3",
+            "MeterPrice3",
+            "MeterArrow3",
+            "MeterDifferenceLabel3",
+            "MeterDifference3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureBinancePriceData1",
+            "Measure24hrDifference1",
+            "MeasurePrice1",
+            "MeasureBinancePriceData2",
+            "Measure24hrDifference2",
+            "MeasurePrice2",
+            "MeasureBinancePriceData3",
+            "Measure24hrDifference3",
+            "MeasurePrice3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasurePrice1",
+            "MeasurePrice2",
+            "MeasurePrice3"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "MinimalCryptoTracker\\SingleTracker\\SingleTracker.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeassureAddComasScript"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData",
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterPrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPrice",
+            "MeterArrow",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterPrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Greyscale",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterArrow",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfBelowValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "Measure24hrDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterPrice",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterPrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnConnectErrorAction",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData",
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeassureAddComasScript"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSymbolLabel",
+            "MeterPrice",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "degraded",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureBinancePriceData",
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice",
+            "MeterArrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArrow",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPrice",
+            "MeterArrow",
+            "MeterDifferenceLabel",
+            "MeterDifference"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureBinancePriceData",
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Measure24hrDifference",
+            "MeasurePrice"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": [
+        "[MeassureAddComasScript]: ScriptFile Skins/MinimalCryptoTracker/@Resources/AddComas.lua: No such file or directory (os error 2)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "name": "Weather+",
+  "version": "1.0.0",
+  "author": "NiketanG",
+  "rainmeter": "4.5.28.3936",
+  "support": "degraded",
+  "skins": [
+    {
+      "file": "Weather+\\Settings\\Settings.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput.Location"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mWeather.Unit"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Divider",
+            "Image.Love"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Image.Love",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Divider",
+            "Image.Love"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mWeather.Unit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "mWeather.Unit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Image.Love"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "Image.Love"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Text.Location2",
+            "Text.Unit.M",
+            "Text.Unit.F",
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Text.GetSocial",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.InIndia"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mInput.Location"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Divider"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mWeather.Unit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Text.MadeWith",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Divider",
+            "Image.Love"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Divider",
+            "Text.MadeWith",
+            "Image.Love",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text.Settings",
+            "Text.Location",
+            "Text.Location2",
+            "Text.Unit",
+            "Text.Unit.M",
+            "Text.Unit.|",
+            "Text.Unit.F",
+            "Text.GetSocial",
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Divider",
+            "Text.MadeWith",
+            "Image.Love",
+            "Text.InIndia",
+            "Text.Close",
+            "Test.NiketanGs"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "Text.Location2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter",
+            "mInput.Location",
+            "Text.Unit.M",
+            "Text.Unit.F"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "mWeather.Unit",
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mWeather.Unit",
+            "Image.Instagram",
+            "Image.Twitter",
+            "Image.Facebook",
+            "Image.Web",
+            "Text.Close"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "mInput.Location",
+            "Text.Unit.M",
+            "Text.Unit.F"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "degraded",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat and input methods (text-input-v3); no clipboard, and a click in the box does not move the caret.",
+          "sections": [
+            "mInput.Location"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Image.Facebook",
+          "option": "LeftMouseUpAction",
+          "what": "https://www.facebook.com/Nikke.tn"
+        },
+        {
+          "kind": "launch",
+          "section": "Image.Instagram",
+          "option": "LeftMouseUpAction",
+          "what": "https://www.instagram.com/Nikketan"
+        },
+        {
+          "kind": "launch",
+          "section": "Image.Twitter",
+          "option": "LeftMouseUpAction",
+          "what": "https://www.twitter.com/OyeNikketan"
+        },
+        {
+          "kind": "launch",
+          "section": "Image.Web",
+          "option": "LeftMouseUpAction",
+          "what": "https://NiketanG.deviantart.com"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "Weather+\\Weather+.ini",
+      "support": "degraded",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mWeather.URL",
+            "mLocation",
+            "mWeatherIcon",
+            "mTemp",
+            "mStatus",
+            "mIcon.Weather.Day1",
+            "mTemp.High.Day1",
+            "mTemp.Low.Day1",
+            "mStatus.Day1",
+            "mIcon.Weather.Day2",
+            "mTemp.High.Day2",
+            "mTemp.Low.Day2",
+            "mStatus.Day2",
+            "mIcon.Weather.Day3",
+            "mTemp.High.Day3",
+            "mTemp.Low.Day3",
+            "mStatus.Day3"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mUnit"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mTime.Current",
+            "mDay1",
+            "mDay2",
+            "mDay3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image.Arrow",
+            "Image.WeatherIcon",
+            "Shadow",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background.Weather",
+            "Background2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "mDay1",
+            "mDay2",
+            "mDay3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "Image.Arrow",
+            "Background2",
+            "Shadow",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDay1",
+            "mDay2",
+            "mDay3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "GradientAngle",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Shadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Shadow",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "Background2",
+            "Shadow",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image.Arrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Image.WeatherIcon",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageRotate",
+          "item": "METER-18",
+          "support": "degraded",
+          "why": "Image: ImageCrop, ImageFlip, ImageRotate, UseExifOrientation",
+          "sections": [
+            "Image.Arrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Image.Arrow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Image.WeatherIcon",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "Text.Temp",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mWeather.URL",
+            "mLocation",
+            "mWeatherIcon",
+            "mTemp",
+            "mStatus",
+            "mIcon.Weather.Day1",
+            "mTemp.High.Day1",
+            "mTemp.Low.Day1",
+            "mStatus.Day1",
+            "mIcon.Weather.Day2",
+            "mTemp.High.Day2",
+            "mTemp.Low.Day2",
+            "mStatus.Day2",
+            "mIcon.Weather.Day3",
+            "mTemp.High.Day3",
+            "mTemp.Low.Day3",
+            "mStatus.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "degraded",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "Background.Weather",
+            "Background2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Shadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor2",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "Shadow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "String",
+          "item": "MEAS-8",
+          "support": "supported",
+          "why": "String",
+          "sections": [
+            "mUnit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mUnit"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Text.Now",
+            "Text.Temp",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TimeStamp",
+          "item": "MEAS-6",
+          "support": "degraded",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mDay1",
+            "mDay2",
+            "mDay3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Image.Arrow",
+            "Image.WeatherIcon",
+            "Shadow",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text.Now",
+            "Image.Arrow",
+            "Image.WeatherIcon",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Background2",
+            "Shadow",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Text.Now",
+            "Image.Arrow",
+            "Image.WeatherIcon",
+            "Text.Temp",
+            "Text.Location",
+            "Text.Status",
+            "Background2",
+            "Shadow",
+            "Text.Day-Date1",
+            "Text.Day-Date2",
+            "Text.Day-Date3",
+            "Icon.Weather.Day1",
+            "Icon.Weather.Day2",
+            "Icon.Weather.Day3",
+            "Text.Status.Weather.Day1",
+            "Text.Status.Weather.Day2",
+            "Text.Status.Weather.Day3"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ActivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Image.Arrow"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Image.Arrow"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "mWeather.URL",
+            "mLocation",
+            "mWeatherIcon",
+            "mTemp",
+            "mStatus",
+            "mIcon.Weather.Day1",
+            "mTemp.High.Day1",
+            "mTemp.Low.Day1",
+            "mStatus.Day1",
+            "mIcon.Weather.Day2",
+            "mTemp.High.Day2",
+            "mTemp.Low.Day2",
+            "mStatus.Day2",
+            "mIcon.Weather.Day3",
+            "mTemp.High.Day3",
+            "mTemp.Low.Day3",
+            "mStatus.Day3"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

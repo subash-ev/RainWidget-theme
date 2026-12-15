@@ -1,0 +1,1832 @@
+{
+  "name": "JSNetwork",
+  "version": "2.0.0",
+  "author": "jsmorley",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "JSNetwork\\JSNetworkFade.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureSetImage",
+            "MeasureDivideQuality",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality",
+            "MeasureSSID",
+            "MeasureFadeBetween"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterAllBackground",
+            "MeterImage",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetInText",
+            "MeterNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterSSIDValue",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureFadeBetween"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterAllBackground",
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureSetImage",
+            "MeasureDivideQuality",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAllBackground",
+            "MeterImage",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterAllBackground",
+            "MeterImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterAllBackground",
+            "MeterImage",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Interface",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterRouterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut",
+            "MeasureDivideQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterWANText",
+            "MeterLANText",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterQualityValue",
+            "MeterSSIDValue",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "degraded",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "MeterAllBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut",
+            "MeasureDivideQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterAllBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterAllBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetInText",
+            "MeterNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality",
+            "MeasureSSID",
+            "MeasureFadeBetween"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScaleMargins",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterAllBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterWANText",
+            "MeterLANText",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterRouterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterWANLabel",
+            "MeterLANLabel",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterRouterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAllBackground",
+            "MeterImage",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAllBackground",
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure",
+          "sections": [
+            "MeterAllBackground"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetClip",
+          "item": "BANG-13",
+          "support": "supported",
+          "why": "!SetClipboard",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureFadeBetween"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "CheckNet",
+          "item": null,
+          "support": "unsupported",
+          "why": "RainWidget does not know this plugin",
+          "sections": [
+            "MeasureNetwork"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureIPWeb"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WiFiStatus",
+          "item": null,
+          "support": "degraded",
+          "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
+          "sections": [
+            "MeasureQuality",
+            "MeasureSSID"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterRouterText",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://[MeasureRouter]\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/JSNetwork/@Resources/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "JSNetwork\\JSNetworkSlide.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureSetImage",
+            "MeasureDivideQuality",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality",
+            "MeasureSSID",
+            "MeasureSlideBetween"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterAllBackground",
+            "MeterNetBackground",
+            "MeterImage",
+            "MeterWIFIBackground",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "degraded",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetInText",
+            "MeterNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "degraded",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterNetInBar",
+            "MeterNetOutBar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterSSIDValue",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureSlideBetween"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterNetBackground",
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterWIFIBackground",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "degraded",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureSetImage",
+            "MeasureDivideQuality",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureQuality",
+            "MeasureDivideQuality",
+            "MeasureNoSignal",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAllBackground",
+            "MeterNetBackground",
+            "MeterImage",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterWIFIBackground",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfFalseAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNetBackground",
+            "MeterImage",
+            "MeterWIFIBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImagePath",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterImage",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "degraded",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterNetBackground",
+            "MeterImage",
+            "MeterWIFIBackground",
+            "MeterQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterWANLabel",
+            "MeterLANLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterWANLabel",
+            "MeterLANLabel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Interface",
+          "item": "MEAS-5",
+          "support": "degraded",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut",
+            "MeasureDivideQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterWANText",
+            "MeterLANText",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterQualityValue",
+            "MeterSSIDValue",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureNetIn",
+            "MeasureNetOut",
+            "MeasureDivideQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "MeterNetInText",
+            "MeterNetOutText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality",
+            "MeasureSSID",
+            "MeasureSlideBetween"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScaleMargins",
+          "item": "METER-16",
+          "support": "degraded",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNetBackground",
+            "MeterWIFIBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SkinWidth",
+          "item": "SKIN-3",
+          "support": "degraded",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "degraded",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "degraded",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterAllBackground",
+            "MeterWANText",
+            "MeterLANText",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterRouterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "degraded",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter",
+            "MeasureIPWeb",
+            "MeasureQuality",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "degraded",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterWANLabel",
+            "MeterLANLabel",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterRouterText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNoSignal"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterAllBackground",
+            "MeterNetBackground",
+            "MeterImage",
+            "MeterNetInBar",
+            "MeterNetOutBar",
+            "MeterWIFIBackground",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNetBackground",
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterWIFIBackground",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "degraded",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterWANLabel",
+            "MeterWANText",
+            "MeterLANLabel",
+            "MeterLANText",
+            "MeterImage",
+            "MeterNetInPre",
+            "MeterNetInText",
+            "MeterNetInBar",
+            "MeterNetOUTPre",
+            "MeterNetOutText",
+            "MeterNetOutBar",
+            "MeterQuality",
+            "MeterHeader",
+            "MeterQualityText",
+            "MeterQualityValue",
+            "MeterSSIDText",
+            "MeterSSIDValue",
+            "MeterRouterText",
+            "MeterRouterValue"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DisableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureShowWIFI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeasureShowWIFI"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetClip",
+          "item": "BANG-13",
+          "support": "supported",
+          "why": "!SetClipboard",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureShowWIFI",
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureNetwork",
+            "MeasureSetImage",
+            "MeasureSSID"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "MeasureSlideBetween"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "CheckNet",
+          "item": null,
+          "support": "unsupported",
+          "why": "RainWidget does not know this plugin",
+          "sections": [
+            "MeasureNetwork"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "degraded",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureIPLan",
+            "MeasureRouter"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "degraded",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent settings are not read yet, and HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureIPWeb"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WiFiStatus",
+          "item": null,
+          "support": "degraded",
+          "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
+          "sections": [
+            "MeasureQuality",
+            "MeasureSSID"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction",
+          "what": "\"Skins/JSNetwork/@Resources/\""
+        },
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://[MeasureRouter]\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}
