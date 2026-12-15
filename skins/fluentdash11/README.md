@@ -2,28 +2,38 @@
 
 By maze4004 · licence: MIT · version 2.5.3
 
-A Rainmeter skin made to look like it is part of the new Windows 11 OS.
+Published as *FluentDash*; renamed here because the gallery's names may not use another company's trademark.
+
+A modern desktop widget suite inspired by Microsoft Fluent Design, featuring clean panels, system monitoring, and minimal UI elements. It combines transparency, smooth layouts, and customizable modules to create a sleek and polished workspace.
+
+*Description from the skin's [VisualSkins](https://visualskins.com/skin/fluentdash) page.*
 
 ![Preview 1](previews/1.png)
 ![Preview 2](previews/2.png)
 ![Preview 3](previews/3.png)
 
-*Previews drawn by RainWidget with no measures running, so readings are empty.*
+*Drawn by RainWidget with no measures running, so readings are empty.*
+
+The author's screenshots and the original download are on [VisualSkins](https://visualskins.com/skin/fluentdash).
+
+## Details
+
+| | |
+|---|---|
+| Developer | [maze404](https://github.com/maze404/FluentDash/releases/tag/v2.5.3--) |
+| Categories | Themes |
+| Tags | [cpu](https://visualskins.com/tag/cpu/), [hdd](https://visualskins.com/tag/hdd/), [ram](https://visualskins.com/tag/ram/), [system](https://visualskins.com/tag/system/), [themes](https://visualskins.com/tag/themes/) |
+| Date added | Oct. 2, 2022 |
 
 ## In RainWidget
 
-When imported, it runs, except for the parts listed below.
+When imported, it runs, but uses some features RainWidget does not support yet.
 
 It opens programs or links.
 
-Not supported:
+Not supported yet:
 
-- `PowershellRM`: Auto Core, a PowerShell program that lays out one meter per core.
-
-Known gaps:
-
-- Use the 2, 4, 6 or 8 Core variant: Auto Core needs PowerShell.
-- Some clicks open Windows programs or places (Task Manager, Control Panel, Explorer folders, shutdown and so on); they do nothing here.
+- plugin PowershellRM
 
 ## Changes from the original
 
@@ -34,6 +44,6 @@ Known gaps:
 
 ## Licence
 
-MIT, as its author published it. See [LICENSE](LICENSE). Its LICENSE file is MIT, while its [Metadata] says Creative Commons Attribution - Non - Commercial - Share Alike 3.0: the LICENSE file is taken.
+MIT, as its author published it. See [LICENSE](LICENSE).
 
-Original package: `FluentDash11_2.5.3.rmskin`.
+Original package: `FluentDash11_2.5.3.rmskin`, from https://visualskins.com/skin/fluentdash.
