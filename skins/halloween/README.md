@@ -1,6 +1,6 @@
 # Halloween
 
-By Rogers1967 · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By Rogers1967 · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 This Rainmeter skin suite presents
 to you updates and system stats in the ultimate Halloween way. The theme comes
@@ -38,7 +38,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `HandelGotD.ttf`.
 
 ## Licence
 

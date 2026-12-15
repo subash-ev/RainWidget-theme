@@ -29,6 +29,7 @@ sys.path.insert(0, str(HERE))
 from inifile import apply, load, save  # noqa: E402
 from licence import classify  # noqa: E402
 import rules  # noqa: E402
+from tidy import note as font_note, tidy  # noqa: E402
 
 MiB = 1 << 20
 POLICY = tomllib.loads((HERE/"visualskins.toml").read_text())
@@ -374,10 +375,15 @@ def import_one(args, row):
         changes = [l for l in (m.group(1).strip().splitlines() if m else []) if l.strip()]
         lic = meta["licence"]
         blank_keys(entry/"skin", log)
+        dropped = tidy(entry/"skin")
+        if dropped:
+            log.append((str(entry/"skin"), "", "fonts"))
         if log:
             v = [int(n) for n in meta["version"].split("-")[0].split(".")]
             meta["version"] = f"{v[0]}.{v[1]}.{v[2] + 1}"
-            changes += [l for l in changes_lines(log, [], [], entry/"skin") if l not in changes]
+            changes += [l for l in changes_lines([x for x in log if x[2] != "fonts"], [], [], entry/"skin") if l not in changes]
+            if dropped and font_note(dropped) not in changes:
+                changes.append(font_note(dropped))
         state["published_as"] = row["name"] if slug in POLICY["existing_renamed"]["slugs"] else ""
         shots_by = "rainwidget"
     else:
@@ -453,6 +459,9 @@ def import_one(args, row):
                 except Exception as e:  # a malformed file stays as it is
                     log.append((str(f), "", f"left unchanged: {type(e).__name__}"))
         blank_keys(entry/"skin", log)
+        dropped = tidy(entry/"skin")
+        if (entry/"layouts").is_dir():
+            tidy(entry/"layouts")
         author = (row.get("developer") or rmskin.get("author") or "").strip()
         author = re.sub(r"\s*<[^>]*>", "", author)
         author = re.sub(r"\S+@\S+", "", author).strip() or "unknown"
@@ -472,7 +481,7 @@ def import_one(args, row):
                                          f"{why}\nThis skin stays out of the published gallery until its author grants one.\n")
         state["published_as"] = row["name"] if renamed else ""
         state["why"] = why
-        changes = changes_lines(log, removed, plugins, entry/"skin")
+        changes = changes_lines(log, removed, plugins, entry/"skin") + ([font_note(dropped)] if dropped else [])
         meta["previews"] = render(args, entry, meta, work)
         shots_by = "rainwidget"
         if not meta["previews"]:

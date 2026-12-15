@@ -1,6 +1,6 @@
 # RoundSys
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 This creative rainmeter skin can monitor all your computer usage and performance. Keep a track of your computer CPU, drives, RAM, HDD, battery volume, and swap memory. The usage is displayed with meters in the form of arcs. All the arcs form a complete circle and, in the center, date and time are shown. This skin is available in 8 different languages and can be easily be configured through the Settings panel. You can modify the skin size, font face, and text color personally. The different colored arcs make your desktop colorful in addition to keeping you updated.
 
@@ -32,6 +32,7 @@ It opens programs or links.
 ## Changes from the original
 
 - The system's name, from /etc/os-release. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

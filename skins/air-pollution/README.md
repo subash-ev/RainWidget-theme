@@ -1,6 +1,6 @@
 # AIR Pollution
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 Are you allergic to bad air quality? Keep yourself updated about the air quality around you by using this unique rainmeter skin. You will not find this skin commonly everywhere. It displays the real-time air pollution information with the AQI Index for each pollutant. You can easily open the Settings and configure it according to your preferences. You can change the skin size and placement on the desktop. This skin is very useful if you want to keep yourself updated about the air quality.
 
@@ -30,7 +30,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `CenturyGothic.ttf`, `segoeui.ttf`, `segoeuib.ttf`, `segoeuii.ttf`, `segoeuil.ttf`, `segoeuisl.ttf`, `segoeuiz.ttf`, `seguibl.ttf`, `seguibli.ttf`, `seguili.ttf`, `seguisb.ttf`, `seguisbi.ttf`, `seguisli.ttf`.
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # Weather Reports
 
-By adni18 · licence: CC-BY-NC-SA-3.0 · version 2.0.0
+By adni18 · licence: CC-BY-NC-SA-3.0 · version 2.0.1
 
 Staying up to date about the weather of your city and the temperature ranges at a given moment in the day is a cup of tea with this skin for rainmeter that makes it easy for you to access the weather related information right from your desktop. The minimalistic style of this decent skin does not make your PC’s home screen too overwhelming and yet provides a great deal of information about the weather of your city. You can also customize the skin to choose the language and temperature display option as per your desire.
 
@@ -29,7 +29,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Century Gothic.ttf`.
 
 ## Licence
 

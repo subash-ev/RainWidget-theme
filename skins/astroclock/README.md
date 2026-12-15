@@ -1,6 +1,6 @@
 # ASTROClock
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 2.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 2.0.1
 
 Never stay unaware of the exact time and date as well as how much time is left till the sun rises or sets in your region with this rainmeter skin on your hands. The amazing clock widget that appears right on your home screen in the center can be chosen in whatever size you like and you can also customize the skin in terms of what time-variant you need. Using the rainmeter widgets of this specific skin are not only easy but also look really satisfying to see sun and moon position for 24 hours.
 
@@ -29,7 +29,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `segoeui.ttf`, `segoeuib.ttf`, `segoeuii.ttf`, `segoeuil.ttf`, `segoeuisl.ttf`, `segoeuiz.ttf`, `seguibl.ttf`, `seguibli.ttf`, `seguili.ttf`, `seguisb.ttf`, `seguisbi.ttf`, `seguisli.ttf`.
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # VClouds Weather
 
-By VClouds · licence: CC-BY-NC-SA-3.0 · version 1.5.0
+By VClouds · licence: CC-BY-NC-SA-3.0 · version 1.5.1
 
 The VClouds weather skin lays bare all the weather updates
 and forecast that you could ever wish to get on your desktop. One skin version displays
@@ -37,7 +37,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `HandelGotD.ttf`.
 
 ## Licence
 

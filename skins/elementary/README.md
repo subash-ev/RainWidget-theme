@@ -1,6 +1,6 @@
 # Elementary
 
-By FlyingHyrax · licence: CC-BY-NC-SA-4.0 · version 3.1.0
+By FlyingHyrax · licence: CC-BY-NC-SA-4.0 · version 3.1.1
 
 With Elementary 3.0 rainmeter skin, you can get everything and anything on your desktop. The theme consists of several options, and you get a digital clock, weather widget and a widget that shows date. Above that, there is an uptime that will show you the exact time in hours and minutes in both digital and analog format. With that, you get web search and notes on the side and under that, you get cpu usage, ram usage, computer drives, and internet usage.
 
@@ -33,6 +33,7 @@ It opens programs or links.
 
 - The package's Windows plugins are not included (RainWidget never installs them): `SpotifyPlugin.dll`.
 - The Spotify measures read NowPlaying over MPRIS (Spotify's desktop app).
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `FUTRFW.TTF`.
 
 ## Licence
 

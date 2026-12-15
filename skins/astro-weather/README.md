@@ -1,6 +1,6 @@
 # Astro Weather
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 This Astro weather rainmeter skin is so wonderful that it keeps you updated about the weather as well as the positions of the moon and sun. The weather forecast is also one of its features. It also displays 5 days and 5 hours forecast and you can check the details by placing the cursor on weather icon. It also displays the phases of the moon. The skin is resizable and can be easily configured. It is available in 31 languages. The Astro theme in the background of the skin makes it more soothing and gorgeous.
 
@@ -29,7 +29,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `segoeui.ttf`, `segoeuib.ttf`, `segoeuii.ttf`, `segoeuil.ttf`, `segoeuisl.ttf`, `segoeuiz.ttf`, `seguibl.ttf`, `seguibli.ttf`, `seguili.ttf`, `seguisb.ttf`, `seguisbi.ttf`, `seguisli.ttf`.
 
 ## Licence
 

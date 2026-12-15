@@ -1,6 +1,6 @@
 # Plain
 
-By Fi3uR · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By Fi3uR · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 If simplicity is really your thing, then you should let the Plain
 Rainmeter skin display the various widgets and programs you wish to have on
@@ -42,6 +42,7 @@ It opens programs or links.
 - The processor's name, from /proc/cpuinfo. (10 places, marked `; RainWidget:` in the files.)
 - CPU temperature from hwmon, in place of Core Temp's. (5 places, marked `; RainWidget:` in the files.)
 - Core Temp's TjMax: Linux gives none, 100 °C is assumed. (5 places, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `segoeui.ttf`, `segoeuib.ttf`, `segoeuii.ttf`, `segoeuil.ttf`, `segoeuisl.ttf`, `segoeuiz.ttf`, `seguisb.ttf`.
 
 ## Licence
 

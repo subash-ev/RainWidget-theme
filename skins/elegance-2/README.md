@@ -1,6 +1,6 @@
 # Elegance 2
 
-By lilshizzy · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By lilshizzy · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 If you are familiar with the previous version of Elegance, then this new and polished version will surely fascinate you. The Elegance 2 Rainmeter Skin is the most unadorned skin for rainmeter, and it has almost every detail about your PC in the skin itself. You will get so many features, and it depends on you how you want your skin to be. Either it is the colour of the skin or the orientation, you can change everything easily. The skin contains clock, date, now playing player, recycle bin +meter, net download, hard drive (up to 4 drives), CPU, weather (w/icons), RAM, net upload and Gmail.
 
@@ -31,7 +31,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `ITCAvantGardePro-Bk.ttf`, `ITCAvantGardePro-XLt.ttf`.
 
 ## Licence
 

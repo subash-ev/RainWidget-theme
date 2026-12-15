@@ -1,6 +1,6 @@
 # MonSoon II
 
-By mnhshare · licence: CC-BY-NC-SA-3.0 · version 2.2.1
+By mnhshare · licence: CC-BY-NC-SA-3.0 · version 2.2.2
 
 If you are craving for a rainmeter theme that will give
 quick access to various updates and stats, all while dressing up your desktop
@@ -40,7 +40,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Calibri.ttf`, `segoeuil.ttf`.
 
 ## Licence
 

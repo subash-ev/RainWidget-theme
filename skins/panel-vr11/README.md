@@ -1,6 +1,6 @@
 # Panel VR1.1
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 The Panel VR.1 rainmeter desktop theme, which displays info
 on notepad-like panels, is as simple as it is elaborate. The suite comes with a
@@ -39,6 +39,7 @@ It opens programs or links.
 - The processor's name, from /proc/cpuinfo. (2 places, marked `; RainWidget:` in the files.)
 - The processor's clock, from /proc/cpuinfo. (1 place, marked `; RainWidget:` in the files.)
 - The system's name, from /etc/os-release. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

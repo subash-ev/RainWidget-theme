@@ -1,6 +1,6 @@
 # Modules
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 Do you want to have different types of information about your system on your desktop? This rainmeter skin is perfect for the very purpose. It shows you the current weather, weather forecast, date and time, your PC’s real-time performance, and other information in 9 different languages. You can modify the text color, font size, and skin size according to your preferences. The easy configurations and versatility of the skin make it more attractive and useful.
 
@@ -37,6 +37,7 @@ Not supported yet:
 
 - The processor's name, from /proc/cpuinfo. (2 places, marked `; RainWidget:` in the files.)
 - The system's name, from /etc/os-release. (2 places, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

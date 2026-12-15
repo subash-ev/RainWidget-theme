@@ -1,6 +1,6 @@
 # Tiny Weather
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 This type of rainmeter addon simply helps you know the
 current weather and temperature in your city of the city you wish to travel to.
@@ -35,7 +35,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `CenturyGothic.ttf`.
 
 ## Licence
 

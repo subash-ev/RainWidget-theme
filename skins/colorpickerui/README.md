@@ -1,6 +1,6 @@
 # ColorPickerUI
 
-By deathcrafter · licence: CC-BY-NC-SA-3.0 · version 2.1.0
+By deathcrafter · licence: CC-BY-NC-SA-3.0 · version 2.1.1
 
 A flexible desktop color picker widget designed for easy selection and customization of colors directly within your interface. It supports multiple formats (RGB, HEX, RGBA) and includes theme options, animations, and interactive actions for seamless integration into your setup.
 
@@ -38,6 +38,7 @@ Not supported yet:
 ## Changes from the original
 
 - The package's Windows plugins are not included (RainWidget never installs them): `CursorColor.dll`, `Mouse.dll`.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `SegoeIcons.ttf`.
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # xClock
 
-By TavoBros · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By TavoBros · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 Xperia clock widget looks elegant on your PC desktop. Wouldn’t it be super cool to have an Xperia clock on your desktop? If you want that, this rainmeter skin is waiting for you. It allows you to have an Xperia clock widget on your desktop with four different options. The color combination and easy modifications in size and placing make this skin more elegant and simpler.
 
@@ -37,6 +37,7 @@ Not supported yet:
 
 - Windows programs left out, as they cannot run on Linux: `@Resources/addons/RainRGB4.exe`.
 - The package's Windows plugins are not included (RainWidget never installs them): `Mouse.dll`.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `GoogleSans-Regular.ttf`.
 
 ## Licence
 

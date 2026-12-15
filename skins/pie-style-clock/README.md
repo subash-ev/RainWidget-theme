@@ -1,6 +1,6 @@
 # Pie Style Clock
 
-By StarLender · licence: CC-BY-NC-SA-3.0 · version 3.0.0
+By StarLender · licence: CC-BY-NC-SA-3.0 · version 3.0.1
 
 Published as *Android Pie Style Clock*; renamed here because the gallery's names may not use another company's trademark.
 
@@ -29,7 +29,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `GoogleSans-Bold.ttf`, `GoogleSans-BoldItalic.ttf`, `GoogleSans-Italic.ttf`, `GoogleSans-Medium.ttf`, `GoogleSans-MediumItalic.ttf`, `GoogleSans-Regular.ttf`.
 
 ## Licence
 

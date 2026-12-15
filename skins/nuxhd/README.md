@@ -1,6 +1,6 @@
 # NUXHD
 
-By DD-921 · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By DD-921 · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 If you are looking for a rainmeter suite that’s both
 elaborate and elegant, this could be the best choice. The theme features a
@@ -40,6 +40,7 @@ It runs commands, opens programs or links.
 
 - Windows programs left out, as they cannot run on Linux: `@Resources/Addons/RainRGB4.exe`, `@Resources/Plugins/32bit/SpotifyPlugin.dll`, `@Resources/Plugins/64bit/SpotifyPlugin.dll`.
 - The package's Windows plugins are not included (RainWidget never installs them): `SpotifyPlugin.dll`.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Calibri.ttf`.
 
 ## Licence
 

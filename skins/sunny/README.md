@@ -1,6 +1,6 @@
 # Sunny
 
-By fuckyeahlucas · licence: CC-BY-NC-SA-3.0 · version 2.1.0
+By fuckyeahlucas · licence: CC-BY-NC-SA-3.0 · version 2.1.1
 
 Get all weather updates in a snap of a finger by installing this amazing Rainmeter skin on your desktop. The skin has a sizable page that displays time and date on top, followed by the city down and the prevailing temperatures, humidity levels and wind speed further down. And on the bottom lies the temperature forecasts for today, tomorrow and the day after. The background, which looks more like a fabric with drops on water on it, offers a perfect complement to
 the weather display page.
@@ -31,7 +31,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `ProductSans.ttf`.
 
 ## Licence
 

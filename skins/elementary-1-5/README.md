@@ -1,6 +1,6 @@
 # Elementary 1.5
 
-By FlyingHyrax · licence: CC-BY-NC-SA-3.0 · version 1.5.1
+By FlyingHyrax · licence: CC-BY-NC-SA-3.0 · version 1.5.2
 
 The Elementary 1.5 rainmeter theme is the most natural theme that you can customize in the best way with every widget that you can drag to your desired location. The rainmeter widget that you get with this theme is weather, time, date, cpu, ram, hard drives, internet, and an analog clock. With that, you also get to keep track of the year, month, week, and day.
 
@@ -31,7 +31,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `FUTRFW.TTF`, `GOTHIC.TTF`.
 
 ## Licence
 

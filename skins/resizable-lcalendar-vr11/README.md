@@ -1,6 +1,6 @@
 # Resizable LCalendar VR1.1
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 Keep yourself updated about the monthly events by using this Calendar skin. This rainmeter skin is a calendar which is available in 8 different languages. You can add events for each day of the month on this calendar. As it is mention in the name, this skin is resizable. Moreover, you can modify the text color, font face, and font size. The skin is easily configurable through the Settings panel. Have this skin now and never forget about the important events of the month.
 
@@ -32,6 +32,7 @@ It opens programs or links.
 ## Changes from the original
 
 - The system's name, from /etc/os-release. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

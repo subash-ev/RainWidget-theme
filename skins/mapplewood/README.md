@@ -1,6 +1,6 @@
 # MappleWood+
 
-By mnhshare · licence: CC-BY-NC-SA-3.0 · version 1.1.2
+By mnhshare · licence: CC-BY-NC-SA-3.0 · version 1.1.3
 
 The MappleWood + desktop skin suite brings elegance and
 precision into your desktop when it comes to displaying various system stats
@@ -37,6 +37,7 @@ It opens programs or links.
 ## Changes from the original
 
 - iTunesPlugin is NowPlaying here, reading whichever MPRIS player is playing. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Calibri.ttf`, `HandelGotDLig.ttf`, `ITCAvantGardePro-Bk.ttf`, `ITCAvantGardePro-XLt.ttf`, `tahoma.ttf`.
 
 ## Licence
 
