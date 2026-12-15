@@ -1,6 +1,6 @@
 # Search It
 
-By jsmorley · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By jsmorley · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 Published as *GoogleIt*; renamed here because the gallery's names may not use another company's trademark.
 
@@ -36,7 +36,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `ProductSans.ttf`.
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # FLHUD
 
-By DD-921 · licence: CC-BY-NC-SA-4.0 · version 1.2.0
+By DD-921 · licence: CC-BY-NC-SA-4.0 · version 1.2.1
 
 If you would want to view updates and system stats hassle-free
 or organize various functions on your desktop to make their access easier, then
@@ -42,6 +42,7 @@ It runs commands, opens programs or links.
 
 - Windows programs left out, as they cannot run on Linux: `@Resources/Addons/RainRGB4.exe`, `@Resources/Plugins/32bit/SpotifyPlugin.dll`, `@Resources/Plugins/64bit/SpotifyPlugin.dll`.
 - The package's Windows plugins are not included (RainWidget never installs them): `SpotifyPlugin.dll`.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Calibri.ttf`, `ITCAvantGardePro-Bk.ttf`.
 
 ## Licence
 

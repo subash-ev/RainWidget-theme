@@ -1,6 +1,6 @@
 # Minimal Circles
 
-By fuckyeahlucas · licence: CC-BY-NC-SA-3.0 · version 1.6.0
+By fuckyeahlucas · licence: CC-BY-NC-SA-3.0 · version 1.6.1
 
 If you want to get a quick update of the time and weather in
 your city, then the best and simplest way to go about it is to grab the Minimal
@@ -33,7 +33,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `ProductSans.ttf`.
 
 ## Licence
 

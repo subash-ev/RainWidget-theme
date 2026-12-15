@@ -1,6 +1,6 @@
 # Stylish Music Player
 
-By Vancruz06 · licence: CC-BY-NC-SA-3.0 · version 1.1.3
+By Vancruz06 · licence: CC-BY-NC-SA-3.0 · version 1.1.4
 
 Listening to music is fun. But when you have a stylish and
 functional player on your desktop, your experience can even be more rewarding. The
@@ -39,6 +39,7 @@ It opens programs or links.
 
 - The package's Windows plugins are not included (RainWidget never installs them): `SpotifyPlugin.dll`.
 - SpotifyPlugin is NowPlaying over MPRIS here (Spotify's desktop app). (6 places, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `segoeui.ttf`.
 
 ## Licence
 

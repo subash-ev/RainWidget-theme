@@ -1,6 +1,6 @@
 # RCalendar
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 This rainmeter skin allows you to have a round calendar on your desktop all the time. This calendar is having eight different languages, is transparent, and it also has a clock in the middle. The transparency, colors, font sizes can be modified according to your desire. You can also increase and decrease the size of the clock easily by using the left click and middle click, respectively. It will be satisfying for you to have a calendar and a clock on your desktop with your customization.
 
@@ -32,6 +32,7 @@ It opens programs or links.
 ## Changes from the original
 
 - The system's name, from /etc/os-release. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

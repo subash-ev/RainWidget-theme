@@ -1,6 +1,6 @@
 # Rising Bars
 
-By TheMelonLord1636 · licence: CC-BY-NC-3.0 · version 1.0.0
+By TheMelonLord1636 · licence: CC-BY-NC-3.0 · version 1.0.1
 
 This is a clock rainmeter skin that displays time in text
 and with bars below or above it, which rise accordingly as time moves by. There
@@ -33,7 +33,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `GOTHIC.TTF`.
 
 ## Licence
 

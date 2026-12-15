@@ -1,6 +1,6 @@
 # WindRose
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 Do you have an inspiration for sailing in the vast and never-ending seas, or are you inspired by atmospheric science? Then you must know about the purpose of a wind rose, which is a graphical tool to detect the wind speed and correct directions at any place. This rainmeter skin allows you to have a WindRose on your desktop, which is modifiable. It will surely lift your interest in atmospheric sciences.
 
@@ -30,7 +30,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `CenturyGothic.ttf`.
 
 ## Licence
 

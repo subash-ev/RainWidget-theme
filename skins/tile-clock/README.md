@@ -1,6 +1,6 @@
 # Tile Clock
 
-By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By xxenium · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 Published as *Windows 10 Clock*; renamed here because the gallery's names may not use another company's trademark.
 
@@ -33,7 +33,7 @@ It opens programs or links.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `segoeui.ttf`, `segoeuib.ttf`, `segoeuii.ttf`, `segoeuil.ttf`, `segoeuisl.ttf`, `segoeuiz.ttf`, `seguibl.ttf`, `seguibli.ttf`, `seguili.ttf`, `seguisb.ttf`, `seguisbi.ttf`, `seguisli.ttf`.
 
 ## Licence
 

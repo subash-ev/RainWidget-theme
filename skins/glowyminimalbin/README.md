@@ -2,7 +2,7 @@
 
 By claudiobosetti
 
-claudiobosetti · licence: MIT · version 1.0.0
+claudiobosetti · licence: MIT · version 1.0.1
 
 A minimal desktop widget that displays the recycle bin with a clean icon and item count. It keeps your workspace uncluttered while giving quick visual feedback on stored files.
 
@@ -29,7 +29,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `Product Sans Regular.ttf`.
 
 ## Licence
 

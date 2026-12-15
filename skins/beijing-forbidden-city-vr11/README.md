@@ -1,6 +1,6 @@
 # Beijing Forbidden City VR1.1
 
-By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.0
+By sephirotess · licence: CC-BY-NC-SA-4.0 · version 1.1.1
 
 Beijing Forbidden city rainmeter theme has skins neatly
 docked on the upper and lower side of the screen, providing great eligibility and
@@ -38,6 +38,7 @@ It opens programs or links.
 ## Changes from the original
 
 - The system's name, from /etc/os-release. (1 place, marked `; RainWidget:` in the files.)
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `seguibk.ttf`.
 
 ## Licence
 

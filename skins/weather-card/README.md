@@ -1,6 +1,6 @@
 # Weather Card
 
-By StarLender · licence: CC-BY-NC-SA-3.0 · version 1.0.0
+By StarLender · licence: CC-BY-NC-SA-3.0 · version 1.0.1
 
 A rainmeter skin perfect for those who love to stay updated with the weather outside, the exact time of the day, as well as the date, Weather Card adds so much to your desktop with its simple and decent design that is easily customizable and comes in different variants. The skin comes with widgets allowing you to see the temperature and weather of your region along with the day, date, time as well as humidity ratio and high and low-temperature limits at a given time. You can also choose the font and colors as per your needs through this great widget.
 
@@ -27,7 +27,7 @@ When imported, it runs, with some features partly supported.
 
 ## Changes from the original
 
-- None.
+- Fonts whose licence does not allow sharing them are left out, so a system font is used in their place: `GoogleSans-Bold.ttf`, `GoogleSans-BoldItalic.ttf`, `GoogleSans-Italic.ttf`, `GoogleSans-Medium.ttf`, `GoogleSans-MediumItalic.ttf`, `GoogleSans-Regular.ttf`.
 
 ## Licence
 
