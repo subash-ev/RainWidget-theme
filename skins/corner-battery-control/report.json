@@ -1,0 +1,778 @@
+{
+  "name": "Corner Battery Control",
+  "version": "2.1.0",
+  "author": "Riliaf",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "CornerBatteryControl\\Corner_se.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureBackground",
+            "MeasureLow",
+            "MeasureZero"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasureLifetime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Registry",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureBackground",
+            "MeasureLow",
+            "MeasureZero"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Greyscale",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "High_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatch",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfMatchMode",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfNotMatchAction",
+          "item": "MEAS-20",
+          "support": "supported",
+          "why": "IfMatch, IfMatchAction, IfNotMatchAction, IfMatchMode",
+          "sections": [
+            "MeasureLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "High_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureBackground",
+            "MeasureLow",
+            "MeasureZero"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureBackground",
+            "MeasureLow",
+            "MeasureZero"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasureLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "PowerState=LIFETIME",
+          "item": "PLUG-6",
+          "support": "degraded",
+          "why": "PowerPlugin: PowerState=LIFETIME is not supported yet",
+          "sections": [
+            "MeasureLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegHKey",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegKey",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegValue",
+          "item": "MEAS-13",
+          "support": "unsupported",
+          "why": "Registry",
+          "sections": [
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercent",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureAC",
+            "MeasureLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "High_Text",
+            "High_Text2",
+            "Medium_Text",
+            "Medium_Text2",
+            "Low_Text",
+            "Low_Text2",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "High_Text",
+            "High_Text2",
+            "High_Icon",
+            "Medium_Text",
+            "Medium_Text2",
+            "Medium_Icon",
+            "Low_Text",
+            "Low_Text2",
+            "Low_Icon",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "DecorationBG",
+            "DecorationBattery",
+            "DecorationFix",
+            "High_Text",
+            "High_Text2",
+            "High_Icon",
+            "Medium_Text",
+            "Medium_Text2",
+            "Medium_Icon",
+            "Low_Text",
+            "Low_Text2",
+            "Low_Icon",
+            "MeterBattery",
+            "MeterHighlight",
+            "MeterLow",
+            "MeterPercentBG",
+            "MeterPercent",
+            "MeterACBG",
+            "MeterAC",
+            "MeterBatteryLifetime"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower",
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower",
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeasureActivePower"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeasureLifetime",
+            "MeasureActivePower",
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "High_Icon",
+            "Medium_Icon",
+            "Low_Icon"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "supported",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "MeasureAC",
+            "MeasurePercent",
+            "MeasureLifetime"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "High_Icon",
+          "option": "LeftMouseUpAction",
+          "what": "POWERCFG /SETACTIVE 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c"
+        },
+        {
+          "kind": "launch",
+          "section": "Low_Icon",
+          "option": "LeftMouseUpAction",
+          "what": "POWERCFG /SETACTIVE a1841308-3541-4fab-bc81-f71556f20b4a"
+        },
+        {
+          "kind": "launch",
+          "section": "Medium_Icon",
+          "option": "LeftMouseUpAction",
+          "what": "POWERCFG /SETACTIVE 381b4222-f694-41f0-9685-ff5bb260df2e"
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

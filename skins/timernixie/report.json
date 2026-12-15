@@ -1,0 +1,533 @@
+{
+  "name": "TimerNixie",
+  "version": "1.1.0",
+  "author": "jsmorley",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "TimerNixie\\Timer.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTotalSeconds",
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureNow",
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bitmap",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "supported",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBack"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapDigits",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapExtend",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapFrames",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BitmapImage",
+          "item": "METER-26",
+          "support": "supported",
+          "why": "Bitmap",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextAction",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ContextTitle",
+          "item": "SKIN-7",
+          "support": "supported",
+          "why": "ContextTitle and ContextAction (custom menu items)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Disabled",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureNow",
+            "MeasureTotalSeconds",
+            "MeasureTarget",
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTotalSeconds",
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureNow",
+            "MeasureTotalSeconds",
+            "MeasureTarget",
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OnUpdateAction",
+          "item": "MEAS-21",
+          "support": "supported",
+          "why": "OnUpdateAction and OnChangeAction",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "supported",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterBack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TimeStamp",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureNow",
+            "MeasureTotalSeconds",
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds",
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterHours",
+            "MeterMinutes",
+            "MeterSeconds",
+            "MeterHoursText",
+            "MeterMinutesText",
+            "MeterSecondsText"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "EnableMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinCustomMenu",
+          "item": "BANG-18",
+          "support": "supported",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SkinMenu",
+          "item": "BANG-18",
+          "support": "supported",
+          "why": "Menu bangs: !SkinMenu, !SkinCustomMenu, !Manage, !About, !TrayMenu",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "MeasureTarget"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasureGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "MeasureLua"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "MeasureLua"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "ContextAction4",
+          "what": "\"Skins/TimerNixie/TimeSettings.inc\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

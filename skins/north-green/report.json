@@ -1,0 +1,5495 @@
+{
+  "name": "North Green",
+  "version": "1.0.2",
+  "author": "brax64",
+  "rainmeter": "4.5.28.3936",
+  "support": "unsupported",
+  "skins": [
+    {
+      "file": "North Green\\Bar\\Bar.ini",
+      "support": "unsupported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "FreeDiskSpace_C"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "supported",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "NetworkIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "supported",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "NetworkOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "UsedRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "PSStartMenu",
+            "Size1",
+            "Size2",
+            "Size3",
+            "Size4",
+            "Size5",
+            "Size6",
+            "Size7"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "Hours",
+            "Sec",
+            "AMPM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WhoAmI",
+            "IP",
+            "Flag"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mSearchIcon",
+            "mFlagImage",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mSearchIcon",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AverageSize",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "NetworkIn",
+            "NetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Download",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Flag"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "FreeDiskSpace_C"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "m24hHour",
+            "m12hHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "Hours",
+            "Sec",
+            "AMPM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "mStartMenuIcon",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mBar",
+            "mBarPart1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "mThisPCButtonActive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonActive",
+            "mMusicButtonActive",
+            "mVideosButtonActive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "mBarPart2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "mBarPart2",
+            "mSearchIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "m24hHour",
+            "m12hHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "m24hHour",
+            "m12hHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDoubleClickAction",
+          "item": "MOUSE-2",
+          "support": "supported",
+          "why": "Double-click actions",
+          "sections": [
+            "mSettingsIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "mStartMenuIcon",
+            "mThisPCButtonActive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonActive",
+            "mMusicButtonActive",
+            "mVideosButtonActive",
+            "mDownloadsButtonActive",
+            "mSearchIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mFlagImage",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "mStartMenuIcon",
+            "mThisPCButtonActive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonActive",
+            "mMusicButtonActive",
+            "mVideosButtonActive",
+            "mDownloadsButtonActive",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "mStartMenuIcon",
+            "mThisPCButtonPassive",
+            "mDocumentsButtonPassive",
+            "mPicturesButtonPassive",
+            "mMusicButtonPassive",
+            "mVideosButtonPassive",
+            "mDownloadsButtonPassive",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "mRAMUsage",
+            "mCPUUsage"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "PSStartMenu",
+            "Size1",
+            "Size2",
+            "Size3",
+            "Size4",
+            "Size5",
+            "Size6",
+            "Size7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Program=PowerShell",
+          "item": "PLUG-10",
+          "support": "unsupported",
+          "why": "PowerShell does not exist here: RunCommand refuses to run it (error 103)",
+          "sections": [
+            "PSStartMenu"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Program~powershell",
+          "item": "PLUG-10",
+          "support": "degraded",
+          "why": "RunCommand: Program~powershell is not supported yet",
+          "sections": [
+            "PSStartMenu"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WhoAmI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RightMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "IP",
+            "Flag"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "UsedCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "mSettingsIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "PSStartMenu",
+            "UsedRAM",
+            "FreeDiskSpace_C",
+            "Size1",
+            "Size2",
+            "Size3",
+            "Size4",
+            "Size5",
+            "Size6",
+            "Size7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WhoAmI"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "WhoAmI",
+            "IP",
+            "Flag"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mSearchIcon",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mFlagImage",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mBar",
+            "mBarPart1",
+            "mBarPart2",
+            "mStartMenuIcon",
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive",
+            "m24hHour",
+            "m12hHour",
+            "mSearchIcon",
+            "mRAMUsage",
+            "mCPUUsage",
+            "mDiskDrive_CInfo",
+            "mIP",
+            "mFlagImage",
+            "mUPLOADPercent",
+            "mDOWNLOADPercent",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure, !PluginBang",
+          "sections": [
+            "mStartMenuIcon",
+            "mSearchIcon",
+            "mSettingsIcon",
+            "mInternetIcon",
+            "mSocialNetworkIcon",
+            "mMailIcon",
+            "mShutDown"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "mThisPCButtonPassive",
+            "mThisPCButtonActive",
+            "mDocumentsButtonPassive",
+            "mDocumentsButtonActive",
+            "mPicturesButtonPassive",
+            "mPicturesButtonActive",
+            "mMusicButtonPassive",
+            "mMusicButtonActive",
+            "mVideosButtonPassive",
+            "mVideosButtonActive",
+            "mDownloadsButtonPassive",
+            "mDownloadsButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "mSettingsIcon"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "Size1",
+            "Size2",
+            "Size3",
+            "Size4",
+            "Size5",
+            "Size6",
+            "Size7"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "RunCommand",
+          "item": null,
+          "support": "supported",
+          "why": "Runs through sh -c (Windows' cmd commands only where they are also sh commands; PowerShell is refused), once the user allows that skin that exact command in a prompt.",
+          "sections": [
+            "PSStartMenu"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "command",
+          "section": "PSStartMenu",
+          "option": "Parameter",
+          "what": "PowerShell -NoProfile -ExecutionPolicy Bypass -Command \"& '.\\StartMenu.ps1'\""
+        },
+        {
+          "kind": "launch",
+          "section": "mDocumentsButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{A8CDFF1C-4878-43be-B5FD-F8091C1C60D0}"
+        },
+        {
+          "kind": "launch",
+          "section": "mDownloadsButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{374DE290-123F-4565-9164-39C4925E467B}"
+        },
+        {
+          "kind": "launch",
+          "section": "mInternetIcon",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://google.com\""
+        },
+        {
+          "kind": "launch",
+          "section": "mMailIcon",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://mail.google.com/mail/\""
+        },
+        {
+          "kind": "launch",
+          "section": "mMusicButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{1CF1260C-4DD0-4ebb-811F-33C572699FDE}"
+        },
+        {
+          "kind": "launch",
+          "section": "mPicturesButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{3ADD1653-EB32-4cb0-BBD7-DFA0ABB5ACCA}"
+        },
+        {
+          "kind": "launch",
+          "section": "mSearchIcon",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{2559a1f8-21d7-11d4-bdaf-00c04f60b9f0}"
+        },
+        {
+          "kind": "launch",
+          "section": "mShutDown",
+          "option": "LeftMouseUpAction",
+          "what": "%windir%\\System32\\shutdown.exe -s -t 10"
+        },
+        {
+          "kind": "launch",
+          "section": "mShutDown",
+          "option": "RightMouseUpAction",
+          "what": "%windir%\\System32\\shutdown.exe -r -t 10"
+        },
+        {
+          "kind": "launch",
+          "section": "mSocialNetworkIcon",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://facebook.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "mThisPCButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{20D04FE0-3AEA-1069-A2D8-08002B30309D}"
+        },
+        {
+          "kind": "launch",
+          "section": "mVideosButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "Shell:::{A0953C92-50DC-43bf-BE83-3742FED03C9C}"
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Date\\Date.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureDay",
+            "MeasureMonth"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "supported",
+          "why": "String: Angle",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureDate",
+            "MeasureDay",
+            "MeasureMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "MeterDay"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureDay",
+            "MeasureMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterDate",
+            "MeterDay",
+            "MeterMonth"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Links\\Links.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterFacebookButtonPassive",
+            "MeterTwitterButtonPassive",
+            "MeterYouTubeButtonPassive",
+            "MeterBehanceButtonPassive",
+            "MeterGmailButtonPassive",
+            "MeterDeviantartButtonPassive",
+            "MeterRainmeterButtonPassive",
+            "MeterLifehackerButtonPassive",
+            "MeterUnsplashButtonPassive",
+            "Meter500pxButtonPassive",
+            "MeterNetflixButtonPassive",
+            "MeterSoundCloudButtonPassive",
+            "MeterRadionetButtonPassive",
+            "MeterInstagramButtonPassive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterLine",
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine",
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine",
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterMotoGPButtonPassive",
+            "MeterMotoGPButtonActive",
+            "MeterFacebookButtonPassive",
+            "MeterFacebookButtonActive",
+            "MeterTwitterButtonPassive",
+            "MeterTwitterButtonActive",
+            "MeterYouTubeButtonPassive",
+            "MeterYouTubeButtonActive",
+            "MeterBehanceButtonPassive",
+            "MeterBehanceButtonActive",
+            "MeterGmailButtonPassive",
+            "MeterGmailButtonActive",
+            "MeterDeviantartButtonPassive",
+            "MeterDeviantartButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterLifehackerButtonPassive",
+            "MeterLifehackerButtonActive",
+            "MeterUnsplashButtonPassive",
+            "MeterUnsplashButtonActive",
+            "Meter500pxButtonPassive",
+            "Meter500pxButtonActive",
+            "MeterNetflixButtonPassive",
+            "MeterNetflixButtonActive",
+            "MeterSoundCloudButtonPassive",
+            "MeterSoundCloudButtonActive",
+            "MeterRadionetButtonPassive",
+            "MeterRadionetButtonActive",
+            "MeterInstagramButtonPassive",
+            "MeterInstagramButtonActive"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Meter500pxButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://500px.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterBehanceButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.behance.net/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterDeviantartButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.deviantart.com/popular-24-hours/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterFacebookButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://facebook.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterGmailButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://mail.google.com/mail/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterInstagramButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.instagram.com\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterLifehackerButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://lifehacker.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterMotoGPButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"http://www.motogp.com/en\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterNetflixButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.netflix.com/browse\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRadionetButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.radio.net/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRainmeterButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.rainmeter.net/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSoundCloudButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://soundcloud.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTwitterButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://twitter.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterUnsplashButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://unsplash.com/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterYouTubeButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"https://www.youtube.com/\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Player\\Player.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTimeLeft",
+            "MeasureTimeLeftMin",
+            "MeasureTimeLeftSec"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist",
+            "MeasureCover",
+            "MeasureTrack",
+            "MeasureAlbum",
+            "MeasurePosition",
+            "MeasureDuration",
+            "MeasureProgress",
+            "MeasureStateButton"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterProgress"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterCover",
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum",
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "MeterProgress"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureTimeLeft",
+            "MeasureTimeLeftMin",
+            "MeasureTimeLeftSec"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterProgress",
+            "MeterCover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterProgress",
+            "MeterTimeLeft",
+            "MeterAlbum",
+            "MeterCover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist",
+            "MeasureCover",
+            "MeasureTrack",
+            "MeasureAlbum",
+            "MeasurePosition",
+            "MeasureDuration",
+            "MeasureProgress",
+            "MeasureStateButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureTimeLeftSec"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterProgress",
+            "MeterCover"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureArtist",
+            "MeasureTimeLeftSec",
+            "MeasureStateButton"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterTimeLeft",
+            "MeterAlbum"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterProgress",
+            "MeterAlbum",
+            "MeterCover",
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterProgress",
+            "MeterTimeLeft",
+            "MeterAlbum",
+            "MeterCover",
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterArtist",
+            "MeterTrack",
+            "MeterProgress",
+            "MeterTimeLeft",
+            "MeterAlbum",
+            "MeterCover",
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure, !PluginBang",
+          "sections": [
+            "MeterPlayPause"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "supported",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "MeasurePlayer",
+            "MeasureArtist",
+            "MeasureCover",
+            "MeasureTrack",
+            "MeasureAlbum",
+            "MeasurePosition",
+            "MeasureDuration",
+            "MeasureProgress",
+            "MeasureStateButton"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Programs\\Programs.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterChromeButtonActive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterChromeButtonActive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterChromeButtonActive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterTorButtonPassive",
+            "MeterExcelButtonPassive",
+            "MeterNotepad++ButtonPassive",
+            "MeteriTunesButtonPassive",
+            "MeterSkypeButtonPassive",
+            "MeterCCleanerButtonPassive",
+            "MeterGimp2ButtonPassive",
+            "MeterPaintButtonPassive",
+            "MeterRainmeterButtonPassive",
+            "MeterKasperskyButtonPassive",
+            "MeterTelegramButtonPassive",
+            "MeterSDScanButtonPassive",
+            "MeterTaskManagerButtonPassive",
+            "Meter15ButtonPassive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterLine",
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine",
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLine",
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterChromeButtonPassive",
+            "MeterChromeButtonActive",
+            "MeterTorButtonPassive",
+            "MeterTorButtonActive",
+            "MeterExcelButtonPassive",
+            "MeterExcelButtonActive",
+            "MeterNotepad++ButtonPassive",
+            "MeterNotepad++ButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterSkypeButtonPassive",
+            "MeterSkypeButtonActive",
+            "MeterCCleanerButtonPassive",
+            "MeterCCleanerButtonActive",
+            "MeterGimp2ButtonPassive",
+            "MeterGimp2ButtonActive",
+            "MeterPaintButtonPassive",
+            "MeterPaintButtonActive",
+            "MeterRainmeterButtonPassive",
+            "MeterRainmeterButtonActive",
+            "MeterKasperskyButtonPassive",
+            "MeterKasperskyButtonActive",
+            "MeterTelegramButtonPassive",
+            "MeterTelegramButtonActive",
+            "MeterSDScanButtonPassive",
+            "MeterSDScanButtonActive",
+            "MeterTaskManagerButtonPassive",
+            "MeterTaskManagerButtonActive",
+            "Meter15ButtonPassive",
+            "Meter15ButtonActive"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterCCleanerButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\CCleaner\\CCleaner64.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterChromeButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterExcelButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\EXCEL.EXE\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterGimp2ButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\GIMP 2\\bin\\gimp-2.10.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterKasperskyButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Kaspersky Lab\\Kaspersky Internet Security 17.0.0 (1)\\avpui.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterNotepad++ButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Notepad++\\notepad++.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterPaintButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\WINDOWS\\System32\\mspaint.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterRainmeterButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\Rainmeter\\Rainmeter.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSDScanButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Spybot - Search & Destroy 2\\SDScan.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterSkypeButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTaskManagerButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\WINDOWS\\System32\\taskmgr.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTelegramButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\ecarp\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTorButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Users\\ecarp\\Desktop\\Tor Browser\\Browser\\firefox.exe\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeteriTunesButtonActive",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\Program Files\\iTunes\\iTunes.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Quotes\\Quotes.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Script",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureQuote"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterLineSeparator"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLineSeparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterNarratorIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDoubleClickAction",
+          "item": "MOUSE-2",
+          "support": "supported",
+          "why": "Double-click actions",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ScriptFile",
+          "item": "MEAS-10",
+          "support": "supported",
+          "why": "Script (Lua)",
+          "sections": [
+            "MeasureQuote"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterLineSeparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "MeasureQuote"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterLineSeparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterLineSeparator"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterLineSeparator",
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterNarratorIcon",
+            "MeterLineSeparator",
+            "MeterQuote",
+            "MeterAuthor"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:Bang",
+          "item": "LUA-2",
+          "support": "supported",
+          "why": "SKIN:Bang",
+          "sections": [
+            "MeasureQuote"
+          ]
+        },
+        {
+          "kind": "lua",
+          "name": "SKIN:GetVariable",
+          "item": "LUA-4",
+          "support": "supported",
+          "why": "SKIN:GetVariable, ReplaceVariables, ParseFormula, MakePathAbsolute",
+          "sections": [
+            "MeasureQuote"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "Rainmeter",
+          "option": "LeftMouseDoubleClickAction",
+          "what": "\"Skins/North Green/Quotes/ListOfQuotes.txt\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Settings\\Settings.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput2",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLocationCode"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "supported",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterSettingsBg",
+            "MeterSettingsBg2",
+            "MeterLine",
+            "MeterLine2",
+            "MeterInputBg",
+            "MeterTranslateBg",
+            "MeterLocationBg",
+            "Meter24hClockBg",
+            "Meter12hClockBg",
+            "MeterCelsiusBg",
+            "MeterFahrenheitBg",
+            "MeterCloseBg"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterLocationCode",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontWeight",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterLocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterLocationCode",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterCode2",
+            "MeterTranslateButton",
+            "MeterCode",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterMediaMonkeyButtonPassive",
+            "MeteriTunesButtonPassive",
+            "MeterWMPButtonPassive",
+            "MeterWinampButtonPassive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterAIMPButtonPassive",
+            "MeterMusicBeeButtonPassive",
+            "Meter24hPassive",
+            "Meter12hPassive",
+            "MeterCelsiusPassive",
+            "MeterFahrenheitPassive",
+            "MeterCloseButtonPassive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeterInput2",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Shape",
+          "item": "METER-27",
+          "support": "supported",
+          "why": "Shape: Rectangle, Ellipse, Line",
+          "sections": [
+            "MeterSettingsBg",
+            "MeterSettingsBg2",
+            "MeterLine",
+            "MeterLine2",
+            "MeterInputBg",
+            "MeterTranslateBg",
+            "MeterLocationBg",
+            "Meter24hClockBg",
+            "Meter12hClockBg",
+            "MeterCelsiusBg",
+            "MeterFahrenheitBg",
+            "MeterCloseBg"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterTranslateButton",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "MeterCode2",
+            "MeterTranslateButton",
+            "MeterLocationCode",
+            "MeterCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLocationCode"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterSettingsBg",
+            "MeterSettingsBg2",
+            "MeterLine",
+            "MeterLine2",
+            "MeterInputBg",
+            "MeterTranslateBg",
+            "MeterLocationBg",
+            "Meter24hClockBg",
+            "Meter12hClockBg",
+            "MeterCelsiusBg",
+            "MeterFahrenheitBg",
+            "MeterCloseBg",
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterLocationCode",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterSettingsBg",
+            "MeterSettingsBg2",
+            "MeterLine",
+            "MeterLine2",
+            "MeterInputBg",
+            "MeterTranslateBg",
+            "MeterLocationBg",
+            "Meter24hClockBg",
+            "Meter12hClockBg",
+            "MeterCelsiusBg",
+            "MeterFahrenheitBg",
+            "MeterCloseBg",
+            "MeterSettingsText",
+            "MeterLanguage",
+            "MeterCode2",
+            "MeterInstructionText",
+            "MeterTranslateButton",
+            "MeterLocationFind",
+            "MeterLocationCode",
+            "MeterWeatherCode",
+            "MeterCode",
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure, !PluginBang",
+          "sections": [
+            "MeterCode2",
+            "MeterCode"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "DeactivateConfig",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Refresh",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "RefreshApp",
+          "item": "BANG-11",
+          "support": "supported",
+          "why": "Configs: !ActivateConfig, !DeactivateConfig, !ToggleConfig, !RefreshApp",
+          "sections": [
+            "MeterInput2",
+            "MeterInput"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MeterMediaMonkeyButtonPassive",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonPassive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonPassive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonPassive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonPassive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonPassive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonPassive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hPassive",
+            "Meter24hActive",
+            "Meter12hPassive",
+            "Meter12hActive",
+            "MeterCelsiusPassive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitPassive",
+            "MeterFahrenheitActive",
+            "MeterCloseButtonPassive",
+            "MeterCloseButtonActive"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "WriteKeyValue",
+          "item": "BANG-12",
+          "support": "supported",
+          "why": "!WriteKeyValue",
+          "sections": [
+            "MeterInput2",
+            "MeterInput",
+            "MeterMediaMonkeyButtonActive",
+            "MeteriTunesButtonActive",
+            "MeterWMPButtonActive",
+            "MeterWinampButtonActive",
+            "MeterFoobar2000ButtonActive",
+            "MeterAIMPButtonActive",
+            "MeterMusicBeeButtonActive",
+            "Meter24hActive",
+            "Meter12hActive",
+            "MeterCelsiusActive",
+            "MeterFahrenheitActive"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "InputText",
+          "item": null,
+          "support": "supported",
+          "why": "An edit box over the skin that takes the keyboard while it is open (D79), with key repeat, input methods (text-input-v3), copy and paste through the desktop clipboard, undo, word moves and clicks that place the caret; no right-click edit menu (D139).",
+          "sections": [
+            "MeterInput2",
+            "MeterInput"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterLocationCode",
+          "option": "LeftMouseDownAction",
+          "what": "\"https://weather.codes/\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTranslateButton",
+          "option": "LeftMouseUpAction",
+          "what": "\"Skins/North Green/@Resources\\Language\\YourLanguage.inc\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Visualizer\\Visualizer.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAudio"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Line",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureAudio"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterLineBeat",
+            "MeterLineBeat2"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "AudioLevel",
+          "item": null,
+          "support": "supported",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names; a Windows device ID reads the default device.",
+          "sections": [
+            "MeasureAudio"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Volume\\VolumeControl.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureVolumeMute"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureVolume"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "MeasureVolumeMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureVolumeMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MiddleMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollDownAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseScrollUpAction",
+          "item": "MOUSE-4",
+          "support": "supported",
+          "why": "Scroll up, down, left and right actions",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureVolume"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExpSubstitute",
+          "item": "MEAS-17",
+          "support": "supported",
+          "why": "RegExpSubstitute (PCRE)",
+          "sections": [
+            "MeasureVolumeMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureVolumeMute"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ToolTipText",
+          "item": "METER-8",
+          "support": "supported",
+          "why": "Tooltips: ToolTipText, ToolTipTitle, ToolTipIcon, ToolTipWidth, ToolTipHidden",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure, !PluginBang",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Update",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "VolumeLevel"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "Win7AudioPlugin",
+          "item": null,
+          "support": "supported",
+          "why": "The default output's volume, mute and name, and its bangs, through WirePlumber's wpctl; read again when PipeWire reports a change.",
+          "sections": [
+            "MeasureVolume"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    },
+    {
+      "file": "North Green\\Weather Forecast\\Weather Forecast.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "PingPong"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Loop",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "IconLoop"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Current",
+            "TempUnit",
+            "Location",
+            "WeatherTemp",
+            "WeatherCond",
+            "WeatherIcons"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "mLocationIcon",
+            "mCurrentIcon"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AccurateText",
+          "item": "SKIN-22",
+          "support": "supported",
+          "why": "AccurateText accepted",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "mLocationIcon",
+            "mCurrentIcon",
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ClipString",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "mCurrentIcon",
+            "mCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicWindowSize",
+          "item": "SKIN-3",
+          "support": "supported",
+          "why": "DynamicWindowSize, SkinWidth, SkinHeight",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "EndValue",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "IconLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfCondition",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "PingPong"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfTrueAction",
+          "item": "MEAS-19",
+          "support": "supported",
+          "why": "IfCondition, IfTrueAction, IfFalseAction, IfConditionMode",
+          "sections": [
+            "PingPong"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "mLocationIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Increment",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "IconLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlinePattern",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "mCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InlineSetting",
+          "item": "METER-15",
+          "support": "supported",
+          "why": "String: InlineSetting and InlinePattern, complete",
+          "sections": [
+            "mCurrentTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "mCurrentIcon",
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Path",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "mCurrentIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Current"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartValue",
+          "item": "MEAS-9",
+          "support": "supported",
+          "why": "Loop",
+          "sections": [
+            "IconLoop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "TempUnit",
+            "Location",
+            "WeatherTemp",
+            "WeatherCond",
+            "WeatherIcons"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "TempUnit",
+            "WeatherCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "mLocationIcon"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Current"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "Current",
+            "TempUnit",
+            "Location",
+            "WeatherTemp",
+            "WeatherCond",
+            "WeatherIcons"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mLocationIcon",
+            "mCurrentIcon",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mLocationIcon",
+            "mCurrentIcon",
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "mLocationIcon",
+            "mCurrentIcon",
+            "mCurrentLocation",
+            "mCurrentTemp",
+            "mCurrentCond"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "PingPong"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeasure",
+          "item": "BANG-5",
+          "support": "supported",
+          "why": "Measure control: Enable, Disable, Toggle, Pause, Unpause, TogglePause, Update",
+          "sections": [
+            "PingPong"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

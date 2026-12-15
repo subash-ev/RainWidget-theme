@@ -1,0 +1,1136 @@
+{
+  "name": "Keywork Clock",
+  "version": "1.1.0",
+  "author": "injust29",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "CoheedClock\\cambria.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "c1",
+            "cAdvanced",
+            "cWeekDayN",
+            "cSec",
+            "cSecRot",
+            "cMin",
+            "cMinRot",
+            "cHour",
+            "cHourRot"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "mRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp",
+            "mBatt"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mHour24",
+            "mMin",
+            "mSec",
+            "mDayOfYear",
+            "mWeekDay",
+            "mWeekDayN",
+            "mDate",
+            "mMonth",
+            "mMonthN"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "HoverToggle",
+            "TriangleBG"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Angle",
+          "item": "METER-14",
+          "support": "supported",
+          "why": "String: Angle",
+          "sections": [
+            "LabelBarLeft",
+            "LabelBarRight"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "TriangleBG",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarColor",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Blur",
+          "item": "PLAT-1",
+          "support": "supported",
+          "why": "COSMIC (layer-shell, blur, toplevel info)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BlurRegion",
+          "item": "PLAT-1",
+          "support": "supported",
+          "why": "COSMIC (layer-shell, blur, toplevel info)",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "mHour",
+            "mHour24",
+            "mMin",
+            "mSec",
+            "mDayOfYear",
+            "mWeekDay",
+            "mWeekDayN",
+            "mDate",
+            "mMonth",
+            "mMonthN"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "c1",
+            "cAdvanced",
+            "cWeekDayN",
+            "cSec",
+            "cSecRot",
+            "cMin",
+            "cMinRot",
+            "cHour",
+            "cHourRot"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "HoverToggle",
+            "SmallRing1",
+            "SmallRing2",
+            "SmallRing3",
+            "CenterRing",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "TriangleBG",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cAdvanced"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "cAdvanced"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "TriangleBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "TriangleBG"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayOfYear",
+            "cWeekDayN",
+            "mDate",
+            "mMonthN",
+            "cSec",
+            "cMin",
+            "cHour",
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeterStyle",
+          "item": "INI-12",
+          "support": "supported",
+          "why": "MeterStyle: several styles, inheritance and override order",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mDayOfYear",
+            "cWeekDayN",
+            "mDate",
+            "mMonthN",
+            "cSec",
+            "cMin",
+            "cHour",
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Percentual",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "LabelCenter",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "mTemp",
+            "mBatt"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Processor",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "mCPU"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "MainRing1",
+            "MainRing2",
+            "MainRing3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TransformationMatrix",
+          "item": "METER-6",
+          "support": "supported",
+          "why": "TransformationMatrix",
+          "sections": [
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mDrive"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "TriangleBG",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "TriangleBG",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "HoverToggle",
+            "SmallRingBG1",
+            "SmallRing1",
+            "SmallRingBG2",
+            "SmallRing2",
+            "SmallRingBG3",
+            "SmallRing3",
+            "MainRingBG1",
+            "MainRing1",
+            "MainRingBG2",
+            "MainRing2",
+            "MainRingBG3",
+            "MainRing3",
+            "CenterRingBG",
+            "CenterRing",
+            "TriangleBG",
+            "BarLeft1",
+            "BarLeft2",
+            "BarRight1",
+            "BarRight2",
+            "BarCenter1",
+            "BarCenter2",
+            "LabelSmall1",
+            "LabelSmall2",
+            "LabelMain2",
+            "LabelMain3",
+            "LabelMain1",
+            "LabelSmall3",
+            "LabelCenter",
+            "LabelCenterSub",
+            "LabelBarLeft",
+            "LabelBarRight",
+            "LabelBarCenter"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "HideMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "cAdvanced",
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ShowMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "HoverToggle"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "MSIAfterburner",
+          "item": null,
+          "support": "supported",
+          "why": "Graphics card, processor and memory readings from amdgpu and i915 sysfs, hwmon, NVML and /proc, by DataSource name or SourceId. Frame data and the sources Linux has no reading for stay 0 and are logged.",
+          "sections": [
+            "mTemp"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "supported",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "mBatt"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

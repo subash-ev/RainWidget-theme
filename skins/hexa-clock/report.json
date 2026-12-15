@@ -1,0 +1,370 @@
+{
+  "name": "Hexa Clock",
+  "version": "1.0.0",
+  "author": "musthaf9",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "Hexa_Clock\\Clock.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTimex",
+            "MeasureTimeampm",
+            "MeasureTimeM"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Button",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "Hexa"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockBackground"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Rotator",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "ClockBackground",
+            "MeterTimeampm",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ButtonImage",
+          "item": "METER-25",
+          "support": "supported",
+          "why": "Button",
+          "sections": [
+            "Hexa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "supported",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTime",
+            "MeasureTimeampm",
+            "MeasureTimeM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "ClockBackground"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "ClockBackground",
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "Hexa"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm",
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetX",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "OffsetY",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "supported",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-24",
+          "support": "supported",
+          "why": "Rotator",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hexa",
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm",
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Hexa",
+            "MeterTime",
+            "MeterTimeM",
+            "MeterTimeampm",
+            "NeedleHours",
+            "NeedleMinutes",
+            "NeedleSecondes"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

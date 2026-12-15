@@ -1,0 +1,661 @@
+{
+  "name": "Pop Menu",
+  "version": "1.0.0",
+  "author": "filipbaotic",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "pop menu\\dark.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterPop"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterTitle1",
+          "option": "LeftMouseUpAction",
+          "what": "\"::{20d04fe0-3aea-1069-a2d8-08002b30309d}\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle2",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:DocumentsLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle3",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:PicturesLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle4",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:MusicLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\\\Users\\Filip\\Downloads\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle6",
+          "option": "LeftMouseUpAction",
+          "what": "\"::{645FF040-5081-101B-9F08-00AA002F954E}\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle7",
+          "option": "LeftMouseUpAction",
+          "what": "\"chrome.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "pop menu\\light.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop",
+            "MeterMenu",
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetOption",
+          "item": "BANG-2",
+          "support": "supported",
+          "why": "!SetOption",
+          "sections": [
+            "MeterTitle1",
+            "MeterTitle2",
+            "MeterTitle3",
+            "MeterTitle4",
+            "MeterTitle5",
+            "MeterTitle6",
+            "MeterTitle7"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "ToggleMeterGroup",
+          "item": "BANG-15",
+          "support": "supported",
+          "why": "…Group variants of meter, measure, option and variable bangs",
+          "sections": [
+            "MeterPop"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "MeterTitle1",
+          "option": "LeftMouseUpAction",
+          "what": "\"::{20d04fe0-3aea-1069-a2d8-08002b30309d}\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle2",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:DocumentsLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle3",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:PicturesLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle4",
+          "option": "LeftMouseUpAction",
+          "what": "\"shell:MusicLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle5",
+          "option": "LeftMouseUpAction",
+          "what": "\"C:\\\\Users\\Filip\\Downloads\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle6",
+          "option": "LeftMouseUpAction",
+          "what": "\"::{645FF040-5081-101B-9F08-00AA002F954E}\""
+        },
+        {
+          "kind": "launch",
+          "section": "MeterTitle7",
+          "option": "LeftMouseUpAction",
+          "what": "\"chrome.exe\""
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "pop menu\\white\\menu.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterPop"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

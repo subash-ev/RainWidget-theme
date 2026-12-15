@@ -3,7 +3,7 @@
   "version": "3.0.1",
   "author": "hmn",
   "rainmeter": "4.5.28.3936",
-  "support": "degraded",
+  "support": "supported",
   "skins": [
     {
       "file": "HMNmeter2\\NetworkMeter\\Config\\Settings.ini",
@@ -1937,7 +1937,7 @@
     },
     {
       "file": "HMNmeter2\\NetworkMeter\\Network Meter.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -2131,16 +2131,6 @@
         },
         {
           "kind": "option",
-          "name": "!ResetStats",
-          "item": "MEAS-5",
-          "support": "degraded",
-          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: !ResetStats is not supported yet",
-          "sections": [
-            "MeterRefreshTotalButtonMouseRegion"
-          ]
-        },
-        {
-          "kind": "option",
           "name": "AccurateText",
           "item": "SKIN-22",
           "support": "supported",
@@ -2267,21 +2257,6 @@
           "item": "MEAS-5",
           "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
-          "sections": [
-            "MeasureNetInEthernetTotal",
-            "MeasureNetInWirelessTotal",
-            "MeasureNetInBroadbandTotal",
-            "MeasureNetOutEthernetTotal",
-            "MeasureNetOutWirelessTotal",
-            "MeasureNetOutBroadbandTotal"
-          ]
-        },
-        {
-          "kind": "option",
-          "name": "Cumulative=1",
-          "item": "MEAS-5",
-          "support": "degraded",
-          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Cumulative=1 is not supported yet",
           "sections": [
             "MeasureNetInEthernetTotal",
             "MeasureNetInWirelessTotal",
@@ -2846,19 +2821,6 @@
             "MeasureNetOutWirelessTotal",
             "MeasureNetOutBroadband",
             "MeasureNetOutBroadbandTotal"
-          ]
-        },
-        {
-          "kind": "option",
-          "name": "Interface!=Best|0|1|2|3|4|5|6|7|8|9",
-          "item": "MEAS-5",
-          "support": "degraded",
-          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Interface!=Best|0|1|2|3|4|5|6|7|8|9 is not supported yet",
-          "sections": [
-            "MeasureNetInEthernet",
-            "MeasureNetInEthernetTotal",
-            "MeasureNetOutEthernet",
-            "MeasureNetOutEthernetTotal"
           ]
         },
         {
@@ -3925,7 +3887,7 @@
     },
     {
       "file": "HMNmeter2\\NetworkMeter\\info\\NetworkMeterInfo.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -4170,18 +4132,6 @@
           "item": "MEAS-5",
           "support": "supported",
           "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
-          "sections": [
-            "MeasureNetInEthernetTotal",
-            "MeasureNetInWirelessTotal",
-            "MeasureNetInBroadbandTotal"
-          ]
-        },
-        {
-          "kind": "option",
-          "name": "Cumulative=1",
-          "item": "MEAS-5",
-          "support": "degraded",
-          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Cumulative=1 is not supported yet",
           "sections": [
             "MeasureNetInEthernetTotal",
             "MeasureNetInWirelessTotal",
@@ -4688,17 +4638,6 @@
             "MeasureNetInWirelessTotal",
             "MeasureNetInBroadband",
             "MeasureNetInBroadbandTotal"
-          ]
-        },
-        {
-          "kind": "option",
-          "name": "Interface!=Best|0|1|2|3|4|5|6|7|8|9",
-          "item": "MEAS-5",
-          "support": "degraded",
-          "why": "NetIn, NetOut, NetTotal, per interface and cumulative: Interface!=Best|0|1|2|3|4|5|6|7|8|9 is not supported yet",
-          "sections": [
-            "MeasureNetInEthernet",
-            "MeasureNetInEthernetTotal"
           ]
         },
         {

@@ -1,0 +1,585 @@
+{
+  "name": "Animated Corner Clock",
+  "version": "0.1.0",
+  "author": "TheMelonLord1636",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "Corner Clock\\Corner Clock.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureState",
+            "OpenClose"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "RoundBack",
+            "StringClock",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "MEAS-23",
+          "support": "supported",
+          "why": "DynamicVariables on measures",
+          "sections": [
+            "OpenClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DynamicVariables",
+          "item": "INI-16",
+          "support": "supported",
+          "why": "DynamicVariables re-resolve options every update",
+          "sections": [
+            "RoundBack",
+            "StringClock",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Group",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageAlpha",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageTint",
+          "item": "METER-17",
+          "support": "supported",
+          "why": "Image: ImageTint, ImageAlpha, Greyscale, ColorMatrix",
+          "sections": [
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseUpAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MaxValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "StringClock",
+            "RoundHours",
+            "RoundMinutes",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MinValue",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureHours",
+            "MeasureMinutes",
+            "MeasureSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseLeaveAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "RoundBack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MouseOverAction",
+          "item": "MOUSE-5",
+          "support": "supported",
+          "why": "MouseOverAction and MouseLeaveAction",
+          "sections": [
+            "RoundBack"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureState",
+            "OpenClose"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringCase",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureState"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "StringClock"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RoundBack",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RoundBack",
+            "StringClock",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "RoundBack",
+            "StringClock",
+            "RoundHoursBack",
+            "RoundHours",
+            "RoundMinutesBack",
+            "RoundMinutes",
+            "RoundSecondsBack",
+            "RoundSeconds",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "CommandMeasure",
+          "item": "BANG-6",
+          "support": "supported",
+          "why": "!CommandMeasure, !PluginBang",
+          "sections": [
+            "RoundBack",
+            "MusicPlayPause",
+            "MusicNext",
+            "MusicPrevious"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "Redraw",
+          "item": "BANG-7",
+          "support": "supported",
+          "why": "!Redraw, !Update, !Refresh",
+          "sections": [
+            "MusicPlayPause"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "UpdateMeter",
+          "item": "BANG-4",
+          "support": "supported",
+          "why": "!ShowMeter, !HideMeter, !ToggleMeter, !MoveMeter, !UpdateMeter",
+          "sections": [
+            "MusicPlayPause"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "ActionTimer",
+          "item": null,
+          "support": "supported",
+          "why": "Lists of actions with waits between them, timed by the engine's event loop.",
+          "sections": [
+            "OpenClose"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "NowPlaying",
+          "item": null,
+          "support": "supported",
+          "why": "Media players through MPRIS over D-Bus; Windows player names follow the playing player. Covers embedded in tags, lyrics and SetRating are not supported.",
+          "sections": [
+            "MeasureState"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

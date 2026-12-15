@@ -1,0 +1,478 @@
+{
+  "name": "Simplistic Bar",
+  "version": "1.0.0",
+  "author": "twistlemon",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "Menu panel\\menu.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHour"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Uptime",
+          "item": "MEAS-7",
+          "support": "supported",
+          "why": "Uptime",
+          "sections": [
+            "mUptime"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "Taskbar",
+            "SHORTCUT1",
+            "SHORTCUT2",
+            "SHORTCUT3",
+            "SHORTCUT4",
+            "SHORTCUT5",
+            "SHORTCUT6",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Taskbar",
+            "SHORTCUT1",
+            "SHORTCUT2",
+            "SHORTCUT3",
+            "SHORTCUT4",
+            "SHORTCUT5",
+            "SHORTCUT6",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "MeasureWeatherRSS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "Background",
+            "Taskbar"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LeftMouseDownAction",
+          "item": "MOUSE-1",
+          "support": "supported",
+          "why": "Left, right and middle button up/down actions",
+          "sections": [
+            "SHORTCUT1",
+            "SHORTCUT2",
+            "SHORTCUT3",
+            "SHORTCUT4",
+            "SHORTCUT5",
+            "SHORTCUT6",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTemp",
+            "UpTime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "SolidColor",
+          "item": "METER-2",
+          "support": "supported",
+          "why": "Background: SolidColor, SolidColor2, GradientAngle, BevelType",
+          "sections": [
+            "SHORTCUT1",
+            "SHORTCUT2",
+            "SHORTCUT3",
+            "SHORTCUT4",
+            "SHORTCUT5",
+            "SHORTCUT6",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "UpTime",
+            "MeterHour"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "mUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "TextShortcut1",
+            "TextShortcut2",
+            "TextShortcut3",
+            "TextShortcut4",
+            "TextShortcut5",
+            "TextShortcut6",
+            "TextShortcut7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "mUptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Taskbar",
+            "SHORTCUT1",
+            "SHORTCUT2",
+            "SHORTCUT3",
+            "SHORTCUT4",
+            "SHORTCUT5",
+            "SHORTCUT6",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Taskbar",
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "SHORTCUT1",
+            "TextShortcut2",
+            "SHORTCUT2",
+            "TextShortcut3",
+            "SHORTCUT3",
+            "TextShortcut4",
+            "SHORTCUT4",
+            "TextShortcut5",
+            "SHORTCUT5",
+            "TextShortcut6",
+            "SHORTCUT6",
+            "TextShortcut7",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "Background",
+            "Taskbar",
+            "MeterTemp",
+            "UpTime",
+            "MeterHour",
+            "TextShortcut1",
+            "SHORTCUT1",
+            "TextShortcut2",
+            "SHORTCUT2",
+            "TextShortcut3",
+            "SHORTCUT3",
+            "TextShortcut4",
+            "SHORTCUT4",
+            "TextShortcut5",
+            "SHORTCUT5",
+            "TextShortcut6",
+            "SHORTCUT6",
+            "TextShortcut7",
+            "SHORTCUT7"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "supported",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent come from rainwidget.ini. HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWeatherRSS",
+            "MeasureWeatherTemp"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "kind": "launch",
+          "section": "SHORTCUT1",
+          "option": "LeftMouseDownAction",
+          "what": "\"::{20D04FE0-3AEA-1069-A2D8-08002B30309D}\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT2",
+          "option": "LeftMouseDownAction",
+          "what": "\"shell:Libraries\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT3",
+          "option": "LeftMouseDownAction",
+          "what": "\"http://google.com\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT4",
+          "option": "LeftMouseDownAction",
+          "what": "\"shell:MusicLibrary\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT5",
+          "option": "LeftMouseDownAction",
+          "what": "\"::{21EC2020-3AEA-1069-A2DD-08002b30309d}\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT6",
+          "option": "LeftMouseDownAction",
+          "what": "\"::{645FF040-5081-101B-9F08-00AA002F954E}\""
+        },
+        {
+          "kind": "launch",
+          "section": "SHORTCUT7",
+          "option": "LeftMouseDownAction",
+          "what": "\"rundll32.exe user32.dll LockWorkStation\""
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

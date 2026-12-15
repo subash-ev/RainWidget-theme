@@ -1,0 +1,946 @@
+{
+  "name": "Morphed",
+  "version": "1.1.0",
+  "author": "Taichou-Henk",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "Morphed\\System.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "CPU",
+          "item": "MEAS-2",
+          "support": "supported",
+          "why": "CPU: total and per processor",
+          "sections": [
+            "MeasureCPU"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Calc",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "FreeDiskSpace",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD1x",
+            "MeasureLabelHDD1",
+            "MeasureTotalHDD1"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetIn",
+          "item": "MEAS-5",
+          "support": "supported",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetIn"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "NetOut",
+          "item": "MEAS-5",
+          "support": "supported",
+          "why": "NetIn, NetOut, NetTotal, per interface and cumulative",
+          "sections": [
+            "MeasureNetOut"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "PhysicalMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "UsedRAM",
+            "TotalRAM"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureUser",
+            "MeasureOS",
+            "CPUSpeed",
+            "MeasureWANIP",
+            "SSID",
+            "Strength"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "SwapMemory",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "MeasureSWAP",
+            "TotalSWAP"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "Uptime",
+          "item": "MEAS-7",
+          "support": "supported",
+          "why": "Uptime",
+          "sections": [
+            "Uptime"
+          ]
+        },
+        {
+          "kind": "measure",
+          "name": "WebParser",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureVersion"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Bar",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CPUT",
+            "RAMT",
+            "HDDT",
+            "WIFIT1"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "BG",
+            "User",
+            "Glow",
+            "Frame",
+            "CPU1",
+            "CPUF",
+            "RAMT1",
+            "RAMF",
+            "HDD1",
+            "HDDF",
+            "WIFIT"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Line",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "User",
+            "Glow",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "WIFIT",
+            "wifi",
+            "MeterNetworkIn",
+            "MeterNetworkOut",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "RAM%",
+            "HDD%",
+            "WifiUpValue",
+            "WifiDownValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AutoScale",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarImage",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CPUT",
+            "RAMT",
+            "HDDT",
+            "WIFIT1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BarOrientation",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CPUT",
+            "RAMT",
+            "HDDT",
+            "WIFIT1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Drive",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD1x",
+            "MeasureLabelHDD1",
+            "MeasureTotalHDD1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Flip",
+          "item": "METER-20",
+          "support": "supported",
+          "why": "Bar: BarColor, BarImage, BarOrientation, BarBorder, Flip",
+          "sections": [
+            "CPUT",
+            "RAMT",
+            "HDDT",
+            "WIFIT1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontEffectColor",
+          "item": "METER-12",
+          "support": "supported",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-7",
+          "support": "supported",
+          "why": "Uptime",
+          "sections": [
+            "Uptime"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Formula",
+          "item": "MEAS-1",
+          "support": "supported",
+          "why": "Calc: Formula and random-number options",
+          "sections": [
+            "MeasureRAM"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "User",
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfAboveValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualAction",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "IfEqualValue",
+          "item": "MEAS-18",
+          "support": "supported",
+          "why": "IfAboveValue, IfBelowValue, IfEqualValue and their actions",
+          "sections": [
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "BG",
+            "User",
+            "Glow",
+            "Frame",
+            "CPU1",
+            "CPUF",
+            "RAMT1",
+            "RAMF",
+            "HDD1",
+            "HDDF",
+            "WIFIT"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "MeasureHDD1",
+            "MeasureHDD1x"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Label",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureLabelHDD1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineCount",
+          "item": "METER-22",
+          "support": "supported",
+          "why": "Line",
+          "sections": [
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPUT",
+            "CPU%",
+            "RAMT",
+            "RAM%",
+            "HDDT",
+            "HDD%",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "WIFIT1",
+            "wifi",
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "NumOfDecimals",
+          "item": "METER-13",
+          "support": "supported",
+          "why": "String: NumOfDecimals, AutoScale, Percentual, Scale",
+          "sections": [
+            "WifiUpValue",
+            "WifiDownValue"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Plugin",
+          "item": "MEAS-12",
+          "support": "supported",
+          "why": "Plugin measures resolved through the alias registry",
+          "sections": [
+            "MeasureUser",
+            "MeasureOS",
+            "CPUSpeed",
+            "MeasureWANIP",
+            "SSID",
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Postfix",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "wifi"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RegExp",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "RAM%",
+            "HDD%",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringEffect",
+          "item": "METER-12",
+          "support": "supported",
+          "why": "String: StringEffect and FontEffectColor",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringIndex",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "Name",
+            "OS",
+            "Time",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "wifi",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureLabelHDD1",
+            "MeasureVersion",
+            "CPUSpeed"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Text",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "OS",
+            "CPU%",
+            "CPUN",
+            "RAM%",
+            "RAMN",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-3",
+          "support": "supported",
+          "why": "Memory, PhysicalMemory, SwapMemory (used and total)",
+          "sections": [
+            "TotalRAM",
+            "TotalSWAP"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Total",
+          "item": "MEAS-4",
+          "support": "supported",
+          "why": "FreeDiskSpace",
+          "sections": [
+            "MeasureTotalHDD1"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Update",
+          "item": "SKIN-1",
+          "support": "supported",
+          "why": "Update interval, including Update=-1",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateDivider",
+          "item": "MEAS-22",
+          "support": "supported",
+          "why": "Disabled, Paused, Group, UpdateDivider",
+          "sections": [
+            "UsedRAM",
+            "TotalRAM",
+            "MeasureSWAP",
+            "TotalSWAP",
+            "Uptime",
+            "SSID",
+            "Strength"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "UpdateRate",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Url",
+          "item": "MEAS-11",
+          "support": "supported",
+          "why": "WebParser: URL, RegExp, StringIndex, child measures, Download, FinishAction, UpdateRate",
+          "sections": [
+            "MeasureVersion"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "User",
+            "MeterNetworkIn",
+            "MeterNetworkOut"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BG",
+            "Name",
+            "OS",
+            "Time",
+            "User",
+            "Glow",
+            "Frame",
+            "CPU1",
+            "CPUT",
+            "CPUF",
+            "CPU%",
+            "CPUN",
+            "RAMT1",
+            "RAMT",
+            "RAMF",
+            "RAM%",
+            "RAMN",
+            "HDD1",
+            "HDDT",
+            "HDDF",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "WIFIT",
+            "WIFIT1",
+            "wifi",
+            "MeterNetworkIn",
+            "MeterNetworkOut",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "BG",
+            "Name",
+            "OS",
+            "Time",
+            "User",
+            "Glow",
+            "Frame",
+            "CPU1",
+            "CPUT",
+            "CPUF",
+            "CPU%",
+            "CPUN",
+            "RAMT1",
+            "RAMT",
+            "RAMF",
+            "RAM%",
+            "RAMN",
+            "HDD1",
+            "HDDT",
+            "HDDF",
+            "HDD%",
+            "HDDN",
+            "WifiUp",
+            "WifiDown",
+            "WifiUpValue",
+            "WifiDownValue",
+            "WifiIP",
+            "WIFIT",
+            "WIFIT1",
+            "wifi",
+            "MeterNetworkIn",
+            "MeterNetworkOut",
+            "NETN",
+            "NETN2"
+          ]
+        },
+        {
+          "kind": "bang",
+          "name": "SetVariable",
+          "item": "BANG-3",
+          "support": "supported",
+          "why": "!SetVariable",
+          "sections": [
+            "Strength"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "PowerPlugin",
+          "item": null,
+          "support": "supported",
+          "why": "Mains power and the battery from UPower, the clock from cpufreq. The battery's full life time is never known, and LIFETIME's Format gets dates from 1 January 1900.",
+          "sections": [
+            "CPUSpeed"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "SysInfo",
+          "item": null,
+          "support": "supported",
+          "why": "IDLE_TIME, USER_LOGONTIME, LAST_SLEEP_TIME, LAST_WAKE_TIME, DOMAIN_WORKGROUP and ADAPTER_GUID give nothing; addresses and gateways need NetworkManager.",
+          "sections": [
+            "MeasureUser",
+            "MeasureOS"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WebParser",
+          "item": null,
+          "support": "supported",
+          "why": "Rainmeter's own WebParser measure; the legacy Plugin= form becomes it. The global ProxyServer and UserAgent come from rainwidget.ini. HTTPS needs a processor with AES and AVX2 (ARM64: AES and SHA2).",
+          "sections": [
+            "MeasureWANIP"
+          ]
+        },
+        {
+          "kind": "plugin",
+          "name": "WiFiStatus",
+          "item": null,
+          "support": "supported",
+          "why": "Through NetworkManager. PHY is guessed from the band and the fastest rate, and RXRATE is the transmit rate.",
+          "sections": [
+            "SSID",
+            "Strength"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "author": "CTurner314",
   "rainmeter": "4.5.28.3936",
-  "support": "degraded",
+  "support": "supported",
   "skins": [
     {
       "file": "RoundSound\\RoundSound - No Visualizer.ini",
@@ -741,7 +741,7 @@
     },
     {
       "file": "RoundSound\\RoundSound.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -1458,16 +1458,6 @@
             "MeterPlayPause",
             "MeterPrevious",
             "MeterNext"
-          ]
-        },
-        {
-          "kind": "option",
-          "name": "ID",
-          "item": "PLUG-3",
-          "support": "degraded",
-          "why": "AudioLevel: ID is not supported yet",
-          "sections": [
-            "mAudioOut"
           ]
         },
         {
@@ -2768,7 +2758,7 @@
           "name": "AudioLevel",
           "item": null,
           "support": "supported",
-          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names.",
+          "why": "Levels, spectrum and bands of what a PipeWire device plays or records, captured with pw-record; device IDs are PipeWire node names; a Windows device ID reads the default device.",
           "sections": [
             "mAudioOut",
             "mBand0",

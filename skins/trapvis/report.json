@@ -3,7 +3,7 @@
   "version": "1.1.1",
   "author": "SnGmng",
   "rainmeter": "4.5.28.3936",
-  "support": "degraded",
+  "support": "supported",
   "skins": [
     {
       "file": "TrapNationVis\\Settings\\Settings.ini",
@@ -82,7 +82,7 @@
     },
     {
       "file": "TrapNationVis\\TrapNationVis.ini",
-      "support": "degraded",
+      "support": "supported",
       "findings": [
         {
           "kind": "measure",
@@ -5160,16 +5160,6 @@
         },
         {
           "kind": "option",
-          "name": "ID",
-          "item": "PLUG-20",
-          "support": "degraded",
-          "why": "AudioLevelBeta: ID is not supported yet",
-          "sections": [
-            "Audio"
-          ]
-        },
-        {
-          "kind": "option",
           "name": "ImageAlpha",
           "item": "METER-17",
           "support": "supported",
@@ -5436,7 +5426,7 @@
           "name": "AudioLevelBeta",
           "item": null,
           "support": "supported",
-          "why": "Levels, zero-padded spectrum, waveform and bands of what a PipeWire device plays or records, worked out per 10 ms packet as the plugin does, and parents that update themselves (UpdatesPerSecond); device IDs are PipeWire node names, and sizes past 2^20 are refused.",
+          "why": "Levels, zero-padded spectrum, waveform and bands of what a PipeWire device plays or records, worked out per 10 ms packet as the plugin does, and parents that update themselves (UpdatesPerSecond); device IDs are PipeWire node names; a Windows device ID reads the default device, and sizes past 2^20 are refused.",
           "sections": [
             "Audio",
             "Audio1",

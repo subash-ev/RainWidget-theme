@@ -1,0 +1,499 @@
+{
+  "name": "World Time",
+  "version": "1.0.0",
+  "author": "brbk",
+  "rainmeter": "4.5.28.3936",
+  "support": "supported",
+  "skins": [
+    {
+      "file": "World Time\\world.ini",
+      "support": "supported",
+      "findings": [
+        {
+          "kind": "measure",
+          "name": "Time",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTZ1",
+            "MeasureTZ1D",
+            "MeasureTZ2",
+            "MeasureTZ2D",
+            "MeasureTZ3",
+            "MeasureTZ3D",
+            "mTimeS",
+            "mTimeH"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Image",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterMap"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "Roundline",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "meter",
+          "name": "String",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AntiAlias",
+          "item": "METER-5",
+          "support": "supported",
+          "why": "AntiAlias",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName",
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "AppVersion",
+          "item": "SKIN-23",
+          "support": "supported",
+          "why": "AppVersion and SyntaxVersion: skins that need a later Rainmeter are refused",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "BackgroundMode",
+          "item": "SKIN-4",
+          "support": "supported",
+          "why": "Background, BackgroundMode, BackgroundMargins, skin SolidColor and BevelType",
+          "sections": [
+            "Rainmeter"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "DaylightSavingTime",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTZ1",
+            "MeasureTZ1D",
+            "MeasureTZ2",
+            "MeasureTZ2D",
+            "MeasureTZ3",
+            "MeasureTZ3D"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontColor",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontFace",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "FontSize",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Format",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTZ1",
+            "MeasureTZ1D",
+            "MeasureTZ2",
+            "MeasureTZ2D",
+            "MeasureTZ3",
+            "MeasureTZ3D",
+            "mTimeS",
+            "mTimeH"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "H",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Hidden",
+          "item": "METER-3",
+          "support": "supported",
+          "why": "Hidden, Group, UpdateDivider",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ImageName",
+          "item": "METER-16",
+          "support": "supported",
+          "why": "Image: ImageName, ImagePath, scaling, PreserveAspectRatio, ScaleMargins, Tile",
+          "sections": [
+            "MeterMap"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "InvertMeasure",
+          "item": "MEAS-15",
+          "support": "supported",
+          "why": "MinValue, MaxValue, InvertMeasure, AverageSize",
+          "sections": [
+            "mTimeS"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineColor",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineLength",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineStart",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "LineWidth",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "MeasureName",
+          "item": "METER-4",
+          "support": "supported",
+          "why": "MeasureName, MeasureName2…N bindings",
+          "sections": [
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Prefix",
+          "item": "METER-9",
+          "support": "supported",
+          "why": "String: Text with %N, Prefix, Postfix",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ2Name",
+            "MeterTZ3Name",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "RotationAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Solid",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StartAngle",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringAlign",
+          "item": "METER-11",
+          "support": "supported",
+          "why": "String: StringAlign (incl. vertical), ClipString, ClipStringW, ClipStringH",
+          "sections": [
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "StringStyle",
+          "item": "METER-10",
+          "support": "supported",
+          "why": "String: FontFace, FontSize, FontColor, FontWeight, StringStyle, StringCase",
+          "sections": [
+            "MeterName"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Substitute",
+          "item": "MEAS-16",
+          "support": "supported",
+          "why": "Substitute",
+          "sections": [
+            "MeasureTZ1",
+            "MeasureTZ1D",
+            "MeasureTZ2",
+            "MeasureTZ2D",
+            "MeasureTZ3",
+            "MeasureTZ3D"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "TimeZone",
+          "item": "MEAS-6",
+          "support": "supported",
+          "why": "Time: Format, TimeZone, daylight saving, TimeStamp, locale",
+          "sections": [
+            "MeasureTZ1",
+            "MeasureTZ1D",
+            "MeasureTZ2",
+            "MeasureTZ2D",
+            "MeasureTZ3",
+            "MeasureTZ3D"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "ValueReminder",
+          "item": "METER-23",
+          "support": "supported",
+          "why": "Roundline",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "W",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "X",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterMap",
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName",
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        },
+        {
+          "kind": "option",
+          "name": "Y",
+          "item": "METER-1",
+          "support": "supported",
+          "why": "Geometry: X, Y, W, H, relative r/R positions, Padding",
+          "sections": [
+            "MeterMap",
+            "MeterTZ1Name",
+            "MeterTZ1TIME",
+            "MeterTZ1DATE",
+            "MeterTZ2Name",
+            "MeterTZ2TIME",
+            "MeterTZ2DATE",
+            "MeterTZ3Name",
+            "MeterTZ3TIME",
+            "MeterTZ3DATE",
+            "MeterName",
+            "meterSeconds",
+            "meterSeconds2",
+            "meterSeconds3"
+          ]
+        }
+      ],
+      "risks": [],
+      "problems": []
+    }
+  ]
+}
