@@ -1,0 +1,62 @@
+# What visualskins.py needs that a package can't say. Keys are VisualSkins slugs.
+
+# The same package is already in the repository under this id: its ported skin/ is kept and
+# its README, description and tags are refreshed from VisualSkins.
+[existing]
+tron-mcp = "grid-mcp"
+trapnation-visualizer = "trapvis"
+visbubble-30 = "visbubble"
+elementary-3 = "elementary"
+fluentdash = "fluentdash11"
+monochrome = "monochrome"
+infinibar = "infinibar"
+versa-visualizer-2 = "versa-visualizer-ii"
+cantarell = "cantarell"
+stylistic = "stylistic"
+typography = "typography"
+neon-space = "neon-space"
+shadow-clock = "shadow-clock"
+inside-dream = "inside-dream"
+robik = "robik"
+metal-gear-rising-animated-desktop = "metal-gear-rising-animated-desktop"
+
+# Of those, the ones renamed because their name used another company's trademark.
+[existing_renamed]
+slugs = ["tron-mcp", "trapnation-visualizer"]
+
+# The slug is an id another skin already has (gallery.md R1: an id is never reused).
+[taken]
+elementary = "elementary-1-5"
+simple-clock = "simple-clock-bardwel"
+
+# Names that use another company's trademark for something incidental (AGENTS.md rule 18):
+# [id, name]. The config folder keeps its name, so settings and layouts still find it.
+[rename]
+oneplus-date-and-weather = ["plus-date-and-weather", "Plus Date and Weather"]
+windows-time-and-date = ["tile-time-and-date", "Tile Time and Date"]
+windows-10-clock = ["tile-clock", "Tile Clock"]
+win10-calendar = ["flat-calendar", "Flat Calendar"]
+win10-weather-multilingual = ["multilingual-weather", "Multilingual Weather"]
+youtube-dl-interface = ["video-downloader", "Video Downloader"]
+youtube-search = ["video-search", "Video Search"]
+android-pie-style-clock = ["pie-style-clock", "Pie Style Clock"]
+google-now = ["now-panels", "Now Panels"]
+google-calendar = ["web-calendar", "Web Calendar"]
+googleit = ["search-it", "Search It"]
+miui-analog-clock = ["slim-analog-clock", "Slim Analog Clock"]
+itunes-miniplayer = ["tune-miniplayer", "Tune MiniPlayer"]
+itunes-player-2 = ["tune-player-2", "Tune Player 2"]
+monstercat-visualizer = ["cat-visualizer", "Cat Visualizer"]
+illustro-simple-weather = ["classic-simple-weather", "Classic Simple Weather"]
+docker = ["cartaxo-dock", "Cartaxo Dock"]
+
+# Skins built from a game's, film's or company's characters, logos or art: a new name would not
+# change what they show, so they stay on the local all-skins branch.
+[hold]
+slugs = [
+  "amogus", "avengers-shield-os", "batman", "botanicula-vr11", "dark-souls",
+  "darksiders-2-death-lives", "halo-4", "hogwarts-houses", "iron-man-mark-7", "lcars-v2",
+  "lol-builds", "mass-effect", "metal-gear-rising-animated-desktop", "mlb-standings",
+  "persona-3-battle-hud", "persona-5-measures", "persona5", "persona5-phansite-volume",
+  "pinkie-pie", "razer", "swtor-republic", "sword-art-online-health-bar", "wot-tank-clock",
+]

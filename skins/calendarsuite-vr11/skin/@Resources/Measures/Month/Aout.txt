@@ -1,0 +1,65 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Aou1=1
+Aou2=2
+Aou3=3
+Aou4=4
+Aou5=5
+Aou6=6
+Aou7=7
+Aou8=8
+Aou9=9
+Aou10=10
+Aou11=11
+Aou12=12
+Aou13=13
+Aou14=14 New Moon
+Aou15=15 #15Ao#
+Aou16=16
+Aou17=17
+Aou18=18
+Aou19=19
+Aou20=20
+Aou21=21 
+Aou22=22
+Aou23=23
+Aou24=24
+Aou25=25
+Aou26=26 Women's Equality Day
+Aou27=27
+Aou28=28
+Aou29=29 Full Moon
+Aou30=30
+Aou31=31
+
+;Events
+
+[15aou]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+14)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+14)/7))*(19)+67)
+ToolTipText=#15Ao#
+Group=Gaou|1
+
+[WED]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+25)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+25)/7))*(19)+67)
+ToolTipText=Women's Equality Day
+Group=Gaou|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

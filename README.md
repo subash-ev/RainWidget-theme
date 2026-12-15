@@ -44,4 +44,24 @@ python3 tools/publish.py --rwctl "$(command -v rwctl)"   # publish by hand, as C
 It needs `gh` with push access and Python-Markdown. A release is never replaced: change a skin
 and raise its `version` in `skin.toml`.
 
+## Importing from a VisualSkins archive
+
+`tools/import/` turns a VisualSkins archive (its `index.csv` and `themes/<slug>/` with each
+theme's README, package and images) into entries, ported to RainWidget:
+
+```sh
+python3 -I tools/import/visualskins.py <archive> <work> --repo . --rwctl "$(command -v rwctl)"
+python3 -I tools/import/commit.py <work> . --public     # one commit per theme
+```
+
+For each theme it unpacks the package with `7z` into `<work>` (never running anything in it),
+drops symlinks, executables and Windows plugins, rewrites the measures that read Windows-only
+plugins or the Registry to the RainWidget measure that reads the same thing on Linux
+(`rules.py`; every change is marked `; RainWidget:` in the files and listed in the README),
+removes API keys the author shipped, draws previews with `rwctl render`, and writes the README
+from the theme's VisualSkins page and RainWidget's import report. `<work>/state/<slug>.json`
+says whether the entry may be published and, if not, why: no licence that allows sharing
+changed copies, a name or art from another company (`visualskins.toml`), or over 20 MiB.
+A second run imports only the themes that have no state file yet (`--redo` for all).
+
 The tools are GPL-3.0-or-later (see `LICENSE`); each skin is under its own `LICENSE`.

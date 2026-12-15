@@ -1,0 +1,73 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Dec1=1
+Dec2=2
+Dec3=3
+Dec4=4
+Dec5=5
+Dec6=6
+Dec7=7 Pearl Harbor Remembrance Day
+Dec8=8
+Dec9=9
+Dec10=10
+Dec11=11 New Moon
+Dec12=12
+Dec13=13
+Dec14=14
+Dec15=15
+Dec16=16
+Dec17=17
+Dec18=18
+Dec19=19
+Dec20=20
+Dec21=21 #21de#
+Dec22=22
+Dec23=23
+Dec24=24 Christmas Eve
+Dec25=25 #25de# - Full Moon
+Dec26=26
+Dec27=27
+Dec28=28
+Dec29=29
+Dec30=30
+Dec31=31 New Years Eve
+
+;Events
+
+[PearlHarbor]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+6)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+6)/7))*(19)+67)
+ToolTipText=Pearl Harbor Remembrance Day
+Group=Gdec|1
+
+[21dec]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+20)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+20)/7))*(19)+67)
+ToolTipText=#21de#
+Group=Gdec|1
+
+[25dec]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+24)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+24)/7))*(19)+67)
+ToolTipText=#25de#
+Group=Gdec|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

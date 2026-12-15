@@ -1,26 +1,39 @@
 # VisBubble
 
-By undefinist · licence: CC-BY-NC-SA-3.0 · version 3.0a
+By undefinist · licence: CC-BY-NC-SA-3.0 · version 3.0.0
 
-The default   Double-click for settings.
+This round audio visualizer can make the music listening
+experience both fun and exciting. It comes with three different variants: a
+rugged circle, two intertwining but complementary circles and a sun-like circle.
+The visualizer skin is for anyone who’s tired of having the same old,
+conventional and otherwise boring visualizer on his/her desktop.
+
+*Description from the skin's [VisualSkins](https://visualskins.com/skin/visbubble-30) page.*
 
 ![Preview 1](previews/1.png)
 
-*Previews drawn by RainWidget with no measures running, so readings are empty.*
+*Drawn by RainWidget with no measures running, so readings are empty.*
+
+The author's screenshots and the original download are on [VisualSkins](https://visualskins.com/skin/visbubble-30).
+
+## Details
+
+| | |
+|---|---|
+| Developer | [undefinist](https://sta.sh/0zakwljoqin) |
+| Categories | Visualizer |
+| Tags | [visualizer](https://visualskins.com/tag/visualizer/) |
+| Date added | Aug. 9, 2018 |
 
 ## In RainWidget
 
-When imported, it runs, except for the parts listed below.
+When imported, it runs, but uses some features RainWidget does not support yet.
 
 It opens programs or links.
 
-Not supported:
+Not supported yet:
 
-- `Slider.dll`: the settings window's sliders, which need mouse dragging.
-
-Known gaps:
-
-- The settings window's sliders do not move; change the values in its variables files instead.
+- plugin Slider.dll
 
 ## Changes from the original
 
@@ -30,4 +43,4 @@ Known gaps:
 
 CC-BY-NC-SA-3.0, as its author published it. See [LICENSE](LICENSE).
 
-Original package: `visbubble-3.rmskin`.
+Original package: `visbubble-3.rmskin`, from https://visualskins.com/skin/visbubble-30.

@@ -1,0 +1,64 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Jui1=1 
+Jui2=2 Full Moon
+Jui3=3
+Jui4=4
+Jui5=5
+Jui6=6
+Jui7=7
+Jui8=8
+Jui9=9
+Jui10=10
+Jui11=11
+Jui12=12
+Jui13=13
+Jui14=14 Flag Day
+Jui15=15
+Jui16=16 New Moon
+Jui17=17
+Jui18=18
+Jui19=19
+Jui20=20
+Jui21=21 #21ju#
+Jui22=22
+Jui23=23
+Jui24=24
+Jui25=25
+Jui26=26
+Jui27=27
+Jui28=28
+Jui29=29
+Jui30=30
+
+;Events
+
+[Flag]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+13)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+13)/7))*(19)+67)
+ToolTipText=Flag Day
+Group=Gjui|1
+
+[21jui]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+20)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+20)/7))*(19)+67)
+ToolTipText=#21ju#
+Group=Gjui|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

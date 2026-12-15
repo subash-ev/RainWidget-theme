@@ -1,0 +1,79 @@
+[Variables]
+;Events for the month. Add yours events after the "=". 
+
+Fev1=1
+Fev2=2 Chandeleur - Groundhog Day
+Fev3=3 Full Moon
+Fev4=4
+Fev5=5
+Fev6=6
+Fev7=7
+Fev8=8
+Fev9=9
+Fev10=10
+Fev11=11
+Fev12=12
+Fev13=13
+Fev14=14 #Valen#
+Fev15=15
+Fev16=16 Washington's BirthDay
+Fev17=17 MardiGras
+Fev18=18
+Fev19=19
+Fev20=20
+Fev21=21
+Fev22=22
+Fev23=23
+Fev24=24
+Fev25=25
+Fev26=26
+Fev27=27
+Fev28=28
+Fev29=29
+
+;Events
+
+[2fev]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+1)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+1)/7))*(19)+67)
+ToolTipText=Chandeleur - Groundhog Day
+Group=Gfev|1
+
+[Valen]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+13)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+13)/7))*(19)+67)
+ToolTipText=#Valen#
+Group=Gfev|1
+
+[Washington]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+15)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+15)/7))*(19)+67)
+ToolTipText=Washington's BirthDay
+Group=Gfev|1
+
+[MardiGras]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+16)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+16)/7))*(19)+67)
+ToolTipText=MardiGras
+Group=Gfev|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

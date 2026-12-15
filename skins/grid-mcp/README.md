@@ -2,27 +2,38 @@
 
 By Mistic · licence: MIT · version 1.1.0
 
-Published as *TronMCP*; renamed here because the gallery's names may not use another company's trademark.
+Published as *Tron-MCP*; renamed here because the gallery's names may not use another company's trademark.
+
+A futuristic desktop widget inspired by the TRON aesthetic, featuring glowing neon elements, system stats, and minimal interface components. It adds a high-tech, cyber-style look while keeping your workspace clean and functional.
+
+*Description from the skin's [VisualSkins](https://visualskins.com/skin/tron-mcp) page.*
 
 ![Preview 1](previews/1.png)
 ![Preview 2](previews/2.png)
 ![Preview 3](previews/3.png)
 
-*Previews drawn by RainWidget with no measures running, so readings are empty.*
+*Drawn by RainWidget with no measures running, so readings are empty.*
+
+The author's screenshots and the original download are on [VisualSkins](https://visualskins.com/skin/tron-mcp).
+
+## Details
+
+| | |
+|---|---|
+| Developer | [mistic100](https://github.com/mistic100/Rainmeter-Tron-MCP/releases/tag/1.1.0) |
+| Categories | Themes |
+| Tags | [clock](https://visualskins.com/tag/clock/), [cpu](https://visualskins.com/tag/cpu/), [hdd](https://visualskins.com/tag/hdd/), [launcher](https://visualskins.com/tag/launcher/), [ram](https://visualskins.com/tag/ram/), [themes](https://visualskins.com/tag/themes/), [time-date](https://visualskins.com/tag/time-date/), [volume](https://visualskins.com/tag/volume/), [weather](https://visualskins.com/tag/weather/) |
+| Date added | Nov. 8, 2022 |
 
 ## In RainWidget
 
-When imported, it runs, except for the parts listed below.
+When imported, it runs, but uses some features RainWidget does not support yet.
 
 It opens programs or links.
 
-Not supported:
+Not supported yet:
 
-- `HWiNFO.dll`: readings with no Linux stand-in yet (see below).
-
-Known gaps:
-
-- CPU power still needs HWiNFO and stays empty.
+- plugin HWiNFO.dll
 
 ## Changes from the original
 
@@ -37,4 +48,4 @@ Known gaps:
 
 MIT, as its author published it. See [LICENSE](LICENSE).
 
-Original package: `TronMCP_1.1.0.rmskin`.
+Original package: `TronMCP_1.1.0.rmskin`, from https://visualskins.com/skin/tron-mcp.

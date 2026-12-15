@@ -1,0 +1,74 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Mar1=1 #1MRS#
+Mar2=2
+Mar3=3
+Mar4=4
+Mar5=5 Full Moon
+Mar6=6
+Mar7=7
+Mar8=8
+Mar9=9
+Mar10=10
+Mar11=11
+Mar12=12
+Mar13=13
+Mar14=14
+Mar15=15
+Mar16=16
+Mar17=17 #17MR#
+Mar18=18
+Mar19=19
+Mar20=20 #Printemps#
+Mar21=21
+Mar22=22
+Mar23=23
+Mar24=24
+Mar25=25
+Mar26=26
+Mar27=27
+Mar28=28
+Mar29=29 Rameaux
+Mar30=30
+Mar31=31
+
+
+;Events
+
+[1mars]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+0)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+0)/7))*(19)+67)
+ToolTipText=#1MRS#
+Group=Gmar|1
+
+[17mars]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+16)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+16)/7))*(19)+67)
+ToolTipText=#17MR#
+Group=Gmar|1
+
+[Printemps]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+19)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+19)/7))*(19)+67)
+ToolTipText=#Printemps#
+Group=Gmar|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

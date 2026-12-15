@@ -1,0 +1,15 @@
+[Variables]
+vRMSDecay=100
+vRMSAttack=75
+vRMSGain=2
+vFFTDelay=500
+vFFTDecay=100
+vFFTAttack=75
+vSensitivity=30
+vFFTSize=2048
+vFFTOverlap=1024
+vFreqMin=45
+vFreqMax=18000
+Bandas=40
+Refresco=32
+Canal=Stereo

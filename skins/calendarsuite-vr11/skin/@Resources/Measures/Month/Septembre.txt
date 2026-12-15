@@ -1,0 +1,73 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Sep1=1
+Sep2=2
+Sep3=3
+Sep4=4
+Sep5=5
+Sep6=6
+Sep7=7 Labor Day
+Sep8=8
+Sep9=9
+Sep10=10
+Sep11=11 Patriot Day
+Sep12=12 New Moon
+Sep13=13 Grandparent's Day
+Sep14=14
+Sep15=15
+Sep16=16
+Sep17=17 Citizen Day
+Sep18=18
+Sep19=19
+Sep20=20
+Sep21=21
+Sep22=22
+Sep23=23 #23se#
+Sep24=24
+Sep25=25
+Sep26=26
+Sep27=27 Full Moon
+Sep28=28
+Sep29=29
+Sep30=30
+
+
+;Events
+
+[Labor]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+6)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+6)/7))*(19)+67)
+ToolTipText=Labor Day
+Group=Gsep|1
+
+[Patriot]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+10)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+10)/7))*(19)+67)
+ToolTipText=Patriot Day
+Group=Gsep|1
+
+[23sep]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+22)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+22)/7))*(19)+67)
+ToolTipText=#23se#
+Group=Gsep|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

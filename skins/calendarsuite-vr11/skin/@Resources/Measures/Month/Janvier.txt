@@ -1,0 +1,65 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Jan1=1 #JDLAN#
+Jan2=2 
+Jan3=3 
+Jan4=4 Full Moon
+Jan5=5 
+Jan6=6
+Jan7=7
+Jan8=8
+Jan9=9
+Jan10=10
+Jan11=11
+Jan12=12
+Jan13=13
+Jan14=14
+Jan15=15
+Jan16=16
+Jan17=17
+Jan18=18
+Jan19=19 Martin Luther King, Jr. Day
+Jan20=20 New Moon
+Jan21=21
+Jan22=22
+Jan23=23
+Jan24=24
+Jan25=25
+Jan26=26
+Jan27=27
+Jan28=28
+Jan29=29
+Jan30=30
+Jan31=31
+
+;Events
+
+[1jan]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+0)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+0)/7))*(19)+67)
+ToolTipText=#JDLAN#
+Group=Gjan|1
+
+[MLK]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+18)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+18)/7))*(19)+67)
+ToolTipText=Martin Luther King, Jr. Day
+Group=Gjan|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.
