@@ -2,8 +2,6 @@
 
 By nikolay-borzov · licence: CC-BY-SA-4.0 · version 1.5.0
 
-Published as *monochrome*; renamed here because the gallery's names may not use another company's trademark.
-
 A minimalist desktop widget set featuring a clean monochrome design with essential elements like time, system stats, and basic information. It focuses on simplicity, clarity, and a distraction-free workspace aesthetic.
 
 *Description from the skin's [VisualSkins](https://visualskins.com/skin/monochrome) page.*
