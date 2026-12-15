@@ -378,7 +378,7 @@ def import_one(args, row):
             v = [int(n) for n in meta["version"].split("-")[0].split(".")]
             meta["version"] = f"{v[0]}.{v[1]}.{v[2] + 1}"
             changes += [l for l in changes_lines(log, [], [], entry/"skin") if l not in changes]
-        state["published_as"] = row["name"] if clean_name(row["name"]) != meta["name"] else ""
+        state["published_as"] = row["name"] if slug in POLICY["existing_renamed"]["slugs"] else ""
         shots_by = "rainwidget"
     else:
         x = work/"unpack"/slug
