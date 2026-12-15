@@ -1,0 +1,73 @@
+[Variables]
+;Events for the month. Add yours events after the "=".
+
+Oct1=1
+Oct2=2
+Oct3=3
+Oct4=4
+Oct5=5
+Oct6=6
+Oct7=7
+Oct8=8
+Oct9=9 Leif Erikson Day
+Oct10=10
+Oct11=11
+Oct12=12 Columbus Day - New Moon
+Oct13=13
+Oct14=14
+Oct15=15
+Oct16=16
+Oct17=17
+Oct18=18
+Oct19=19
+Oct20=20
+Oct21=21
+Oct22=22
+Oct23=23
+Oct24=24
+Oct25=25
+Oct26=26
+Oct27=27 Full Moon
+Oct28=28
+Oct29=29
+Oct30=30
+Oct31=31 #Hawe#
+
+;Events
+
+[Leif]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+8)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+8)/7))*(19)+67)
+ToolTipText=Leif Erikson Day
+Group=Goct|1
+
+[Columbus]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+11)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+11)/7))*(19)+67)
+ToolTipText=Columbus Day
+Group=Goct|1
+
+[Halloween]
+Meter=Image
+MeterStyle=GMD1
+X=(([MonthStartDay]+30)%7*(23)+14)
+Y=((FLOOR(([MonthStartDay]+30)/7))*(19)+67)
+ToolTipText=#Hawe#
+Group=Goct|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "X" & "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "X" & "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.

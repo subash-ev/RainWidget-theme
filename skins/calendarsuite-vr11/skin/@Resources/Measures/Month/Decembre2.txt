@@ -1,0 +1,38 @@
+;Events
+
+[PearlHarbor]
+Meter=Image
+MeterStyle=GMD1
+X=24
+Y=((FLOOR(([MonthStartDay]+6)%42))*(21)+5)
+ToolTipText=Pearl Harbor Remembrance Day
+Group=Gdec|1
+
+[21dec]
+Meter=Image
+MeterStyle=GMD1
+X=24
+Y=((FLOOR(([MonthStartDay]+20)%42))*(21)+5)
+ToolTipText=#21de#
+Group=Gdec|1
+
+[25dec]
+Meter=Image
+MeterStyle=GMD1
+X=24
+Y=((FLOOR(([MonthStartDay]+24)%42))*(21)+5)
+ToolTipText=#25de#
+Group=Gdec|1
+
+
+;Add events
+;It's easy to add events in the calendar. Just copy one the ;meters, change the title and the tooltiptext.
+;After, you have to change 2 numbers. They are the first ;numbers placed after the "[MonthStartDay]+", on "Y".
+;First day of the month has number "0". So the second has the ;number "1". For exemple, if you want to add event of the day ;22, write number 21.    
+
+;Ajouter des évènements
+;Il est très facile d'ajouter des évènements au sein du ;calendrier. Pour commencer, copiez l'un des meters et ;changez son titre et le tooltiptext.
+;Ensuite, il vous faut changer 2 numéros. Ce sont ceux placés ;derrière "[MonthStartDay]+", sur "Y".
+;Le premier jour du mois porte le numéro "0". Donc le second
+;porte le numéro "1". Par exemple, si vous souhaitez ajouter
+;l'évènement du jour 22, tapez le numéro 21.
