@@ -1,0 +1,84 @@
+# The gallery's CI (RainWidget docs/spec/gallery.md R6-R10): checks each pull request and
+# reports what its skins do; publishes releases, index.json and the website from main.
+#
+# The report and publishing need rwctl, built from RainWidget's main branch. While that
+# repository is private, CI reads it only with a RAINWIDGET_READ_TOKEN secret (read access to its
+# contents); without one the checks still run, and a maintainer publishes by hand.
+name: Gallery
+
+on:
+  pull_request:
+    paths: ["skins/**", "tools/**", ".github/workflows/gallery.yml"]
+  push:
+    branches: [main]
+    paths: ["skins/**", "tools/**", ".github/workflows/gallery.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      # R1-R5 and a raised version for each changed skin: no rwctl needed.
+      - name: Check
+        run: python3 tools/publish.py --check-only --base origin/${{ github.base_ref }}
+      - uses: ./.github/actions/rwctl
+        id: rwctl
+        with:
+          token: ${{ secrets.RAINWIDGET_READ_TOKEN }}
+      # The import report, and that each package installs (R6).
+      - name: Report
+        if: steps.rwctl.outputs.path != ''
+        run: >
+          python3 tools/publish.py --rwctl "${{ steps.rwctl.outputs.path }}" --check-only
+          --base origin/${{ github.base_ref }} --report report.md
+      - name: Summary
+        if: always() && hashFiles('report.md') != ''
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+      # A fork's pull request gets a read-only token: its report stays in the run's summary.
+      - name: Comment
+        if: always() && hashFiles('report.md') != '' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.number }} --body-file report.md
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/rwctl
+        id: rwctl
+        with:
+          token: ${{ secrets.RAINWIDGET_READ_TOKEN }}
+      # R8-R10: releases for new versions, then index.json and the website on gh-pages.
+      - name: Publish
+        if: steps.rwctl.outputs.path != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get install -y --no-install-recommends python3-markdown
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/publish.py --rwctl "${{ steps.rwctl.outputs.path }}"
+      - name: Not published
+        if: steps.rwctl.outputs.path == ''
+        run: echo "::warning::rwctl could not be built, so nothing was published; publish by hand with tools/publish.py"

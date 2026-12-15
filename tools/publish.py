@@ -2,7 +2,12 @@
 """Checks the gallery, builds each new version's package into a GitHub release, and publishes
 index.json with the website to the gh-pages branch (RainWidget's docs/spec/gallery.md R1-R11).
 
-    python3 tools/publish.py --rwctl <path to rwctl> [--check-only]
+    python3 tools/publish.py --rwctl <path to rwctl>                    publish
+    python3 tools/publish.py --rwctl <rwctl> --check-only [--base <ref>] [--report <file.md>]
+
+--check-only runs R6's checks: every entry against R1-R5 and, with --base, that each entry whose
+skin/ or layouts/ changed since <ref> raised its version. --report writes the import report of
+each entry changed since --base (every entry without it) as markdown, for a pull request.
 
 It needs git, gh (logged in, with push access) and Python-Markdown. CI is meant to run it; until
 then a maintainer runs it from a clean checkout of main.
@@ -50,6 +55,75 @@ def previews_of(entry, meta):
     if (entry/"preview.png").is_file():
         return [entry/"preview.png"]
     return sorted(p for p in (entry/"previews").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg"))
+
+
+def semver_key(v):
+    """A key that sorts versions by semantic-versioning precedence."""
+    m = SEMVER.match(v)
+    core = tuple(int(m.group(i)) for i in (1, 2, 3))
+    if not m.group(4):
+        return core, (1,)
+    parts = tuple((0, int(p), "") if p.isdigit() else (1, 0, p) for p in m.group(4)[1:].split("."))
+    return core, (0, parts)
+
+
+def changed_since(base):
+    """{id: [paths below skins/<id>/]} that differ between `base` and the checkout."""
+    out = {}
+    for line in run("git", "diff", "--name-only", f"{base}...HEAD", "--", "skins").stdout.split():
+        parts = line.split("/", 2)
+        if len(parts) == 3:
+            out.setdefault(parts[1], []).append(parts[2])
+    return out
+
+
+def version_raised(entry, meta, base, paths):
+    """An error when the entry's skin/ or layouts/ changed but its version did not go up (R6)."""
+    if not any(p.startswith(("skin/", "layouts/")) for p in paths):
+        return None
+    old = run("git", "show", f"{base}:skins/{entry.name}/skin.toml", check=False)
+    if old.returncode:
+        return None  # a new entry
+    before = tomllib.loads(old.stdout).get("version", "0.0.0")
+    if not SEMVER.match(str(before)) or semver_key(meta["version"]) > semver_key(before):
+        return None
+    return f"skin/ or layouts/ changed, but version {meta['version']} is not above {before} (R6)"
+
+
+def report_md(rwctl, entries):
+    """R6's report for a pull request: how well each entry runs, what it does not support yet, and
+    every risk with its section and option; and the ids whose package does not install
+    (rmskin.md R8)."""
+    lines, broken = [], []
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        for entry, meta in entries:
+            package = tmp/f"{entry.name}.rmskin"
+            build(entry, meta, package)
+            support, risks = import_report(rwctl, package, tmp/f"{entry.name}.json")
+            report = json.loads((tmp/f"{entry.name}.json").read_text())
+            with tempfile.TemporaryDirectory() as home:
+                env = dict(os.environ, HOME=home, XDG_CONFIG_HOME=f"{home}/c", XDG_STATE_HOME=f"{home}/s",
+                           XDG_DATA_HOME=f"{home}/d", XDG_CACHE_HOME=f"{home}/k", XDG_RUNTIME_DIR=home)
+                dry = subprocess.run([rwctl, "install", str(package), "--dry-run"], text=True,
+                                     capture_output=True, env=env)
+            if dry.returncode:
+                broken.append(entry.name)
+            lines += [f"### {meta['name']} {meta['version']} (`{entry.name}`)", "",
+                      f"- Runs: **{support}**; package {'installs' if dry.returncode == 0 else 'does NOT install: ' + dry.stderr.strip()[:300]}",
+                      f"- {meta['licence']}, {package.stat().st_size / MiB:.1f} MiB packed"]
+            missing = sorted({f"{x['kind']} {x['name']} ({x['support']})" for s in report["skins"]
+                              for x in s["findings"] if x["support"] == "unsupported"})
+            if missing:
+                lines.append("- Not supported: " + ", ".join(f"`{m}`" for m in missing))
+            found = [(s["file"], k) for s in report["skins"] for k in s.get("risks", [])]
+            if found:
+                lines += ["", "| Risk | Skin | Section | Option | What |", "|---|---|---|---|---|"]
+                for file, k in found:
+                    what = k["what"].replace("|", "\\|").replace("\n", " ")[:120]
+                    lines.append(f"| {k['kind']} | `{file}` | {k['section']} | {k['option']} | `{what}` |")
+            lines.append("")
+    return ("\n".join(lines) if lines else "No skin changed.\n"), broken
 
 
 def check(entry):
@@ -180,13 +254,19 @@ def page(title, body, css="style.css"):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--rwctl", required=True)
+    ap.add_argument("--rwctl", help="rwctl, for the import report and publishing")
     ap.add_argument("--check-only", action="store_true")
+    ap.add_argument("--base", help="with --check-only: the ref a pull request merges into")
+    ap.add_argument("--report", type=pathlib.Path, help="with --check-only: write R6's report here")
     args = ap.parse_args()
+    changed = changed_since(args.base) if args.base else None
 
     entries, failed = [], False
     for entry in sorted(p for p in SKINS.iterdir() if p.is_dir()):
         meta, errors = check(entry)
+        if changed is not None and entry.name in changed and meta is not None and not errors:
+            error = version_raised(entry, meta, args.base, changed[entry.name])
+            errors += [error] if error else []
         for e in errors:
             print(f"{entry.name}: {e}", file=sys.stderr)
         failed |= bool(errors)
@@ -195,7 +275,17 @@ def main():
         sys.exit("the gallery breaks the rules above; nothing published")
     if args.check_only:
         print(f"{len(entries)} entries pass")
+        if args.report:
+            if not args.rwctl:
+                sys.exit("--report needs --rwctl")
+            which = [(e, m) for e, m in entries if changed is None or e.name in changed]
+            text, broken = report_md(args.rwctl, which)
+            args.report.write_text(text)
+            if broken:
+                sys.exit(f"rwctl install --dry-run refuses the package of {', '.join(broken)} (R6)")
         return
+    if not args.rwctl:
+        sys.exit("publishing needs --rwctl")
 
     if run("git", "status", "--porcelain").stdout.strip():
         sys.exit("the checkout has uncommitted changes; publish from a clean main")

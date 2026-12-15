@@ -1,0 +1,49 @@
+name: rwctl
+description: Builds rwctl from RainWidget's main branch, cached by commit; empty path when it cannot.
+inputs:
+  token:
+    description: Read access to RainWidget's contents, while that repository is private.
+    required: false
+    default: ""
+outputs:
+  path:
+    description: rwctl's path, or empty when RainWidget could not be read.
+    value: ${{ steps.done.outputs.path }}
+runs:
+  using: composite
+  steps:
+    - name: RainWidget's main commit
+      id: rw
+      shell: bash
+      env:
+        TOKEN: ${{ inputs.token }}
+      run: |
+        auth=()
+        [ -n "$TOKEN" ] && auth=(-c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)")
+        commit=$(GIT_TERMINAL_PROMPT=0 git "${auth[@]}" ls-remote https://github.com/subash-ev/RainWidget refs/heads/main 2>/dev/null | cut -f1 || true)
+        echo "commit=$commit" >> "$GITHUB_OUTPUT"
+        [ -n "$commit" ] || echo "::warning::RainWidget's repository could not be read; set RAINWIDGET_READ_TOKEN for the import report and publishing"
+    - uses: actions/cache@v4
+      id: cache
+      if: steps.rw.outputs.commit != ''
+      with:
+        path: ~/rwctl
+        key: rwctl-${{ steps.rw.outputs.commit }}
+    - name: Build rwctl
+      if: steps.rw.outputs.commit != '' && steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        TOKEN: ${{ inputs.token }}
+      run: |
+        sudo apt-get update && sudo apt-get install -y --no-install-recommends libxkbcommon-dev
+        auth=()
+        [ -n "$TOKEN" ] && auth=(-c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)")
+        GIT_TERMINAL_PROMPT=0 git "${auth[@]}" clone --quiet https://github.com/subash-ev/RainWidget "$RUNNER_TEMP/RainWidget"
+        cd "$RUNNER_TEMP/RainWidget" && git checkout --quiet ${{ steps.rw.outputs.commit }}
+        rustup toolchain install
+        cargo install --locked --path apps/rwctl --root ~/rwctl
+    - name: Path
+      id: done
+      shell: bash
+      run: |
+        if [ -x ~/rwctl/bin/rwctl ]; then echo "path=$HOME/rwctl/bin/rwctl" >> "$GITHUB_OUTPUT"; else echo "path=" >> "$GITHUB_OUTPUT"; fi
