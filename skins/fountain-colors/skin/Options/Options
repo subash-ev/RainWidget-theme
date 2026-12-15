@@ -1,0 +1,317 @@
+Add-Type -AssemblyName System.Windows.Forms
+
+$form = New-Object Windows.Forms.Form
+$form.AutoSize = $True
+$form.AutoSizeMode = "GrowAndShrink"
+$form.ShowIcon = $False
+$form.ShowInTaskbar = $False
+$form.MinimizeBox = $False
+$form.MaximizeBox = $False
+$form.SizeGripStyle = "Hide"
+$form.Text = "#ROOTCONFIG#"
+
+$table = New-Object Windows.Forms.TableLayoutPanel
+$table.SuspendLayout()
+$table.AutoSize = $True
+$table.AutoSizeMode = "GrowAndShrink"
+
+$rmPath = (Get-Process Rainmeter).Path
+
+
+$labels = "Bands","Bar width (px)","Gap (px)","Height (px)","Min. height (px)","Angle (degrees)","Invert","Decay effect"
+foreach ($item in $labels) {
+  $label = New-Object Windows.Forms.Label
+  $label.TextAlign = "MiddleLeft"
+  $label.Text = $item
+  $null = $table.Controls.Add($label, 0, $i)
+  $i++
+}
+
+
+$vars = [ordered]@{ 'Bands'=#Bands#; 'BarWidth'=#BarWidth#; 'BarGap'=#BarGap#; 'BarHeight'=#BarHeight#; 'MinBarHeight'=#MinBarHeight#; 'Angle'="#Angle#" }
+foreach ($key in $vars.Keys) {
+  $numUpDown = New-Object Windows.Forms.NumericUpDown
+  $numUpDown.AutoSize = $True
+  $numUpDown.TextAlign = "Center"
+  $numUpDown.Maximum = 999
+  $numUpDown.Name, $numUpDown.Value = $key, $vars[$key]
+  switch ($key) {
+    "Bands" { $numUpDown.Minimum = 2 ; break }
+    "Angle" { $numUpDown.Maximum = 360; $numUpDown.DecimalPlaces = 1; break }
+  }
+
+  $numUpDown.Add_ValueChanged({
+    $name, $value = $this.Name, $this.Value
+
+    switch ($name) { "Angle" { switch ($value) { 0 { $value = '""'; break } } ; break } }
+    
+    & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value `"#*@*#Variables.inc`"]`"`"`" "#Config#"][!UpdateMeasure Audio "#Config#"]
+
+    switch ($name) {
+      "Bands"        { & $rmPath [!ActivateConfig "#ROOTCONFIG#" "GenerateBands.ini"] ; break }
+      "MinBarHeight" { & $rmPath [!ActivateConfig "#ROOTCONFIG#" "GenerateBands.ini"] ; break }
+      "Angle"        { & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value][!Refresh]`"`"`" "#Config#"] ; break }
+      default        { & $rmPath [!RefreshGroup #SkinGroup#] ; break }
+    }
+  })
+  $null = $table.Controls.Add($numUpDown, 1, $j)
+  $j++
+}
+
+
+$invertCheckBox = New-Object Windows.Forms.Checkbox
+$invertCheckBox.AutoSize = $True
+$invertCheckBox.CheckAlign = "TopCenter"
+switch (#Invert#) {
+  1       { $invertCheckBox.Checked = $True ; break }
+  default { $invertCheckBox.Checked = $False ; break }
+}
+$invertCheckBox.Add_Click({
+  switch ($this.Checked) {
+    $True  { $checked = 1 ; break }
+    $False { $checked = '""' ; break }
+  }
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables Invert $checked][!WriteKeyValue Variables Invert $checked `"#*@*#Variables.inc`"][!Refresh]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($invertCheckBox, 1, $j)
+$j++
+
+
+$effectCheckBox = New-Object Windows.Forms.Checkbox
+$effectCheckBox.AutoSize = $True
+$effectCheckBox.CheckAlign = "TopCenter"
+switch (#DecayEffect#) {
+  1       { $effectCheckBox.Checked = $True ; break }
+  default { $effectCheckBox.Checked = $False ; break }
+}
+$effectCheckBox.Add_Click({
+  switch ($this.Checked) {
+    $True  { $checked = 1 ; break }
+    $False { $checked = 0 ; break }
+  }
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables DecayEffect $checked `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($effectCheckBox, 1, $j)
+$j++
+
+
+$colorModes = "Single","Random","IndivRand","Wallpaper","Window"
+$colorModeComboBox = New-Object Windows.Forms.ComboBox
+foreach ($item in $colorModes) {
+  $null = $colorModeComboBox.Items.Add($item)
+}
+$colorModeComboBox.DropDownStyle = "DropDownList"
+$colorModeComboBox.SelectedItem = "#Colors#"
+$colorModeComboBox.Add_SelectionChangeCommitted({
+  $selectedItem = $this.SelectedItem
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables Colors $selectedItem `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($colorModeComboBox, 0, $i)
+$i++
+ 
+
+$color = New-Object Windows.Forms.Button
+$color.Size = "32,22"
+$color.BackColor = [Drawing.Color]::FromArgb(#PaletteColor1#)
+$color.Add_Click({
+  $colorDialog = New-Object Windows.Forms.ColorDialog
+  $colorDialog.FullOpen = $True
+  $colorDialog.Color = $color.BackColor
+  $colorDialog.ShowDialog()
+
+  $color.BackColor = $colorDialog.Color
+  $rgb = -join($color.BackColor.R, ",", $color.BackColor.G, ",", $color.BackColor.B)
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables PaletteColor1 $rgb `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($color, 1, $j)
+$j++
+
+
+$labels = "Left-right blending","Up-down blending","Transition (ms)","Opacity multiplier","Lower opacity","Upper opacity"
+foreach ($item in $labels) {
+  $label = New-Object Windows.Forms.Label
+  $label.TextAlign = "MiddleLeft"
+  $label.Text = $item
+  $null = $table.Controls.Add($label, 0, $i)
+  $i++
+}
+
+
+$vars = [ordered]@{ 'hBlendingMultiplier'=#hBlendingMultiplier#; 'vBlendingMultiplier'=#vBlendingMultiplier#; 'TransitionTime'=#TransitionTime#; 'OpacityMultiplier'=#OpacityMultiplier#; 'OpacityLower'=#OpacityLower#; 'OpacityUpper'=#OpacityUpper# }
+foreach ($key in $vars.Keys) {
+  $numUpDown = New-Object Windows.Forms.NumericUpDown
+  $numUpDown.AutoSize = $True
+  $numUpDown.TextAlign = "Center"
+  $numUpDown.Increment = 0.1
+  $numUpDown.DecimalPlaces = 1
+  switch -Wildcard ($key) {
+    "Opacity*"       { $numUpDown.Maximum = 255 ; break }
+    "TransitionTime" { $numUpDown.Maximum = 360 ; $numUpDown.Minimum = 0.01 ; break }
+    default          { $numUpDown.Maximum = 2 ; break }
+  }
+  $numUpDown.Name, $numUpDown.Value = $key, $vars[$key]
+
+  $numUpDown.Add_ValueChanged({
+    $name, $value = $this.Name, $this.Value
+    & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+  })
+  $null = $table.Controls.Add($numUpDown, 1, $j)
+  $j++
+}
+
+
+$labels = "Sensitivity (dB)","Smoothness (avg)","Attack speed (ms)","Decay speed (ms)","Min. freq. (Hz)","Max. freq. (Hz)","FFT","Interpolation","Channel","Port"
+foreach ($item in $labels) {
+  $label = New-Object Windows.Forms.Label
+  $label.TextAlign = "MiddleLeft"
+  $label.Text = $item
+  $null = $table.Controls.Add($label, 2, $k)
+  $k++
+}
+
+$vars = [ordered]@{ 'Sensitivity'=#Sensitivity#; 'AverageSize'=#AverageSize#; 'FFTAttack'=#FFTAttack#; 'FFTDecay'=#FFTDecay# }
+foreach ($key in $vars.Keys) {
+  $numUpDown = New-Object Windows.Forms.NumericUpDown
+  $numUpDown.AutoSize = $True
+  $numUpDown.TextAlign = "Center"
+  $numUpDown.Maximum = 999
+  $numUpDown.Name, $numUpDown.Value = $key, $vars[$key]
+
+  $numUpDown.Add_ValueChanged({
+    $name, $value = $this.Name, $this.Value
+    & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+  })
+  $null = $table.Controls.Add($numUpDown, 3, $l)
+  $l++
+}
+
+
+$minFreqDomain = New-Object Windows.Forms.DomainUpDown
+for ($m=-33; $m -gt -58; $m--) {
+  
+  # http://members.efn.org/~qehn/global/building/cents.htm
+  $null = $minFreqDomain.Items.Add([Math]::Round([Math]::Pow([Math]::Pow(2, 1/12), $m) * 220, 3))
+}
+$minFreqDomain.AutoSize = $True
+$minFreqDomain.SelectedItem = #FreqMin#
+$minFreqDomain.Add_TextChanged({
+  $selectedItem = $this.SelectedItem
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables FreqMin $selectedItem `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($minFreqDomain, 3, $l)
+$l++
+
+
+$maxFreqDomain = New-Object Windows.Forms.DomainUpDown
+for ($m=87; $m -gt 62; $m--) {
+  $null = $maxFreqDomain.Items.Add([Math]::Round([Math]::Pow([Math]::Pow(2, 1/12), $m) * 220, 3))
+}
+$maxFreqDomain.AutoSize = $True
+$maxFreqDomain.SelectedItem = #FreqMax#
+$maxFreqDomain.Add_TextChanged({
+  $selectedItem = $this.SelectedItem
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables FreqMax $selectedItem `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($maxFreqDomain, 3, $l)
+$l++
+
+
+$fftNumUpDown = New-Object Windows.Forms.NumericUpDown
+$fftNumUpDown.AutoSize = $True
+$fftNumUpDown.TextAlign = "Center"
+$fftNumUpDown.Maximum = 16384
+$fftNumUpDown.Increment = 2
+$fftNumUpDown.Name, $fftNumUpDown.Value = "FFTSize", #FFTSize#
+
+  $fftNumUpDown.Add_ValueChanged({
+    $name, $value = $this.Name, $this.Value
+    & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+  })
+$null = $table.Controls.Add($fftNumUpDown, 3, $l)
+$l++
+
+
+$bufferNumUpDown = New-Object Windows.Forms.NumericUpDown
+$bufferNumUpDown.AutoSize = $True
+$bufferNumUpDown.TextAlign = "Center"
+$bufferNumUpDown.Maximum = 16384
+$bufferNumUpDown.Increment = 512
+$bufferNumUpDown.Name, $bufferNumUpDown.Value = "FFTBufferSize", #FFTBufferSize#
+
+  $bufferNumUpDown.Add_ValueChanged({
+    $name, $value = $this.Name, $this.Value
+    & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables $name $value `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+  })
+$null = $table.Controls.Add($bufferNumUpDown, 3, $l)
+$l++
+
+
+$channels = "Avg","FL","FR","C","LFE","BL","BR","SL","SR"
+$channelComboBox = New-Object Windows.Forms.ComboBox
+foreach ($item in $channels) {
+  $null = $channelComboBox.Items.Add($item)
+}
+$channelComboBox.Width = 76
+$channelComboBox.DropDownStyle = "DropDownList"
+$channelComboBox.SelectedItem = "#Channel#"
+$channelComboBox.Add_SelectionChangeCommitted({
+  switch ($this.selectedItem) {
+    "Avg"   { $selectedItem = '""' ; break }
+    default { $selectedItem = $this.selectedItem ; break }
+  }
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables Channel $selectedItem][!WriteKeyValue Variables Channel $selectedItem `"#*@*#Variables.inc`"][!Refresh]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($channelComboBox, 3, $l)
+$l++
+
+
+$portComboBox = New-Object Windows.Forms.ComboBox
+$null = $portComboBox.Items.Add("Output")
+$null = $portComboBox.Items.Add("Input")
+$portComboBox.Width = 76
+$portComboBox.DropDownStyle = "DropDownList"
+switch ("#Port#") {
+    "Input" { $portComboBox.SelectedItem = "Input" ; break }
+    default { $portComboBox.SelectedItem = "Output" ; break }
+}
+$portComboBox.Add_SelectionChangeCommitted({
+  switch ($this.selectedItem) {
+    "Input" { $selectedItem = "Input" ; break }
+    default { $selectedItem = '""' ; break }
+  }
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables Port $selectedItem][!WriteKeyValue Variables Port $selectedItem `"#*@*#Variables.inc`"][!Refresh]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($portComboBox, 3, $l)
+$l++
+
+
+$deviceName = New-Object Windows.Forms.Button
+$deviceName.Text = "Devices..."
+$deviceName.Add_Click({
+  & $rmPath [!ActivateConfig "#ROOTCONFIG#\SettingsMisc" "AudioDeviceList.ini"]
+})
+$null = $table.Controls.Add($deviceName, 3, $l)
+$l++
+
+
+$autoSensButton = New-Object Windows.Forms.Button
+$autoSensButton.Text = "Auto-sens."
+$autoSensButton.Add_Click({
+  & $rmPath [!SetOption Audio OnUpdateAction `"`"`"[!WriteKeyValue Variables Sensitivity `"`" `"#*@*#Variables.inc`"][!RefreshGroup #SkinGroup#]`"`"`" "#Config#"]
+})
+$null = $table.Controls.Add($autoSensButton, 3, $l)
+$l+=2
+
+
+$copyButton = New-Object Windows.Forms.Button
+$copyButton.Text = "Copy skin"
+$copyButton.Add_Click({
+  & $rmPath [!ActivateConfig "#ROOTCONFIG#\SettingsMisc" "MakeSkinCopy.ini"]
+})
+$null = $table.Controls.Add($copyButton, 3, $l)
+$l++
+
+
+$table.ResumeLayout()
+$null = $form.Controls.Add($table)
+$null = $form.ShowDialog()

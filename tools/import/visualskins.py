@@ -27,13 +27,14 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from inifile import apply, load, save  # noqa: E402
-from licence import classify  # noqa: E402
+from licence import JUNK, classify  # noqa: E402
 import rules  # noqa: E402
 from tidy import note as font_note, tidy  # noqa: E402
 
 MiB = 1 << 20
 POLICY = tomllib.loads((HERE/"visualskins.toml").read_text())
 HOLD = set(POLICY["hold"]["slugs"])
+GRANTED = POLICY.get("licence", {})
 ID = re.compile(r"^[a-z][a-z0-9-]{1,39}$")
 FALLBACK_FONT = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
 SUPPORT = {"supported": "runs fully",
@@ -321,7 +322,9 @@ def readme(meta, vs, entry_id, state, changes, shots_by):
     if not state["public"]:
         lines += [f"**Not publishable.** {state['why']}", ""]
     else:
-        lines += [f"{meta['licence']}, as its author published it. See [LICENSE](LICENSE).", ""]
+        how = (f"as its author marked it on [the page they published it on]({state['licence_source']})"
+               if state.get("licence_source") else "as its author published it")
+        lines += [f"{meta['licence']}, {how}. See [LICENSE](LICENSE).", ""]
     lines += [f"Original package: `{state['package']}`" + (f", from {vs['source']}" if vs["source"] else "") + ".", ""]
     return "\n".join(lines)
 
@@ -451,6 +454,11 @@ def import_one(args, row):
                 for m in re.finditer(r"(?im)^\s*Licen[sc]e\s*=\s*(.+?)\s*$", text(p)[:400000]):
                     declared.add(m.group(1)[:160])
         lic, why = classify(sorted(declared), [text(p)[:20000] for p in lic_files])
+        granted = GRANTED.get(slug)
+        if granted and lic == "NOASSERTION" and not lic_files and all(JUNK.match(x.strip()) for x in declared):
+            # The package says nothing, but the author marked the page they published it on.
+            lic, why = granted["spdx"], ""
+            state["licence_source"] = granted["source"]
         # port, then blank keys
         for f in sorted((entry/"skin").rglob("*")):
             if f.is_file() and f.suffix.lower() in (".ini", ".inc"):
@@ -473,6 +481,9 @@ def import_one(args, row):
                 "description": first_sentence(desc), "config": config, "load": load_, "tags": tags[:8]}
         if lic_files:
             shutil.copyfile(lic_files[0], entry/"LICENSE")
+        elif state.get("licence_source"):
+            (entry/"LICENSE").write_text(f"{name} by {author} is licensed under {lic}, as its author marked it where they "
+                                         f"published it:\n{state['licence_source']}\n" + URLS.get(lic, "") + "\n")
         elif lic != "NOASSERTION":
             (entry/"LICENSE").write_text(f"{name} by {author} is licensed under {lic}.\n"
                                          + "".join(URLS.get(x, "") + "\n" for x in lic.split(" AND ")))
