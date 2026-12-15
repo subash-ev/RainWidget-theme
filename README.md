@@ -24,9 +24,13 @@ only when its licence lets this repository share changed copies.
 ## Pull requests and publishing
 
 CI (`.github/workflows/gallery.yml`) checks every pull request that touches `skins/`: each entry
-against the gallery's rules, a raised `version` for every skin whose files changed, and an import
-report of what each changed skin does (risks with their section and option) in the run's summary
-and as a comment. A maintainer reads it and merges by hand. Each push to `main` publishes.
+against the gallery's rules and a raised `version` for every skin whose files changed. With
+rwctl it also posts an import report of what each changed skin does (risks with their section
+and option), and each push to `main` publishes. A maintainer reads the report and merges by hand.
+
+CI builds rwctl from RainWidget's `main` branch. While that repository is private, it needs a
+`RAINWIDGET_READ_TOKEN` secret with read access to its contents; without one, CI runs the checks
+only, and a maintainer publishes by hand.
 
 `tools/publish.py` checks every entry, builds each new version into a `.rmskin` attached to a
 release tagged `<id>-v<version>`, and publishes `index.json` and the website to the `gh-pages`
