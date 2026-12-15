@@ -1,0 +1,17 @@
+[Variables]
+style=futurist
+rad=230
+aa=1
+blur=1
+white=FFFFFFFF
+whitea=FFFFFF20
+black=000000FF
+blacka=00000040
+grey=CCCCCC66
+Deg45=0.785398163
+Deg90=1.57079633
+Deg135=2.35619449
+MorningStart=0
+AfternoonStart=12
+EveningStart=18
+NightStart=21
