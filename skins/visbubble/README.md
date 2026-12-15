@@ -2,8 +2,6 @@
 
 By undefinist · licence: CC-BY-NC-SA-3.0 · version 3.0.0
 
-Published as *VisBubble 3.0*; renamed here because the gallery's names may not use another company's trademark.
-
 This round audio visualizer can make the music listening
 experience both fun and exciting. It comes with three different variants: a
 rugged circle, two intertwining but complementary circles and a sun-like circle.
