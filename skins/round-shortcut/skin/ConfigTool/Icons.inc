@@ -1,0 +1,17 @@
+[Variables]
+Icon-01=Buttons\Icons\Explorer.png
+Icon-02=Buttons\Icons\Spotify.png
+Icon-03=Buttons\Icons\Amazon.png
+Icon-04=Buttons\Icons\Google.png
+Icon-05=Buttons\Icons\Imdb.png
+Icon-06=Buttons\Icons\Xda.png
+Icon-07=Buttons\Icons\CaptureOne.png
+Icon-08=Buttons\Icons\Photoshop.png
+Icon-09=Buttons\Icons\Ilustrator.png
+Icon-10=Buttons\Icons\Lightroom.png
+Icon-11=Buttons\Icons\Steam.png
+Icon-12=Buttons\Icons\Origin.png
+Icon-13=Buttons\Icons\Uplay.png
+Icon-14=Buttons\Icons\BattleNet.png
+Icon-15=Buttons\Icons\Notepad++.png
+Icon-16=Buttons\Icons\Chrome.png
